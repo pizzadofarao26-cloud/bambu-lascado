@@ -1,8 +1,6 @@
 {
- "atualizado_em": "2026-11-27T23:57:26+00:00",
- "erros": [
-  "Emendas federais: 503 Server Error: Service Unavailable for url: https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_acao_especial?cnpj_beneficiario_plano_acao=eq.13817804000120&order=ano_emenda_parlamentar_plano_acao.desc"
- ],
+ "atualizado_em": "2026-11-28T17:52:37+00:00",
+ "erros": [],
  "itens": [
   {
    "id": "diario-4597-2026_11_274597001491",
