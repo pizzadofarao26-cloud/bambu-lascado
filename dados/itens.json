@@ -2672,7 +2672,77 @@
   "url_pagina": "https://especiais.transferegov.sistema.gov.br/transferencia-especial/plano-acao/detalhe/85795/dados-basicos",
   "destaque": true,
   "coletado_em": "2026-11-22T00:03:57+00:00",
-  "ia": null
+  "ia": null,
+  "detalhes": {
+   "executores": [
+    {
+     "nome": "MUNICIPIO DE CANAVIEIRAS",
+     "objeto": "A presente proposta tem como objetivo o desenvolvimento de pesquisa, produção e fornecimento de material paradidático personalizado, bem como a realização de um programa de formação continuada voltado aos professores da rede municipal de ensino. A iniciativa visa fortalecer o processo pedagógico, promover a melhoria da qualidade da educação e apoiar as práticas docentes, por meio da aquisição de livros, materiais de consumo, apostilas, Guias SAEB, cadernos temáticos e materiais de expediente. O detalhamento das ações previstas encontra-se descrito nos anexos.",
+     "custeio": 495000.0,
+     "investimento": 0.0,
+     "metas": [
+      {
+       "nome": "Meta 1",
+       "descricao": "Aquisição de Material Expediente Descrição: 14 - Adquirir material escolar Objeto: Material",
+       "valor": 220657.65
+      },
+      {
+       "nome": "Meta 2",
+       "descricao": "Aquisição de Apostilas, Guias SAEB e Cadernos Temáticos Descrição 30: Realização de Eventos",
+       "valor": 50000.0
+      },
+      {
+       "nome": "Meta 3",
+       "descricao": "Aquisição de Material Consumo Descrição: 14 - Adquirir material escolar Objeto: Material",
+       "valor": 79342.35
+      },
+      {
+       "nome": "Meta 4",
+       "descricao": "Aquisição de Livros Descrição: 24 - Adquirir material de apoio didático Objeto: Material",
+       "valor": 145000.0
+      }
+     ]
+    }
+   ],
+   "plano_trabalho": {
+    "situacao": "APROVADO",
+    "inicio": "2025-12-05",
+    "fim": "2027-12-05"
+   },
+   "analise": {
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "situacao": "Concluída",
+    "parecer": "Aprovar Plano de Trabalho",
+    "data": "2025-11-14"
+   },
+   "empenhado": 495000.0,
+   "pago": 495000.0,
+   "pagamentos": [
+    {
+     "data": "2025-12-05",
+     "valor": 495000.0,
+     "ordem_bancaria": "2025OB009201",
+     "situacao": "OB Enviada à instituição bancária para pagamento"
+    }
+   ],
+   "relatorios": [
+    {
+     "data": "2026-06-30",
+     "tipo": "Parcial",
+     "executado": 0.0,
+     "pendente": 495000.0,
+     "situacao": "DISPONIBILIZADO"
+    }
+   ],
+   "empenhos": [
+    {
+     "numero": "2025NE008977",
+     "valor": 495000.0,
+     "data": "2025-12-01",
+     "situacao": "Enviado"
+    }
+   ]
+  }
  },
  {
   "id": "emenda-pix-76108",
@@ -2689,7 +2759,62 @@
   "url_pagina": "https://especiais.transferegov.sistema.gov.br/transferencia-especial/plano-acao/detalhe/76108/dados-basicos",
   "destaque": true,
   "coletado_em": "2026-11-22T00:03:57+00:00",
-  "ia": null
+  "ia": null,
+  "detalhes": {
+   "executores": [
+    {
+     "nome": "MUNICIPIO DE CANAVIEIRAS",
+     "objeto": "Aquisição de Livros\nAquisição de Material Consumo\nAquisição de Apostilas, Guias SAEB e Cadernos Temáticos\nAquisição de Material de Expediente",
+     "custeio": 495000.0,
+     "investimento": 0.0,
+     "metas": [
+      {
+       "nome": "Meta 1",
+       "descricao": "Aquisição de Material Expediente Descrição: 14 - Adquirir material escolar Objeto: Material",
+       "valor": 220657.65
+      },
+      {
+       "nome": "Meta 2",
+       "descricao": "Aquisição de Apostilas, Guias SAEB e Cadernos Temáticos Descrição 30: Realização de Eventos",
+       "valor": 50000.0
+      },
+      {
+       "nome": "Meta 3",
+       "descricao": "Aquisição de Material Consumo Descrição: 14 - Adquirir material escolar Objeto: Material",
+       "valor": 79342.35
+      },
+      {
+       "nome": "Meta 4",
+       "descricao": "Aquisição de Livros Descrição: 24 - Adquirir material de apoio didático Objeto: Material",
+       "valor": 145000.0
+      }
+     ]
+    }
+   ],
+   "plano_trabalho": {
+    "situacao": "Enviado para Análise",
+    "inicio": null,
+    "fim": null
+   },
+   "analise": {
+    "orgao": "Fundo Nacional de Desenvolvimento da Educação",
+    "situacao": "Em elaboração",
+    "parecer": "Aprovar Plano de Trabalho",
+    "data": "2025-11-13"
+   },
+   "empenhado": 495000.0,
+   "pago": 0.0,
+   "pagamentos": [],
+   "relatorios": [],
+   "empenhos": [
+    {
+     "numero": null,
+     "valor": 495000.0,
+     "data": "2025-07-29",
+     "situacao": "Minuta de Empenho"
+    }
+   ]
+  }
  },
  {
   "id": "emenda-pix-16154",
@@ -2706,7 +2831,67 @@
   "url_pagina": "https://especiais.transferegov.sistema.gov.br/transferencia-especial/plano-acao/detalhe/16154/dados-basicos",
   "destaque": true,
   "coletado_em": "2026-11-22T00:03:57+00:00",
-  "ia": null
+  "ia": null,
+  "detalhes": {
+   "executores": [
+    {
+     "nome": "MUNICIPIO DE CANAVIEIRAS",
+     "objeto": "Requalificação da Praça Boaventura\nAquisição e Instalação de Material Elétrico",
+     "custeio": 0.0,
+     "investimento": 1000000.0,
+     "metas": [
+      {
+       "nome": "Meta 1",
+       "descricao": "Requalificação da Praça Boaventura",
+       "valor": 749977.7
+      },
+      {
+       "nome": "Meta 2",
+       "descricao": "Aquisição e Instalação de Material Elétrico",
+       "valor": 250022.3
+      }
+     ]
+    }
+   ],
+   "plano_trabalho": {
+    "situacao": "CONCLUIDO_NT_TCU",
+    "inicio": "2023-03-29",
+    "fim": "2025-03-29"
+   },
+   "analise": {
+    "orgao": "Ministério da Integração e do Desenvolvimento Regional",
+    "situacao": "Em elaboração",
+    "parecer": "Não se aplica",
+    "data": "2025-07-23"
+   },
+   "empenhado": 1000000.0,
+   "pago": 1000000.0,
+   "pagamentos": [
+    {
+     "data": "2023-03-29",
+     "valor": 1000000.0,
+     "ordem_bancaria": "2023OB800059",
+     "situacao": "OB Enviada à instituição bancária para pagamento"
+    }
+   ],
+   "relatorios": [
+    {
+     "data": "2026-06-30",
+     "tipo": "Parcial",
+     "executado": 0.0,
+     "pendente": 1000000.0,
+     "situacao": "DISPONIBILIZADO"
+    }
+   ],
+   "empenhos": [
+    {
+     "numero": "2022NE000153",
+     "valor": 1000000.0,
+     "data": "2022-05-17",
+     "situacao": "Enviado"
+    }
+   ]
+  }
  },
  {
   "id": "emenda-pix-13708",
@@ -2723,6 +2908,79 @@
   "url_pagina": "https://especiais.transferegov.sistema.gov.br/transferencia-especial/plano-acao/detalhe/13708/dados-basicos",
   "destaque": true,
   "coletado_em": "2026-11-22T00:03:57+00:00",
-  "ia": null
+  "ia": null,
+  "detalhes": {
+   "executores": [
+    {
+     "nome": "MUNICIPIO DE CANAVIEIRAS",
+     "objeto": "Ações de Investimento na Educação",
+     "custeio": 0.0,
+     "investimento": 108020.05,
+     "metas": [
+      {
+       "nome": "Meta 1",
+       "descricao": "Ações de Educação",
+       "valor": 108020.05
+      }
+     ]
+    },
+    {
+     "nome": "FUNDO MUNICIPAL DE SAUDE DE CANAVIEIRAS",
+     "objeto": "10 Saúde /  301-Atenção Básica\n10-Saúde / 302-Assistência Hospitalar e Ambulatorial\n10-Saúde / 304-Vigilância Sanitária\n10-Saúde / 305-Vigilância Epidemiológica",
+     "custeio": 0.0,
+     "investimento": 291979.95,
+     "metas": [
+      {
+       "nome": "Meta 1",
+       "descricao": "Ações de Saúde",
+       "valor": 217524.63
+      },
+      {
+       "nome": "Meta 2",
+       "descricao": "Ações de Educação",
+       "valor": 108020.05
+      },
+      {
+       "nome": "Meta 2",
+       "descricao": "Ações de Saúde",
+       "valor": 74455.32
+      }
+     ]
+    }
+   ],
+   "plano_trabalho": {
+    "situacao": "CONCLUIDO_NT_TCU",
+    "inicio": "2021-09-24",
+    "fim": "2023-09-24"
+   },
+   "analise": null,
+   "empenhado": 400000.0,
+   "pago": 400000.0,
+   "pagamentos": [
+    {
+     "data": "2021-09-24",
+     "valor": 400000.0,
+     "ordem_bancaria": "2021OB802574",
+     "situacao": "OB Enviada à instituição bancária para pagamento"
+    }
+   ],
+   "relatorios": [
+    {
+     "data": "2026-06-30",
+     "tipo": "Parcial",
+     "executado": 0.0,
+     "pendente": 108020.05,
+     "situacao": "DISPONIBILIZADO"
+    }
+   ],
+   "empenhos": [
+    {
+     "numero": "2021NE004645",
+     "valor": 400000.0,
+     "data": "2021-09-06",
+     "situacao": "Enviado"
+    }
+   ]
+  }
  }
 ]

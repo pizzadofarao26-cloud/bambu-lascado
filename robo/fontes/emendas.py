@@ -18,6 +18,65 @@ def _num(v) -> float:
         return 0.0
 
 
+def _api(tabela: str, filtro: str) -> list[dict]:
+    r = requests.get(config.TRANSFEREGOV_API + tabela + "?" + filtro,
+                     headers={"User-Agent": config.USER_AGENT}, timeout=60)
+    r.raise_for_status()
+    return r.json()
+
+
+def _data(v):
+    return (v or "")[:10] or None
+
+
+def detalhes_emenda(id_plano: int) -> dict:
+    """O que o Transferegov informa sobre a emenda: uso do dinheiro (executores e metas),
+    plano de trabalho e análise, empenho, pagamentos (ordens bancárias) e relatórios de gestão."""
+    det = {"executores": [], "plano_trabalho": None, "analise": None,
+           "empenhado": 0.0, "pago": 0.0, "pagamentos": [], "relatorios": []}
+    for e in _api("executor_especial", f"id_plano_acao=eq.{id_plano}"):
+        metas = [{"nome": m.get("nome_meta"), "descricao": (m.get("desc_meta") or "").strip()[:300],
+                  "valor": _num(m.get("vl_custeio_emenda_especial_meta")) + _num(m.get("vl_investimento_emenda_especial_meta"))}
+                 for m in _api("meta_especial", f"id_executor=eq.{e['id_executor']}&order=sequencial_meta")]
+        det["executores"].append({
+            "nome": e.get("nome_executor"), "objeto": (e.get("objeto_executor") or "").strip()[:600],
+            "custeio": _num(e.get("vl_custeio_executor")), "investimento": _num(e.get("vl_investimento_executor")),
+            "metas": metas})
+    for pt in _api("plano_trabalho_especial", f"id_plano_acao=eq.{id_plano}"):
+        det["plano_trabalho"] = {"situacao": pt.get("situacao_plano_trabalho"),
+                                 "inicio": _data(pt.get("data_inicio_execucao_plano_trabalho")),
+                                 "fim": _data(pt.get("data_fim_execucao_plano_trabalho"))}
+        an = sorted(_api("plano_trabalho_analise_especial", f"id_plano_trabalho=eq.{pt['id_plano_trabalho']}"),
+                    key=lambda a: a.get("data_analise_pt") or "")
+        if an:
+            a = an[-1]
+            det["analise"] = {"orgao": a.get("nome_orgao_analise_pt"), "situacao": a.get("situacao_analise_pt"),
+                              "parecer": a.get("situacao_parecer_analise_pt"), "data": _data(a.get("data_analise_pt"))}
+    for emp in _api("empenho_especial", f"id_plano_acao=eq.{id_plano}"):
+        det["empenhado"] += _num(emp.get("valor_empenho"))
+        det.setdefault("empenhos", []).append({"numero": emp.get("numero_empenho"), "valor": _num(emp.get("valor_empenho")),
+                                               "data": _data(emp.get("data_emissao_empenho")),
+                                               "situacao": emp.get("descricao_situacao_empenho")})
+        if not emp.get("id_empenho"):
+            continue
+        for dh in _api("documento_habil_especial", f"id_empenho=eq.{emp['id_empenho']}"):
+            for ob in _api("ordem_pagamento_ordem_bancaria_especial", f"id_dh=eq.{dh['id_dh']}"):
+                if ob.get("data_emissao_ob"):
+                    det["pagamentos"].append({"data": _data(ob["data_emissao_ob"]), "valor": _num(dh.get("valor_dh")),
+                                              "ordem_bancaria": ob.get("numero_ordem_bancaria"),
+                                              "situacao": ob.get("descricao_situacao_op")})
+                    det["pago"] += _num(dh.get("valor_dh"))
+                    break
+    det["relatorios"] = [{"data": _data(r.get("data_e_hora_relatorio_gestao_novo")), "tipo": r.get("tipo_relatorio_gestao_novo"),
+                          "executado": _num(r.get("valor_executado_relatorio_gestao_novo")),
+                          "pendente": _num(r.get("valor_pendente_relatorio_gestao_novo")),
+                          "situacao": r.get("situacao_relatorio_gestao_novo")}
+                         for r in sorted(_api("relatorio_gestao_novo_especial", f"id_plano_acao=eq.{id_plano}"),
+                                         key=lambda r: r.get("data_e_hora_relatorio_gestao_novo") or "")]
+    det["pagamentos"].sort(key=lambda p: p["data"])
+    return det
+
+
 def emendas_pix() -> list[dict]:
     r = requests.get(
         config.TRANSFEREGOV_API + "plano_acao_especial",
@@ -46,6 +105,10 @@ def emendas_pix() -> list[dict]:
             "url_pagina": "https://especiais.transferegov.sistema.gov.br/transferencia-especial/plano-acao/detalhe/"
                           f"{e['id_plano_acao']}/dados-basicos",
         })
+        try:   # se o detalhe falhar, a emenda sai sem ele (nunca derruba o robô)
+            itens[-1]["detalhes"] = detalhes_emenda(e["id_plano_acao"])
+        except Exception as erro:
+            print(f"  detalhes da emenda {e['id_plano_acao']} falharam: {erro}")
     return itens
 
 

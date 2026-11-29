@@ -128,6 +128,11 @@ input.campo{flex:1 1 220px}
 .post-txt{white-space:pre-line;overflow-wrap:anywhere}
 .post-acoes{margin-top:12px;align-items:center}
 .post-dica{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+.emenda-det{background:var(--soft);border-radius:12px;padding:12px 16px;font-size:15px}
+.emenda-det h4{margin:10px 0 4px;font-size:15px;font-family:var(--f-display)}
+.emenda-det h4:first-child{margin-top:0}
+.emenda-det ul{margin:0;padding-left:20px;display:grid;gap:3px}
+.emenda-det p{margin:0}
 .leia-tambem{display:grid;gap:12px}
 .leia-tambem h2{font-size:20px;margin:8px 0 0}
 .plain{margin:0;white-space:pre-line;overflow-wrap:anywhere;max-width:68ch}
@@ -439,7 +444,9 @@ function post(it){
   }
   if (it.fonte === "emendas") {
     const imp = /impedido/i.test(it.situacao || "");
-    return `🦀 Olho de Caranguejo | Emendas federais\n\n💰 Emenda Pix de ${brl(it.valor)} indicada por ${it.parlamentar} para Canavieiras (${it.ano})${it.areas ? `, área: ${it.areas.split(",")[0].replace(/^\d+-/, "").replace(/ \/ \d+-/, " / ")}` : ""}.\n\nSituação no Transferegov: ${frase(it.situacao)}${imp && it.motivo_impedimento ? `.\nMotivo informado pelo sistema: ${it.motivo_impedimento}` : "."}\n\n👉 Veja: ${link}\n${TAGS}`;
+    const dt = it.detalhes, pg = dt?.pagamentos?.length ? `\n💸 Pago pelo governo federal: ${brl(dt.pago)} em ${dataBR(dt.pagamentos[dt.pagamentos.length - 1].data)}.` : dt ? "\n💸 Ainda não consta pagamento no sistema." : "";
+    const rg = dt?.relatorios?.length ? (r => `\n📋 Relatório de gestão de ${dataBR(r.data)}: executado ${brl(r.executado)}, pendente ${brl(r.pendente)}.`)(dt.relatorios[dt.relatorios.length - 1]) : "";
+    return `🦀 Olho de Caranguejo | Emendas federais\n\n💰 Emenda Pix de ${brl(it.valor)} indicada por ${it.parlamentar} para Canavieiras (${it.ano})${it.areas ? `, área: ${it.areas.split(",")[0].replace(/^\d+-/, "").replace(/ \/ \d+-/, " / ")}` : ""}.\n\nSituação no Transferegov: ${frase(it.situacao)}${imp && it.motivo_impedimento ? `.\nMotivo informado pelo sistema: ${it.motivo_impedimento}` : "."}${pg}${rg}\n\n👉 Veja: ${link}\n${TAGS}`;
   }
   return `🦀 Olho de Caranguejo | Diário Oficial\n\n📰 ${titulo(it)}\n\nPublicado no Diário Oficial de Canavieiras, edição ${it.edicao}, de ${dataBR(it.data)}.\n\n👉 Leia: ${link}\n${TAGS}`;
 }
@@ -458,6 +465,29 @@ function passosTCM(it){
     <a class="btn primary" href="${esc(it.url_pagina)}" target="_blank" rel="noopener">Abrir a consulta pública do TCM</a>
   </div>`;
 }
+const humano = t => frase(String(t || "").replace(/_/g, " "));
+function detalhesEmenda(it){
+  const d = it.detalhes; if (!d) return "";
+  const brl2c = v => (v || 0).toLocaleString("pt-BR", {style: "currency", currency: "BRL"});
+  let h = `<div class="emenda-det">`;
+  const metas = d.executores.flatMap(e => e.metas.map(m => ({...m, quem: d.executores.length > 1 ? e.nome : ""})));
+  if (d.executores.length) {
+    h += `<h4>Em que o dinheiro vai ser usado</h4>`;
+    if (metas.length) h += `<ul>${metas.map(m => `<li>${esc((m.descricao || m.nome).replace(/\s+/g, " ").slice(0, 140))}${m.quem ? ` <small>(${esc(m.quem)})</small>` : ""} <b class="mono">${brl2c(m.valor)}</b></li>`).join("")}</ul>`;
+    else h += `<p>${esc(d.executores.map(e => e.objeto).join("; "))}</p>`;
+  }
+  h += `<h4>Dinheiro federal</h4><ul>`;
+  if (d.pagamentos.length) h += d.pagamentos.map(p => `<li>Pago <b class="mono">${brl2c(p.valor)}</b> em ${dataBR(p.data)} <small>(ordem bancária ${esc(p.ordem_bancaria || "")})</small></li>`).join("");
+  else h += `<li>Ainda não consta pagamento.${d.empenhos?.length ? ` Empenho: ${esc(humano(d.empenhos[0].situacao))}.` : ""}</li>`;
+  if (d.plano_trabalho) h += `<li>Plano de trabalho: ${esc(humano(d.plano_trabalho.situacao))}${d.plano_trabalho.inicio ? `, execução prevista de ${dataBR(d.plano_trabalho.inicio)} a ${dataBR(d.plano_trabalho.fim)}` : ""}.</li>`;
+  if (d.analise) h += `<li>Análise: ${esc(d.analise.orgao || "")} — ${esc(humano(d.analise.situacao))}${d.analise.parecer && d.analise.parecer !== "Não se aplica" ? ` (${esc(humano(d.analise.parecer))})` : ""}${d.analise.data ? `, em ${dataBR(d.analise.data)}` : ""}.</li>`;
+  h += `</ul>`;
+  if (d.relatorios.length) {
+    const r = d.relatorios[d.relatorios.length - 1];
+    h += `<h4>Prestação de contas da Prefeitura</h4><p>Relatório de gestão ${esc((r.tipo || "").toLowerCase())} de ${dataBR(r.data)} (situação no sistema: ${esc((r.situacao || "").toLowerCase())}). Valor executado informado: <b class="mono">${brl2c(r.executado)}</b>; valor pendente: <b class="mono">${brl2c(r.pendente)}</b>.</p>`;
+  }
+  return h + `<p class="docs-nota">Fonte: Transferegov, dados abertos do governo federal, como o sistema informa.</p></div>`;
+}
 function explicaSituacao(it){
   const s = (it.situacao || "").toUpperCase();
   if (s === "CIENTE") return "<b>Situação “Ciente”:</b> a Prefeitura registrou no Transferegov que tomou ciência desta emenda. Essa situação, sozinha, não informa se o valor já foi pago ou gasto.";
@@ -475,7 +505,7 @@ function corpoItem(it){
     if (it.fonte === "diario") h += `<p class="plain">${esc(it.titulo_original)}</p>`;
     if (it.fonte === "emendas") h += `<p class="plain">Área: ${esc(it.areas || "não informada")}${it.motivo_impedimento ? `\nMotivo do impedimento: ${esc(it.motivo_impedimento)}` : ""}</p>`;
   }
-  if (it.fonte === "emendas") h += `<p class="situacao-exp">${explicaSituacao(it)}</p>`;
+  if (it.fonte === "emendas") h += detalhesEmenda(it) + `<p class="situacao-exp">${explicaSituacao(it)}</p>`;
   if (!ia) {
     if (it.fonte === "tcm") h += `<p class="plain">Enviada ao Tribunal de Contas dos Municípios em ${esc(it.data_envio)}.${statusTCM(it.status)==="bad" ? " A Prefeitura ou Câmara deve mandar as contas de cada mês ao TCM dentro do prazo legal; esta foi registrada como atrasada." : ""}</p>`;
   }

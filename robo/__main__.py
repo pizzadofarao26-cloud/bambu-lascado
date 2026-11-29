@@ -120,7 +120,15 @@ def main():
         coletores.append(("TCM-BA", coletar_tcm))
     for nome, coletar in coletores:
         try:
-            achados = [i for i in coletar() if i["id"] not in vistos]
+            lista = coletar()
+            if nome == "Emendas federais":
+                # emendas mudam com o tempo (situação, pagamentos): atualiza as que já estão no site
+                por_id = {i["id"]: i for i in lista}
+                for velho in todos:
+                    novo = por_id.get(velho["id"])
+                    if novo:
+                        velho.update({k: v for k, v in novo.items() if k not in ("ia", "coletado_em", "destaque")})
+            achados = [i for i in lista if i["id"] not in vistos]
             print(f"{nome}: {len(achados)} novidade(s)")
             novos += achados
         except Exception as e:
