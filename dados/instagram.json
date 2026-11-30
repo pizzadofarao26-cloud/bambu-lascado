@@ -154,8 +154,11 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-governo-prefeituramunicipaldecanavieiras-30062026",
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
- "fila": [
-  "diario-4598-2026_11_304598001491"
- ],
- "postados": {}
+ "fila": [],
+ "postados": {
+  "diario-4598-2026_11_304598001491": {
+   "media": "17976604140187824",
+   "quando": "2026-11-30T22:45:16+00:00"
+  }
+ }
 }
