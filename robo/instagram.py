@@ -358,8 +358,27 @@ def legenda_fb(it) -> str:
                      f"Matéria completa: https://{link(it)}")
 
 
+def _token_pagina():
+    """Aceita a chave da própria página ou a chave longa do usuário (aí pede a da página à Meta)."""
+    base = "https://graph.facebook.com/v23.0"
+    eu = requests.get(f"{base}/me", params={"fields": "id", "access_token": FB_TOKEN}, timeout=30)
+    if eu.status_code >= 400:
+        raise RuntimeError(f"chave do Facebook não funcionou ({len(FB_TOKEN)} caracteres; a certa tem mais de 100): {eu.text[:200]}")
+    if eu.json().get("id") == config.FACEBOOK_PAGE_ID:
+        return FB_TOKEN
+    pg = requests.get(f"{base}/{config.FACEBOOK_PAGE_ID}", params={"fields": "access_token", "access_token": FB_TOKEN}, timeout=30)
+    if pg.status_code >= 400 or not pg.json().get("access_token"):
+        raise RuntimeError(f"não consegui a chave da página: {pg.text[:200]}")
+    return pg.json()["access_token"]
+
+
 def publicar_facebook(est, por_id):
     if not FB_TOKEN:
+        return
+    try:
+        token = _token_pagina()
+    except Exception as e:
+        print(f"Facebook: {e}")
         return
     fila = [i for i in est.get("fila_fb", []) if i in por_id]
     erros = 0
@@ -369,7 +388,7 @@ def publicar_facebook(est, por_id):
             continue
         try:
             r = requests.post(f"https://graph.facebook.com/v23.0/{config.FACEBOOK_PAGE_ID}/photos",
-                              data={"url": url, "message": legenda_fb(por_id[id_]), "access_token": FB_TOKEN}, timeout=90)
+                              data={"url": url, "message": legenda_fb(por_id[id_]), "access_token": token}, timeout=90)
             if r.status_code >= 400:
                 raise RuntimeError(f"{r.status_code} {r.text[:300]}")
             est.setdefault("facebook", {})[id_] = {"post": r.json().get("post_id") or r.json().get("id"),
