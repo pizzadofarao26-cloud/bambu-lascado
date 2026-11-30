@@ -428,27 +428,34 @@ function codigo(id){
 const linkCurto = id => `https://olhodecaranguejo.com.br/?p=${codigo(id)}`;
 const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const competenciaPorExtenso = c => /^\d{2}\/\d{4}$/.test(c || "") ? `${MESES[+c.slice(0, 2) - 1]} de ${c.slice(3)}` : (c || "");
-const TAGS = "#Canavieiras #Transparência #OlhoDeCaranguejo";
+const TAGS = "#Canavieiras #OlhoDeCaranguejo";
 function post(it){
   const link = linkCurto(it.id);
   if (it.ia?.post) {
-    const t = it.ia.post.replace(/\n*#Canavieiras[^\n]*$/i, "").trim();
-    return `${t}\n\n👉 Leia completo: ${link}\n${TAGS}`;
+    const t = it.ia.post.replace(/\n*(👉[^\n]*|#Canavieiras[^\n]*)$/gim, "").replace(/\n*Fique de olho!?\s*$/i, "").trim();
+    return `${t}\n\nLeia a matéria completa: ${link}\n${TAGS}`;
   }
   if (it.fonte === "tcm") {
     const quem = /camara/i.test(it.unidade) ? "A Câmara de Vereadores de Canavieiras" : "A Prefeitura de Canavieiras";
     const oque = it.tipo === "Governo" ? `a prestação de contas anual de ${it.competencia}` : it.tipo === "Transição" ? `as contas de transição de ${it.competencia}` : `a prestação de contas de ${competenciaPorExtenso(it.competencia)}`;
     const atraso = /fora do prazo/i.test(it.status);
     const docs = (it.documentos || []).filter(d => d.arquivo_local || d.texto_local).length;
-    return `🦀 Olho de Caranguejo | Contas no TCM\n\n${atraso ? "⚠️ " : "✅ "}${quem} enviou ${oque} ao Tribunal de Contas dos Municípios (TCM-BA) em ${it.data_envio}.\n\nO próprio TCM registra a entrega como: ${it.status.toLowerCase()}.${docs ? `\n\n📄 ${docs} documento${docs > 1 ? "s" : ""} (contratos e relatórios) para conferir no site.` : ""}\n\n👉 Veja: ${link}\n${TAGS}`;
+    const corpo = atraso
+      ? `${quem} mandou ${oque} para o Tribunal de Contas dos Municípios em ${it.data_envio}. O próprio TCM marcou a entrega como fora do prazo.`
+      : `${quem} mandou ${oque} para o Tribunal de Contas dos Municípios em ${it.data_envio}, e o TCM registrou a entrega como ${it.status.toLowerCase()}.`;
+    return `${corpo}${docs ? `\n\nOs contratos e relatórios dessa prestação estão no site, ${docs} documento${docs > 1 ? "s" : ""} ao todo.` : ""}\n\nVeja: ${link}\n${TAGS}`;
   }
   if (it.fonte === "emendas") {
-    const imp = /impedido/i.test(it.situacao || "");
-    const dt = it.detalhes, pg = dt?.pagamentos?.length ? `\n💸 Pago pelo governo federal: ${brl(dt.pago)} em ${dataBR(dt.pagamentos[dt.pagamentos.length - 1].data)}.` : dt ? "\n💸 Ainda não consta pagamento no sistema." : "";
-    const rg = dt?.relatorios?.length ? (r => `\n📋 Relatório de gestão de ${dataBR(r.data)}: executado ${brl(r.executado)}, pendente ${brl(r.pendente)}.`)(dt.relatorios[dt.relatorios.length - 1]) : "";
-    return `🦀 Olho de Caranguejo | Emendas federais\n\n💰 Emenda Pix de ${brl(it.valor)} indicada por ${it.parlamentar} para Canavieiras (${it.ano})${it.areas ? `, área: ${it.areas.split(",")[0].replace(/^\d+-/, "").replace(/ \/ \d+-/, " / ")}` : ""}.\n\nSituação no Transferegov: ${frase(it.situacao)}${imp && it.motivo_impedimento ? `.\nMotivo informado pelo sistema: ${it.motivo_impedimento}` : "."}${pg}${rg}\n\n👉 Veja: ${link}\n${TAGS}`;
+    const dt = it.detalhes, area = it.areas ? it.areas.split(",")[0].replace(/^\d+-/, "").replace(/ \/ \d+-/, ", ").toLowerCase() : "";
+    let t = `💰 ${it.parlamentar} indicou ${brl(it.valor)} em emenda Pix para Canavieiras em ${it.ano}${area ? `, na área de ${area}` : ""}.`;
+    if (dt?.pagamentos?.length) t += ` O governo federal pagou o valor em ${dataBR(dt.pagamentos[dt.pagamentos.length - 1].data)}.`;
+    else if (/impedido/i.test(it.situacao || "")) t += ` O dinheiro ainda não saiu: a emenda está impedida no Transferegov${it.motivo_impedimento ? `, com o motivo "${it.motivo_impedimento.replace(/\.$/, "")}"` : ""}.`;
+    else if (dt) t += " Ainda não aparece pagamento no sistema.";
+    const r = dt?.relatorios?.[dt.relatorios.length - 1];
+    if (r) t += `\n\nNo relatório de gestão de ${dataBR(r.data)}, a Prefeitura informa ${brl(r.executado)} executado e ${brl(r.pendente)} pendente.`;
+    return `${t}\n\nFonte: Transferegov. Veja: ${link}\n${TAGS}`;
   }
-  return `🦀 Olho de Caranguejo | Diário Oficial\n\n📰 ${titulo(it)}\n\nPublicado no Diário Oficial de Canavieiras, edição ${it.edicao}, de ${dataBR(it.data)}.\n\n👉 Leia: ${link}\n${TAGS}`;
+  return `Saiu no Diário Oficial de Canavieiras de ${dataBR(it.data)}, edição ${it.edicao}: ${titulo(it)}.\n\nLeia: ${link}\n${TAGS}`;
 }
 
 // o e-TCM não tem link direto para cada prestação (a pesquisa vive na sessão do site), então ensinamos o caminho
@@ -670,8 +677,9 @@ function prazo(c){
   return d < 0 ? `Prazo encerrado em ${dataBR(c.fim)}` : d === 0 ? "Vence hoje" : `Vale até ${dataBR(c.fim)} (${d === 1 ? "falta 1 dia" : `faltam ${d} dias`})`;
 }
 function postContrato(c){
-  const obj = c.objeto ? frase(c.objeto).replace(/^contrata[çc][ãa]o de (empresa (especializada )?)?(para )?(a )?/i, "").slice(0, 220) : "";
-  return `🦀 Olho de Caranguejo | Contratos\n\n📑 Contrato ${c.numero} da Prefeitura de Canavieiras${c.empresa ? ` com ${c.empresa}` : ""}.\n${obj ? `\n🔧 Para quê: ${obj}${obj.length >= 220 ? "…" : ""}\n` : ""}${c.valor ? `💵 Valor publicado${c.valor_de === "aditivo" ? " no termo aditivo" : ""}: ${brl2(c.valor)}\n` : ""}📅 ${prazo(c)}.\n\nFonte: extratos do Diário Oficial de Canavieiras.\n👉 Veja: ${linkCurto(c.id)}\n${TAGS}`;
+  const obj = c.objeto ? frase(c.objeto).replace(/^contrata[çc][ãa]o de (empresa (especializada )?)?(para )?(a )?/i, "").replace(/,? atendendo [àa]s? demandas? d[aeo].*$/i, "").slice(0, 200) : "";
+  const p = prazo(c);
+  return `A Prefeitura de Canavieiras tem contrato${c.empresa ? ` com ${c.empresa}` : ""} (nº ${c.numero})${obj ? ` para ${obj}${obj.length >= 200 ? "…" : ""}` : ""}.${c.valor ? ` O valor publicado${c.valor_de === "aditivo" ? " no termo aditivo" : ""} é ${brl2(c.valor)}.` : ""}${p ? ` ${p.charAt(0).toUpperCase() + p.slice(1)}.` : ""}\n\nFonte: extratos do Diário Oficial de Canavieiras. Veja: ${linkCurto(c.id)}\n${TAGS}`;
 }
 function cartao(c){
   const s = sit(c), d = c.fim ? dias(c.fim) : 0, nAd = c.atos.filter(a => a.tipo === "aditivo").length;

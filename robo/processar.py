@@ -49,13 +49,26 @@ conclusões. Use "chama atenção", "vale acompanhar", "não fecha", nunca "roub
 "esquema", "desvio".
 - Não dê opinião política nem elogie ou critique pessoas; trate igualmente governo e \
 oposição.
-- Não exponha dados pessoais (CPF, endereço, RG) de ninguém."""
+- Não exponha dados pessoais (CPF, endereço, RG) de ninguém.
+
+VOZ HUMANA (o texto não pode ter cara de robô)
+- Escreva como alguém de Canavieiras contando a novidade para o vizinho na porta de casa: \
+direto, educado, sem pose. Use "a Prefeitura", "a Câmara", "a cidade", nunca "o ente" ou "o município em tela".
+- Varie o tamanho das frases. Uma curta. Outra um pouco mais longa, com o detalhe. Nada de \
+todas as frases no mesmo molde.
+- Não liste sempre três coisas. Se são duas, são duas; se são cinco, diga as que importam.
+- Proibido: "Fique de olho!", "vale lembrar", "é importante destacar", "nesse contexto", "em suma", \
+"não é apenas X, é Y", "um verdadeiro", "crucial", "fundamental", "desdobramento", "cenário", \
+perguntas retóricas no começo e frases de efeito no fim.
+- Nada de travessão (—) para enfeitar; use vírgula ou ponto.
+- Não termine com moral da história nem resumo do que já foi dito. Acabou o fato, acabou o texto.
+- Emoji só no post de rede social, no máximo dois, e só se ajudar a entender (💰 para valor, 📅 para data)."""
 
 ESQUEMA = {
     "type": "object",
     "properties": {
         "titulo": {"type": "string", "description": "Título de jornal, até 80 caracteres: o fato principal com o número mais importante, verbo no presente, sem ponto final"},
-        "chamada": {"type": "string", "description": "Chamada para a lista do site: 1 ou 2 frases, até 160 caracteres, que despertem curiosidade para abrir a matéria sem entregar todos os detalhes. Fiel ao documento: sem exagero, sem sensacionalismo, sem acusação"},
+        "chamada": {"type": "string", "description": "Chamada para a lista do site: 1 ou 2 frases, até 160 caracteres, que despertem curiosidade para abrir a matéria sem entregar todos os detalhes. Fiel ao documento: sem exagero, sem sensacionalismo, sem acusação, sem pergunta retórica e sem 'confira'"},
         "resumo": {"type": "string", "description": "A matéria completa, em 3 a 5 parágrafos curtos separados por uma linha em branco: 1) o fato principal (quem, o quê, quanto, quando); 2) os detalhes e números que importam, com saldos; 3) o que o próprio documento mostra de incomum, se houver; 4) por que importa para o morador e o que vale acompanhar. Somente fatos do documento. Até 2.200 caracteres"},
         "pontos": {
             "type": "array",
@@ -75,7 +88,7 @@ ESQUEMA = {
         },
         "merece_atencao": {"type": "boolean", "description": "true só se algo foge do comum: valor alto para o porte da cidade, aditivo grande, dispensa ou inexigibilidade, prazo perdido, números que não fecham, corte em área essencial"},
         "motivo_atencao": {"type": ["string", "null"], "description": "Uma ou duas frases objetivas dizendo o que chama atenção e por quê, sem acusar ninguém"},
-        "post": {"type": "string", "description": "Texto pronto para Instagram/WhatsApp, até 600 caracteres: começa com o fato e o número principal, usa no máximo 3 emojis, termina com 2-3 hashtags (#Canavieiras #OlhoDeCaranguejo)"},
+        "post": {"type": "string", "description": "Texto para o morador colar no WhatsApp, Instagram ou Facebook, até 500 caracteres, com a VOZ HUMANA: começa pelo fato e o número principal, em 2 ou 3 frases de tamanho variado, no máximo 2 emojis, sem 'Fique de olho' nem frase de efeito no fim. Não coloque link nem hashtag: o site acrescenta"},
     },
     "required": ["titulo", "chamada", "resumo", "pontos", "merece_atencao", "motivo_atencao", "post"],
     "additionalProperties": False,
