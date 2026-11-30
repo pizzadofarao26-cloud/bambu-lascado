@@ -70,6 +70,9 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "@olhodecaranguejo"   # cana
 # Instagram (API do Instagram com login do Instagram). Sem token, não posta.
 INSTAGRAM_TOKEN = os.getenv("INSTAGRAM_TOKEN", "")
 INSTAGRAM_USER_ID = os.getenv("INSTAGRAM_USER_ID") or "17841459534060010"   # @olhodecaranguejo26
+# Página do Facebook "Olho de Caranguejo" (chave de página que não expira). Sem chave, não posta.
+FACEBOOK_TOKEN = os.getenv("FACEBOOK_TOKEN", "")
+FACEBOOK_PAGE_ID = os.getenv("FACEBOOK_PAGE_ID") or "1507201492470230"
 
 # Endereço público do site (para links nos alertas)
 URL_SITE = os.getenv("URL_SITE") or "https://olhodecaranguejo.com.br"

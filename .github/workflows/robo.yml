@@ -97,6 +97,7 @@ jobs:
       - name: Publicar no Instagram
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          FACEBOOK_TOKEN: ${{ secrets.FACEBOOK_TOKEN }}
         run: python -m robo.instagram --publicar
 
       - name: Salvar o que foi postado

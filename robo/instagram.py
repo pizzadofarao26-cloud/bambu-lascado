@@ -301,6 +301,7 @@ def preparar() -> int:
             continue
         desenhar(i, PASTA / f"{codigo(i['id'])}.jpg", estilo=len(est["postados"]) + len(est["fila"]))
         est["fila"].append(i["id"])
+        est.setdefault("fila_fb", []).append(i["id"])
     # limpa imagens com mais de 30 dias
     for f in PASTA.glob("*.jpg") if PASTA.exists() else []:
         if time.time() - f.stat().st_mtime > 30 * 86400:
@@ -347,7 +348,48 @@ def _no_ar(url, tentativas=20) -> bool:
     return False
 
 
+# ---------- página do Facebook (mesma arte; lá o link é clicável) ----------
+FB_TOKEN = config.FACEBOOK_TOKEN.strip()
+
+
+def legenda_fb(it) -> str:
+    t = legenda(it)
+    return t.replace(f"Matéria completa no site (link na bio):\n{link(it)}",
+                     f"Matéria completa: https://{link(it)}")
+
+
+def publicar_facebook(est, por_id):
+    if not FB_TOKEN:
+        return
+    fila = [i for i in est.get("fila_fb", []) if i in por_id]
+    erros = 0
+    for id_ in fila[:POR_RODADA]:
+        url = f"{config.URL_SITE}/insta/{codigo(id_)}.jpg"
+        if not _no_ar(url, tentativas=4):
+            continue
+        try:
+            r = requests.post(f"https://graph.facebook.com/v23.0/{config.FACEBOOK_PAGE_ID}/photos",
+                              data={"url": url, "message": legenda_fb(por_id[id_]), "access_token": FB_TOKEN}, timeout=90)
+            if r.status_code >= 400:
+                raise RuntimeError(f"{r.status_code} {r.text[:300]}")
+            est.setdefault("facebook", {})[id_] = {"post": r.json().get("post_id") or r.json().get("id"),
+                                                   "quando": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            fila.remove(id_)
+            print(f"Facebook: publicado {id_}")
+        except Exception as e:
+            erros += 1
+            print(f"Facebook: falhou {id_}: {e}")
+            if erros >= 2:
+                break
+    est["fila_fb"] = fila
+
+
 def publicar() -> int:
+    if FB_TOKEN:   # o Facebook roda mesmo com a fila do Instagram vazia
+        est = _ler(ARQ, None)
+        if est and est.get("fila_fb"):
+            publicar_facebook(est, {i["id"]: i for i in _ler(config.ARQ_ITENS, [])})
+            _gravar(ARQ, est)
     if not TOKEN:
         print("Instagram: sem INSTAGRAM_TOKEN, pulado.")
         return 0
