@@ -160,37 +160,117 @@ def _quebrar(d, texto, fonte, larg):
     return linhas + ([linha] if linha else [])
 
 
-def desenhar(it, destino: Path):
-    W, H, M = 1080, 1350, 84
-    img = Image.new("RGB", (W, H), "#540612")
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, H - 150, W, H], fill="#d23c18")
+TEMAS = {   # cada fonte tem sua cor: quem segue reconhece de longe o tipo de notícia
+    "diario":  {"fundo": "#540612", "destaque": "#d23c18", "rotulo": "#f08b6c", "texto": "#fff8ec", "sub": "#ecd6c6", "claro": "#f8efdc", "escuro": "#3a040c"},
+    "tcm":     {"fundo": "#0e3a4a", "destaque": "#e0a526", "rotulo": "#f2c65a", "texto": "#f4f8f8", "sub": "#cfe0e4", "claro": "#eef4f2", "escuro": "#0a2a36"},
+    "emendas": {"fundo": "#12452f", "destaque": "#d9a21b", "rotulo": "#e9c45a", "texto": "#f7f5ec", "sub": "#d3e3d8", "claro": "#f3f1e4", "escuro": "#0b3322"},
+}
+MES_CURTO = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"]
+
+
+def _selo(it):
+    if it["fonte"] == "tcm" and re.search("fora do prazo", it.get("status") or "", re.I):
+        return "FORA DO PRAZO"
+    if (it.get("ia") or {}).get("merece_atencao"):
+        return "MERECE ATENÇÃO"
+    if it["fonte"] == "emendas" and re.search("impedid", it.get("situacao") or "", re.I):
+        return "EMENDA IMPEDIDA"
+    return ""
+
+
+def _numero(it):
+    """O número grande do layout 'faixa': valor da emenda, competência do TCM ou dia do Diário."""
+    if it["fonte"] == "emendas" and it.get("valor"):
+        v = it["valor"]
+        return (f"R$ {v / 1e6:.1f} mi".replace(".0 ", " ").replace(".", ",") if v >= 1e6
+                else f"R$ {v / 1e3:.0f} mil")
+    if it["fonte"] == "tcm" and it.get("competencia"):
+        return it["competencia"]
+    d = it.get("data") or ""
+    return f"{d[8:10]} {MES_CURTO[int(d[5:7]) - 1]}" if len(d) >= 10 else ""
+
+
+def _caranguejo(tam):
     simb = config.PASTA_SITE / "img" / "simbolo.png"
-    if simb.exists():
-        s = Image.open(simb).convert("RGBA").resize((230, 230))
-        img.paste(s, (W - M - 230, 70), s)
-    d.text((M, 96), "Olho de Caranguejo", font=_fonte("Bricolage.ttf", 38, 700), fill="#f8efdc")
-    rot = NOME.get(it["fonte"], "") + (f" · {data_br(it.get('data'))}" if it["fonte"] == "diario" else "")
-    d.text((M, 150), rot.upper(), font=_fonte("PublicSans.ttf", 32, 600), fill="#f08b6c")
-    tam = 84
+    return Image.open(simb).convert("RGBA").resize((tam, tam)) if simb.exists() else None
+
+
+def _titulo_ajustado(d, texto, larg, alt_max, maior=84, menor=48):
+    tam = maior
     while True:
         ft = _fonte("Bricolage.ttf", tam, 800)
-        linhas = _quebrar(d, titulo(it), ft, W - 2 * M)
-        if len(linhas) * tam * 1.1 <= 560 or tam <= 48:
-            break
+        linhas = _quebrar(d, texto, ft, larg)
+        if len(linhas) * tam * 1.1 <= alt_max or tam <= menor:
+            return ft, linhas, tam
         tam -= 4
-    y = 340
-    for l in linhas:
-        d.text((M, y), l, font=ft, fill="#fff8ec")
-        y += (tam + 4) * 1.08
+
+
+def _pilula(d, x, y, texto, fundo, cor):
+    f = _fonte("PublicSans.ttf", 28, 800)
+    w = d.textlength(texto, font=f)
+    d.rounded_rectangle([x, y, x + w + 40, y + 50], radius=25, fill=fundo)
+    d.text((x + 20, y + 9), texto, font=f, fill=cor)
+    return y + 70
+
+
+def desenhar(it, destino: Path, estilo: int = 0):
+    """Três layouts que se revezam (0 clássico, 1 caranguejo grande, 2 faixa) e uma cor por fonte."""
+    W, H, M = 1080, 1350, 84
+    t = TEMAS.get(it["fonte"], TEMAS["diario"])
+    estilo %= 3
+    img = Image.new("RGB", (W, H), t["claro"] if estilo == 2 else t["fundo"])
+    d = ImageDraw.Draw(img)
+    rot = NOME.get(it["fonte"], "") + (f" · {data_br(it.get('data'))}" if it["fonte"] == "diario" else "")
+    selo = _selo(it)
+    marca = _fonte("Bricolage.ttf", 38, 700)
+    fr = _fonte("PublicSans.ttf", 32, 600)
     fc = _fonte("PublicSans.ttf", 40, 500)
+    rodape = _fonte("PublicSans.ttf", 40, 700)
+
+    if estilo == 0:      # clássico: caranguejo no canto, título grande
+        d.rectangle([0, H - 150, W, H], fill=t["destaque"])
+        c = _caranguejo(230)
+        if c: img.paste(c, (W - M - 230, 70), c)
+        d.text((M, 96), "Olho de Caranguejo", font=marca, fill=t["claro"])
+        d.text((M, 150), rot.upper(), font=fr, fill=t["rotulo"])
+        y = 340
+        if selo: y = _pilula(d, M, 260, selo, t["destaque"], t["texto"]) + 10
+        ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 560)
+        cor_tit, cor_sub, lim = t["texto"], t["sub"], H - 260
+    elif estilo == 1:    # caranguejo grande espiando no canto de baixo
+        d.rectangle([0, 0, W, 14], fill=t["destaque"])
+        c = _caranguejo(470)
+        if c: img.paste(c, (W - 390, H - 150 - 330), c)
+        d.rectangle([0, H - 150, W, H], fill=t["escuro"])
+        d.text((M, 80), rot.upper(), font=fr, fill=t["rotulo"])
+        y = 150
+        if selo: y = _pilula(d, M, 140, selo, t["destaque"], t["texto"])
+        ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 600, maior=88)
+        cor_tit, cor_sub, lim = t["texto"], t["sub"], H - 520
+    else:                # faixa: número grande no alto, texto escuro em fundo claro
+        d.rectangle([0, 0, W, 400], fill=t["fundo"])
+        d.rectangle([0, H - 150, W, H], fill=t["fundo"])
+        c = _caranguejo(200)
+        if c: img.paste(c, (W - M - 200, 60), c)
+        d.text((M, 70), rot.upper(), font=fr, fill=t["rotulo"])
+        num = _numero(it)
+        if num: d.text((M, 140), num, font=_fonte("Bricolage.ttf", 150, 800), fill=t["texto"])
+        y = 450
+        if selo: y = _pilula(d, M, 440, selo, t["destaque"], t["texto"])
+        ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 440, maior=72, menor=44)
+        cor_tit, cor_sub, lim = t["escuro"], t["fundo"], H - 230
+
+    for l in linhas:
+        d.text((M, y), l, font=ft, fill=cor_tit)
+        y += (tam + 4) * 1.08
     y += 30
-    for l in _quebrar(d, chamada(it), fc, W - 2 * M)[:5]:
-        if y > H - 260:
+    larg_sub = W - 2 * M - (300 if estilo == 1 else 0)
+    for l in _quebrar(d, chamada(it), fc, larg_sub)[:5]:
+        if y > lim:
             break
-        d.text((M, y), l, font=fc, fill="#ecd6c6")
+        d.text((M, y), l, font=fc, fill=cor_sub)
         y += 54
-    d.text((M, H - 98), "Leia completo: olhodecaranguejo.com.br", font=_fonte("PublicSans.ttf", 40, 700), fill="#fff8ec")
+    d.text((M, H - 98), "Leia completo: olhodecaranguejo.com.br", font=rodape, fill=t["texto"])
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=88, optimize=True)
 
@@ -219,7 +299,7 @@ def preparar() -> int:
         # Diário sem matéria da IA (só o título do ato) e itens velhos não vão para o feed
         if (i.get("data") or "") < limite or (i["fonte"] == "diario" and not i.get("ia")):
             continue
-        desenhar(i, PASTA / f"{codigo(i['id'])}.jpg")
+        desenhar(i, PASTA / f"{codigo(i['id'])}.jpg", estilo=len(est["postados"]) + len(est["fila"]))
         est["fila"].append(i["id"])
     # limpa imagens com mais de 30 dias
     for f in PASTA.glob("*.jpg") if PASTA.exists() else []:
