@@ -204,7 +204,7 @@ def preparar() -> int:
         eu = _get(CONTA, fields="username")
         print(f"Instagram: conectado como @{eu.get('username')}")
     except Exception as e:
-        print(f"Instagram: a chave não funcionou ({TOKEN[:3]}..., {len(TOKEN)} caracteres): {e}")
+        print(f"Instagram: a chave não funcionou ({len(TOKEN)} caracteres; a chave certa tem mais de 100): {e}")
         return 0
     itens = _ler(config.ARQ_ITENS, [])
     est = _ler(ARQ, None)
