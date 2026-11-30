@@ -195,6 +195,12 @@ def preparar() -> int:
     if not config.INSTAGRAM_TOKEN:
         print("Instagram: sem INSTAGRAM_TOKEN, pulado.")
         return 0
+    try:   # confere a chave logo no começo, para o erro aparecer claro no Actions
+        eu = _get("me", fields="user_id,username")
+        print(f"Instagram: conectado como @{eu.get('username')}")
+    except Exception as e:
+        print(f"Instagram: a chave não funcionou: {e}")
+        return 0
     itens = _ler(config.ARQ_ITENS, [])
     est = _ler(ARQ, None)
     if est is None:   # primeira vez: o que já está no site não vai para o Instagram
