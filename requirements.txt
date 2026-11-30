@@ -3,3 +3,4 @@ pypdf>=5.0
 playwright>=1.48
 anthropic>=1.0
 pymupdf==1.26.4     # tarja de CPF nos PDFs do TCM
+pillow>=11.0       # imagem dos posts do Instagram

@@ -67,6 +67,9 @@ ESFORCO_IA = os.getenv("ESFORCO_IA", "medium")   # medium: confere somas e escre
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "@olhodecaranguejo"   # canal público
 
+# Instagram (API do Instagram com login do Instagram). Sem token, não posta.
+INSTAGRAM_TOKEN = os.getenv("INSTAGRAM_TOKEN", "")
+
 # Endereço público do site (para links nos alertas)
 URL_SITE = os.getenv("URL_SITE") or "https://olhodecaranguejo.com.br"
 
