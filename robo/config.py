@@ -69,6 +69,7 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "@olhodecaranguejo"   # cana
 
 # Instagram (API do Instagram com login do Instagram). Sem token, não posta.
 INSTAGRAM_TOKEN = os.getenv("INSTAGRAM_TOKEN", "")
+INSTAGRAM_USER_ID = os.getenv("INSTAGRAM_USER_ID") or "17841459534060010"   # @olhodecaranguejo26
 
 # Endereço público do site (para links nos alertas)
 URL_SITE = os.getenv("URL_SITE") or "https://olhodecaranguejo.com.br"

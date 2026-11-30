@@ -23,7 +23,12 @@ from PIL import Image, ImageDraw, ImageFont
 
 from . import config
 
-API = "https://graph.instagram.com/v23.0"
+# A Meta entrega dois tipos de chave: "IGAA..." (login do Instagram, fala com graph.instagram.com)
+# e "EAA..." (login unificado/Facebook, fala com graph.facebook.com usando o número da conta).
+TOKEN = config.INSTAGRAM_TOKEN.strip()
+FACEBOOK = not TOKEN.startswith("IG")
+API = "https://graph.facebook.com/v23.0" if FACEBOOK else "https://graph.instagram.com/v23.0"
+CONTA = config.INSTAGRAM_USER_ID if FACEBOOK else "me"
 ARQ = config.RAIZ / "dados" / "instagram.json"
 PASTA = config.PASTA_SITE / "insta"
 LETRAS = Path(__file__).parent / "letras"
@@ -192,14 +197,14 @@ def desenhar(it, destino: Path):
 
 # ---------- etapas ----------
 def preparar() -> int:
-    if not config.INSTAGRAM_TOKEN:
+    if not TOKEN:
         print("Instagram: sem INSTAGRAM_TOKEN, pulado.")
         return 0
     try:   # confere a chave logo no começo, para o erro aparecer claro no Actions
-        eu = _get("me", fields="user_id,username")
+        eu = _get(CONTA, fields="username")
         print(f"Instagram: conectado como @{eu.get('username')}")
     except Exception as e:
-        print(f"Instagram: a chave não funcionou: {e}")
+        print(f"Instagram: a chave não funcionou ({TOKEN[:3]}..., {len(TOKEN)} caracteres): {e}")
         return 0
     itens = _ler(config.ARQ_ITENS, [])
     est = _ler(ARQ, None)
@@ -226,21 +231,21 @@ def preparar() -> int:
 
 
 def _post(caminho, **dados):
-    r = requests.post(f"{API}/{caminho}", data=dados | {"access_token": config.INSTAGRAM_TOKEN}, timeout=60)
+    r = requests.post(f"{API}/{caminho}", data=dados | {"access_token": TOKEN}, timeout=60)
     if r.status_code >= 400:
         raise RuntimeError(f"{caminho}: {r.status_code} {r.text[:300]}")
     return r.json()
 
 
 def _get(caminho, **params):
-    r = requests.get(f"{API}/{caminho}", params=params | {"access_token": config.INSTAGRAM_TOKEN}, timeout=60)
+    r = requests.get(f"{API}/{caminho}", params=params | {"access_token": TOKEN}, timeout=60)
     if r.status_code >= 400:
         raise RuntimeError(f"{caminho}: {r.status_code} {r.text[:300]}")
     return r.json()
 
 
 def publicar_um(it, url_img) -> str:
-    cont = _post("me/media", image_url=url_img, caption=legenda(it)[:2200])["id"]
+    cont = _post(f"{CONTA}/media", image_url=url_img, caption=legenda(it)[:2200])["id"]
     for _ in range(30):   # o Instagram baixa e processa a imagem antes de liberar
         st = _get(cont, fields="status_code").get("status_code")
         if st == "FINISHED":
@@ -248,7 +253,7 @@ def publicar_um(it, url_img) -> str:
         if st in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"imagem recusada pelo Instagram ({st})")
         time.sleep(4)
-    return _post("me/media_publish", creation_id=cont)["id"]
+    return _post(f"{CONTA}/media_publish", creation_id=cont)["id"]
 
 
 def _no_ar(url, tentativas=20) -> bool:
@@ -263,7 +268,7 @@ def _no_ar(url, tentativas=20) -> bool:
 
 
 def publicar() -> int:
-    if not config.INSTAGRAM_TOKEN:
+    if not TOKEN:
         print("Instagram: sem INSTAGRAM_TOKEN, pulado.")
         return 0
     est = _ler(ARQ, None)
@@ -298,18 +303,20 @@ def publicar() -> int:
 
 def renovar_token():
     """O token vale 60 dias; cada renovação estende o prazo. Roda no máximo uma vez por semana."""
+    if FACEBOOK:   # chave do login unificado: a renovação é pelo painel da Meta
+        return
     est = _ler(ARQ, {})
     ult = est.get("token_renovado_em", "")
     if ult and datetime.fromisoformat(ult) > datetime.now(timezone.utc) - timedelta(days=7):
         return
     try:
         r = requests.get(f"{API.rsplit('/', 1)[0]}/refresh_access_token",
-                         params={"grant_type": "ig_refresh_token", "access_token": config.INSTAGRAM_TOKEN}, timeout=60)
+                         params={"grant_type": "ig_refresh_token", "access_token": TOKEN}, timeout=60)
         r.raise_for_status()
         novo = r.json().get("access_token", "")
         est["token_renovado_em"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         _gravar(ARQ, est)
-        if novo and novo != config.INSTAGRAM_TOKEN:
+        if novo and novo != TOKEN:
             print("Instagram: AVISO - a Meta devolveu um token diferente; atualize o segredo INSTAGRAM_TOKEN.")
         else:
             print("Instagram: token renovado por mais 60 dias.")
