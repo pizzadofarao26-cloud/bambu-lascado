@@ -1,7 +1,43 @@
 {
- "atualizado_em": "2026-11-29T23:52:08+00:00",
+ "atualizado_em": "2026-11-30T18:13:03+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4598-2026_11_304598001491",
+   "fonte": "diario",
+   "data": "2026-11-30",
+   "edicao": "4598",
+   "titulo_original": "-DECRETO Nº 120/2026 DE 30 DE NOVEMBRO DE 2026 - NOMEIA AGENTE DE CONTROLE INTERNO DO MUNICÍPIO DE CANAVIEIRAS E DA OUTRAS PROVIDENCIAS.\n-PORTARIA Nº 217/2026 - CONCEDE FÉRIAS AOS FUNCIONÁRIOS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_11_304598001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_11_304598001491",
+   "destaque": false,
+   "coletado_em": "2026-11-30T18:12:49+00:00",
+   "paginas": 3,
+   "ia": {
+    "titulo": "Prefeito nomeia nova agente de Controle Interno a partir de 1º de dezembro",
+    "chamada": "Decreto publicado no Diário Oficial define quem vai ocupar o cargo que acompanha os gastos da Prefeitura por dentro. Edição traz ainda férias na Educação.",
+    "resumo": "O prefeito Paulo Cezar Ramos Carvalho nomeou Adna Priscila dos Anjos Souza para o cargo de Agente de Controle Interno de Canavieiras. A nomeação está no Decreto nº 120/2026, publicado no Diário Oficial de 30 de novembro de 2026, e vale a partir de 1º de dezembro.\n\nO cargo é comissionado, de símbolo CC04. Cargo comissionado é aquele de livre nomeação, sem concurso. O decreto não informa o salário da função nem diz se ela substitui alguém que ocupava o posto antes.\n\nO Controle Interno é o setor que confere por dentro como a Prefeitura gasta o dinheiro público, antes mesmo de as contas chegarem aos órgãos de fiscalização de fora. Por isso, a escolha de quem ocupa a função interessa a qualquer morador que paga imposto na cidade.\n\nA mesma edição traz a Portaria nº 217/2026, assinada pelo secretário de Administração, José Carlos Costa Guimarães. Ela concede 30 dias de férias a uma professora da Secretaria de Educação, Liana Carvalho de Aquino, a partir de 1º de dezembro, referentes ao período 2025/2026. É um ato de rotina.\n\nVale acompanhar as próximas edições do Diário Oficial para saber o valor do símbolo CC04 e os relatórios que o Controle Interno vier a assinar.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Decreto nº 120/2026 nomeia agente de Controle Interno do Município, cargo comissionado símbolo CC04, com vigência a partir de 01/12/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Adna Priscila dos Anjos Souza"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 217/2026 concede 30 dias de férias a professora da Secretaria de Educação a partir de 01/12/2026, período aquisitivo 2025/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Liana Carvalho de Aquino"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "A Prefeitura de Canavieiras tem nova agente de Controle Interno: Adna Priscila dos Anjos Souza, nomeada pelo prefeito em decreto de 30 de novembro. 📅 Ela assume em 1º de dezembro, em cargo comissionado CC04. O Controle Interno é o setor que confere por dentro os gastos da Prefeitura, e o decreto não informa o salário da função."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4597-2026_11_274597001491",
    "fonte": "diario",
