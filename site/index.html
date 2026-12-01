@@ -398,6 +398,7 @@ footer .wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
   </nav>
   <button class="fab" id="fab" type="button" aria-expanded="false" aria-controls="menu-isca" aria-label="Denunciar ou receber avisos"><i class="onda"></i><i class="onda o2"></i><i class="selo" aria-hidden="true">!</i></button>
 </div>
+<script src="visita.js"></script>
 <script>
 const NOME = {diario:"Diário Oficial", tcm:"TCM-BA", emendas:"Emenda federal"};
 const POR_PAGINA = 20;
@@ -652,6 +653,7 @@ function abrirMateria(it){
     ${barraCompartilhar(it)}
     ${outros.length ? `<div class="leia-tambem"><h2>Leia também</h2>${outros.map(cartaoCurto).join("")}</div>` : ""}`;
   document.title = titulo(it) + " · Olho de Caranguejo";
+  window.contarVisita?.("materia", it.id);
   balao.hidden = true;
   mostrar("materia"); topoAbas(); passear();
 }
@@ -730,7 +732,7 @@ function stats(){
   });
 }
 function mostrar(v){
-  if (v !== "materia") document.title = "Olho de Caranguejo";
+  if (v !== "materia") { document.title = "Olho de Caranguejo"; window.contarVisita?.(v); }
   vista = v;
   document.querySelectorAll("[data-vista]").forEach(s => s.hidden = s.dataset.vista !== v);
   document.querySelectorAll(".abas a").forEach(a => a.hash === "#" + v ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));

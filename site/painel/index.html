@@ -63,12 +63,54 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .fotos img{width:100%;height:100%;object-fit:cover;display:block}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-top:1px solid var(--line);padding-top:12px}
 .acoes textarea{flex:1 1 260px;min-height:42px;resize:vertical;font-size:14px}
+.abas{display:flex;gap:4px}
+.abas a{color:var(--creme);text-decoration:none;font-weight:600;font-size:15px;padding:6px 12px;border-radius:10px;opacity:.75}
+.abas a[aria-current]{opacity:1;background:rgba(248,239,220,.14)}
+.v-topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-block:22px 6px}
+.v-topo h1{margin:0;font-size:28px}
+.v-topo .chips{display:flex;flex-wrap:wrap;gap:6px}
+.atualiza{font-size:13px;color:var(--muted);margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:2px}
+.kpi span{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.kpi b{font-family:var(--f-display);font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--muted);font-size:13px}
+.kpi.ao-vivo b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ok);margin-right:8px;vertical-align:middle;animation:pulsa 2s infinite}
+@keyframes pulsa{50%{opacity:.3}}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;padding-bottom:12px}
+.caixa{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-width:0;position:relative}
+.caixa.larga{grid-column:1/-1}
+.caixa h2{margin:0 0 2px;font-size:19px}
+.caixa .sub{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.grafico svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.grafico .barra{fill:var(--casco)}
+.grafico .barra.ativa{fill:var(--vinho)}
+.grafico text{fill:var(--muted);font-size:11px;font-family:var(--f-body)}
+.grafico line{stroke:var(--line)}
+.dica{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,calc(-100% - 8px));z-index:2}
+.rank{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rank li{position:relative;display:flex;justify-content:space-between;gap:12px;padding:6px 10px;border-radius:8px;font-size:14px;overflow:hidden}
+.rank li::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);background:color-mix(in srgb,var(--casco) 16%,transparent);border-radius:8px}
+.rank li>*{position:relative;min-width:0}
+.rank .nome{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .nome a{color:inherit;text-decoration:none}
+.rank .nome a:hover{text-decoration:underline}
+.rank b{font-variant-numeric:tabular-nums;flex:none;font-weight:600}
+.rank li.vazio{color:var(--muted);padding:6px 0}
+.tabela{overflow-x:auto}
+.tabela table{width:100%;border-collapse:collapse;font-size:14px}
+.tabela th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
+.tabela td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;max-width:340px;overflow:hidden;text-overflow:ellipsis}
+.nota-priv{font-size:13px;color:var(--muted);padding-bottom:40px;max-width:65ch}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .grafico .barra.ativa{fill:var(--casco-txt)}}
+:root[data-theme="dark"] .grafico .barra.ativa{fill:var(--casco-txt)}
 </style>
 </head>
 <body>
 <header class="topo">
   <div class="wrap">
-    <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34">Painel de relatos</div>
+    <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34">Painel</div>
+    <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#visitas">Visitas</a></nav>
     <button type="button" id="sair" hidden>Sair</button>
   </div>
 </header>
@@ -85,6 +127,33 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
   <section id="painel" hidden>
     <div class="filtros" id="filtros"></div>
     <div class="lista" id="lista"></div>
+  </section>
+
+  <section id="visitas" hidden>
+    <div class="v-topo">
+      <h1>Quem visita o site</h1>
+      <div class="chips" id="periodos">
+        <button class="chip" type="button" data-dias="1" aria-pressed="false">Hoje</button>
+        <button class="chip" type="button" data-dias="7" aria-pressed="true">7 dias</button>
+        <button class="chip" type="button" data-dias="30" aria-pressed="false">30 dias</button>
+        <button class="chip" type="button" data-dias="90" aria-pressed="false">90 dias</button>
+      </div>
+    </div>
+    <p class="atualiza" id="v-atualiza" role="status">Carregando…</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="grade">
+      <div class="caixa larga"><h2>Pessoas por dia</h2><p class="sub">Cada pessoa conta uma vez por dia</p><div class="grafico" id="g-dia"></div></div>
+      <div class="caixa"><h2>Matérias mais lidas</h2><p class="sub">Leituras · pessoas diferentes</p><ul class="rank" id="r-materias"></ul></div>
+      <div class="caixa"><h2>De onde vêm</h2><p class="sub">Pessoas por origem da visita</p><ul class="rank" id="r-origens"></ul></div>
+      <div class="caixa"><h2>Cidades</h2><p class="sub">Aproximada, pela internet de quem visita</p><ul class="rank" id="r-cidades"></ul></div>
+      <div class="caixa"><h2>Horários</h2><p class="sub">Páginas vistas por hora do dia (horário da Bahia)</p><div class="grafico" id="g-hora"></div></div>
+      <div class="caixa"><h2>Aparelhos</h2><p class="sub">Pessoas</p><ul class="rank" id="r-dispositivos"></ul></div>
+      <div class="caixa"><h2>Partes do site</h2><p class="sub">Páginas vistas</p><ul class="rank" id="r-paginas"></ul></div>
+      <div class="caixa"><h2>Navegadores</h2><p class="sub">Pessoas</p><ul class="rank" id="r-navegadores"></ul></div>
+      <div class="caixa"><h2>Sistemas</h2><p class="sub">Pessoas</p><ul class="rank" id="r-sistemas"></ul></div>
+      <div class="caixa larga"><h2>Últimas visitas</h2><p class="sub">As 25 páginas vistas mais recentes</p><div class="tabela" id="t-ultimas"></div></div>
+    </div>
+    <p class="nota-priv">O contador não usa cookies e não guarda o IP de ninguém: cada visitante vira um código embaralhado que muda todo dia. Robôs de busca e prévias de link não entram na conta.</p>
   </section>
 </main>
 
@@ -106,10 +175,20 @@ $("entrar").addEventListener("submit", async e => {
 });
 $("sair").onclick = async () => { await db.auth.signOut(); location.reload(); };
 
+let logado = false, carregouRelatos = false;
 db.auth.onAuthStateChange((_ev, sessao) => {
-  $("entrar").hidden = !!sessao; $("painel").hidden = !sessao; $("sair").hidden = !sessao;
-  if (sessao) setTimeout(carregar, 0);
+  logado = !!sessao;
+  $("entrar").hidden = logado; $("sair").hidden = !logado; $("abas").hidden = !logado;
+  if (logado) setTimeout(trocarAba, 0); else $("painel").hidden = $("visitas").hidden = true;
 });
+function trocarAba(){
+  if (!logado) return;
+  const v = location.hash === "#visitas";
+  $("painel").hidden = v; $("visitas").hidden = !v;
+  document.querySelectorAll("#abas a").forEach(a => a.hash === (v ? "#visitas" : "#relatos") ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (v) carregarVisitas(); else if (!carregouRelatos) { carregouRelatos = true; carregar(); }
+}
+addEventListener("hashchange", trocarAba);
 
 async function carregar(){
   const {data: linhas, error} = await db.from("relatos").select("*").order("criado_em", {ascending: false}).limit(500);
@@ -151,6 +230,97 @@ async function fotos(r){
   const box = $("f-" + r.id); if (!box || !urls) return;
   box.innerHTML = urls.filter(u => u.signedUrl).map((u, i) => `<a href="${esc(u.signedUrl)}" target="_blank" rel="noopener"><img src="${esc(u.signedUrl)}" alt="Foto ${i + 1} do relato" loading="lazy"></a>`).join("");
 }
+
+// ---------- visitas
+const NOME_PAGINA = {publicacoes: "Publicações (capa)", contratos: "Contratos", contas: "Contas no TCM", emendas: "Emendas", materia: "Matérias", denunciar: "Enviar relato"};
+const PAISES = {BR: "Brasil", US: "Estados Unidos", PT: "Portugal"};
+const num = n => Number(n || 0).toLocaleString("pt-BR");
+const tempo = s => !s ? "–" : s < 60 ? `${s} s` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, "0")}s`;
+let periodo = 7, nomes = null, relogio;
+
+async function carregarVisitas(){
+  clearTimeout(relogio);
+  if (!nomes) nomes = await fetch("../dados.json", {cache: "no-cache"}).then(r => r.json())
+    .then(d => Object.fromEntries(d.itens.map(it => [it.id, it.ia?.titulo || (it.titulo_original || "").split("\n")[0].slice(0, 120) || it.id])))
+    .catch(() => ({}));
+  const {data: d, error} = await db.rpc("painel_visitas", {dias: periodo});
+  if (error) { $("v-atualiza").textContent = /sem acesso/.test(error.message) ? "Este e-mail não tem acesso às visitas." : "Erro ao carregar: " + error.message; return; }
+  desenharVisitas(d);
+  $("v-atualiza").textContent = "Atualizado às " + new Date().toLocaleTimeString("pt-BR", {timeZone: "America/Bahia", hour: "2-digit", minute: "2-digit"}) + " · atualiza sozinho a cada minuto";
+  relogio = setTimeout(() => !$("visitas").hidden && carregarVisitas(), 60000);
+}
+
+function desenharVisitas(d){
+  const pv = d.visitantes ? (d.visualizacoes / d.visitantes).toFixed(1).replace(".", ",") : "–";
+  $("kpis").innerHTML = [
+    ["ao-vivo", "No site agora", num(d.agora), "nos últimos 5 minutos"],
+    ["", "Pessoas", num(d.visitantes), periodo === 1 ? "hoje" : `nos últimos ${periodo} dias`],
+    ["", "Páginas vistas", num(d.visualizacoes), `${pv} por pessoa`],
+    ["", "Tempo médio", tempo(d.tempo_medio), "em cada página"],
+  ].map(([c, t, v, s]) => `<div class="kpi ${c}"><span>${t}</span><b>${v}</b><small>${s}</small></div>`).join("");
+
+  barras($("g-dia"), d.por_dia.map(x => ({rot: x.dia.slice(8) + "/" + x.dia.slice(5, 7), v: x.visitantes,
+    dica: `${x.dia.split("-").reverse().join("/")}: ${num(x.visitantes)} pessoas, ${num(x.visualizacoes)} páginas`})), 200);
+  const horas = Array.from({length: 24}, (_, h) => ({rot: String(h).padStart(2, "0") + "h", v: (d.por_hora.find(x => x.hora === h) || {}).n || 0}));
+  horas.forEach(h => h.dica = `${h.rot}: ${num(h.v)} páginas`);
+  barras($("g-hora"), horas, 160, 3);
+
+  rank("r-materias", d.materias.map(m => ({n: m.n, extra: `${num(m.n)} · ${num(m.pessoas)}`,
+    nome: `<a href="../#${encodeURIComponent(m.nome)}" target="_blank" rel="noopener">${esc(nomes[m.nome] || m.nome)}</a>`})));
+  rank("r-origens", d.origens.map(o => ({nome: esc(o.nome === "Direto" ? "Direto (link no WhatsApp, digitou o endereço…)" : o.nome), n: o.n})));
+  rank("r-cidades", d.cidades.map(o => ({nome: esc(o.nome.replace(/ · ([A-Z]{2})$/, (_, p) => " · " + (PAISES[p] || p))), n: o.n})));
+  rank("r-dispositivos", d.dispositivos.map(o => ({nome: esc(o.nome), n: o.n})));
+  rank("r-paginas", d.paginas.map(o => ({nome: esc(NOME_PAGINA[o.nome] || o.nome), n: o.n})));
+  rank("r-navegadores", d.navegadores.map(o => ({nome: esc(o.nome), n: o.n})));
+  rank("r-sistemas", d.sistemas.map(o => ({nome: esc(o.nome), n: o.n})));
+
+  $("t-ultimas").innerHTML = d.ultimas.length ? `<table><thead><tr><th>Quando</th><th>O que viu</th><th>Veio de</th><th>Aparelho</th><th>Cidade</th></tr></thead><tbody>${
+    d.ultimas.map(u => `<tr><td>${data(u.criado_em)}</td><td>${esc(u.materia ? (nomes[u.materia] || u.materia) : NOME_PAGINA[u.pagina] || u.pagina)}</td><td>${esc(u.campanha || u.origem || "Direto")}</td><td>${esc(u.dispositivo || "")}</td><td>${esc([u.cidade, u.regiao].filter(Boolean).join(" · ") || "–")}</td></tr>`).join("")
+  }</tbody></table>` : `<p class="vazio">Nenhuma visita ainda.</p>`;
+}
+
+function rank(id, L){
+  const max = Math.max(1, ...L.map(x => x.n));
+  $(id).innerHTML = L.length ? L.map(x => `<li style="--p:${(x.n / max * 100).toFixed(1)}%"><span class="nome">${x.nome}</span><b>${x.extra || num(x.n)}</b></li>`).join("")
+    : `<li class="vazio" style="--p:0">Sem dados ainda</li>`;
+}
+
+// gráfico de barras em SVG, com dica ao passar o mouse ou tocar
+function barras(box, L, alt, cadaRotulo){
+  const W = Math.max(280, Math.round(box.clientWidth) || 640), H = alt, base = H - 22;
+  const topo = Math.max(4, Math.ceil(Math.max(0, ...L.map(x => x.v)) / 4) * 4);
+  const passo = W / Math.max(L.length, 1), larg = Math.max(2, Math.min(32, passo * .7));
+  const cada = cadaRotulo || Math.ceil(L.length / Math.max(3, Math.floor(W / 56)));
+  const grade = [0, .5, 1].map(f => { const y = base - f * (base - 12); return `<line x1="0" x2="${W}" y1="${y}" y2="${y}"/>` + (f ? `<text x="0" y="${y - 3}">${num(topo * f)}</text>` : ""); }).join("");
+  box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(L.map(x => x.dica).join("; "))}">${grade}${L.map((x, i) => {
+    const h = x.v / topo * (base - 12), cx = i * passo + passo / 2;
+    return (x.v ? `<rect class="barra" data-i="${i}" x="${cx - larg / 2}" y="${base - Math.max(h, 3)}" width="${larg}" height="${Math.max(h, 3)}" rx="${Math.min(4, larg / 2)}"/>` : "") +
+      `<rect data-i="${i}" x="${i * passo}" y="0" width="${passo}" height="${H}" fill="transparent"/>` +
+      (i % cada === 0 ? `<text x="${cx}" y="${H - 6}" text-anchor="middle">${x.rot}</text>` : "");
+  }).join("")}</svg>`;
+  const caixa = box.parentElement;
+  let dica = caixa.querySelector(".dica");
+  if (!dica) { dica = document.createElement("div"); dica.className = "dica"; caixa.appendChild(dica); }
+  dica.hidden = true;
+  const svg = box.querySelector("svg");
+  const limpa = () => { dica.hidden = true; svg.querySelectorAll(".ativa").forEach(b => b.classList.remove("ativa")); };
+  const mostra = e => {
+    const r = e.target.closest("[data-i]"); limpa(); if (!r) return;
+    const i = +r.dataset.i, b = svg.querySelector(`.barra[data-i="${i}"]`); b?.classList.add("ativa");
+    const alvo = (b || r).getBoundingClientRect(), cb = caixa.getBoundingClientRect();
+    dica.textContent = L[i].dica; dica.hidden = false;
+    dica.style.left = Math.min(Math.max(alvo.left + alvo.width / 2 - cb.left, 110), cb.width - 110) + "px";
+    dica.style.top = (b ? alvo.top : box.getBoundingClientRect().bottom - 22) - cb.top + "px";
+  };
+  svg.addEventListener("pointermove", mostra); svg.addEventListener("pointerdown", mostra); svg.addEventListener("pointerleave", limpa);
+}
+
+$("periodos").addEventListener("click", e => {
+  const b = e.target.closest("[data-dias]"); if (!b) return;
+  periodo = +b.dataset.dias;
+  $("periodos").querySelectorAll("[data-dias]").forEach(x => x.setAttribute("aria-pressed", x === b));
+  carregarVisitas();
+});
 
 document.addEventListener("click", async e => {
   const f = e.target.closest("[data-f]");
