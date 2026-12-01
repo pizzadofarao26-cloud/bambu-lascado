@@ -3,7 +3,7 @@
 // O site manda {pagina, materia, ref, utm, tela, idioma} a cada página vista.
 // Aqui o visitante vira um código embaralhado (IP + navegador + dia + segredo),
 // que troca todo dia: dá para contar pessoas sem saber quem é ninguém.
-// Depois o site manda {id, t, duracao} quando a pessoa sai, para medir o tempo.
+// Depois o site manda {id, t, duracao, saiu} a cada 30 s e quando a pessoa sai (tempo real e tempo na página).
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const ORIGENS = ["https://olhodecaranguejo.com.br", "https://www.olhodecaranguejo.com.br",
@@ -58,6 +58,9 @@ async function lugar(visitante: string, ip: string) {
   return {};
 }
 
+// a pessoa conta como "no site agora" por 75 s depois de cada sinal (o site manda um a cada 30 s)
+const VIVO_MS = 75_000;
+
 const corta = (v: unknown, n: number) => typeof v === "string" && v ? v.slice(0, n) : null;
 
 Deno.serve(async (req) => {
@@ -72,10 +75,13 @@ Deno.serve(async (req) => {
   let c: Record<string, unknown> = {};
   try { c = JSON.parse(await req.text()); } catch { return new Response("{}", { status: 400, headers: cors }); }
 
-  // tempo na página (quando a pessoa sai)
+  // sinal de "ainda estou aqui" (a cada 30 s) ou "saí" ({saiu: true}), com o tempo na página
   if (typeof c.id === "number") {
+    if (c.t !== await hash(SEGREDO + "id" + c.id)) return new Response("{}", { headers: cors });
+    const ativo_ate = new Date(Date.now() + (c.saiu ? 0 : VIVO_MS)).toISOString();
+    await db.from("visitas").update({ ativo_ate }).eq("id", c.id);
     const dur = Math.round(Number(c.duracao));
-    if (c.t === await hash(SEGREDO + "id" + c.id) && dur > 0 && dur <= 3600) {
+    if (dur > 0 && dur <= 3600) {
       await db.from("visitas").update({ duracao: dur }).eq("id", c.id).or(`duracao.is.null,duracao.lt.${dur}`);
     }
     return new Response("{}", { headers: cors });
@@ -94,6 +100,7 @@ Deno.serve(async (req) => {
     ...(await lugar(visitante, ip)),
     tela: Number.isFinite(Number(c.tela)) ? Math.min(Math.round(Number(c.tela)), 10000) : null,
     idioma: corta(c.idioma, 12),
+    ativo_ate: new Date(Date.now() + VIVO_MS).toISOString(),
   };
   const { data, error } = await db.from("visitas").insert(linha).select("id").single();
   if (error) return new Response(JSON.stringify({ erro: error.message }), { status: 500, headers: cors });

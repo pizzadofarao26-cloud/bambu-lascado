@@ -77,6 +77,11 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .kpi small{color:var(--muted);font-size:13px}
 .kpi.ao-vivo b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ok);margin-right:8px;vertical-align:middle;animation:pulsa 2s infinite}
 @keyframes pulsa{50%{opacity:.3}}
+.ao-vivo-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ao-vivo-lista li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--ok) 9%,transparent);font-size:14px}
+.ao-vivo-lista .oque{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.ao-vivo-lista .quem{color:var(--muted);font-size:13px}
+.ao-vivo-lista li.vazio{background:none;color:var(--muted);padding:4px 0}
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;padding-bottom:12px}
 .caixa{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-width:0;position:relative}
 .caixa.larga{grid-column:1/-1}
@@ -142,6 +147,7 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
     <p class="atualiza" id="v-atualiza" role="status">Carregando…</p>
     <div class="kpis" id="kpis"></div>
     <div class="grade">
+      <div class="caixa larga"><h2>Lendo agora</h2><p class="sub">Quem está com o site aberto na tela neste momento · atualiza a cada 15 segundos</p><ul class="ao-vivo-lista" id="lendo"></ul></div>
       <div class="caixa larga"><h2>Pessoas por dia</h2><p class="sub">Cada pessoa conta uma vez por dia</p><div class="grafico" id="g-dia"></div></div>
       <div class="caixa"><h2>Matérias mais lidas</h2><p class="sub">Leituras · pessoas diferentes</p><ul class="rank" id="r-materias"></ul></div>
       <div class="caixa"><h2>De onde vêm</h2><p class="sub">Pessoas por origem da visita</p><ul class="rank" id="r-origens"></ul></div>
@@ -236,7 +242,22 @@ const NOME_PAGINA = {publicacoes: "Publicações (capa)", contratos: "Contratos"
 const PAISES = {BR: "Brasil", US: "Estados Unidos", PT: "Portugal"};
 const num = n => Number(n || 0).toLocaleString("pt-BR");
 const tempo = s => !s ? "–" : s < 60 ? `${s} s` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, "0")}s`;
-let periodo = 7, nomes = null, relogio;
+let periodo = 7, nomes = null, relogio, relogioAgora;
+
+// "No site agora": pergunta ao banco a cada 15 s quem mandou sinal no último minuto
+async function carregarAgora(){
+  clearTimeout(relogioAgora);
+  if ($("visitas").hidden) return;
+  const {data: a, error} = await db.rpc("visitas_agora");
+  if (!error && a) {
+    const k = document.querySelector("#kpis .ao-vivo b"); if (k) k.textContent = num(a.agora);
+    const ha = s => { const m = Math.round((Date.now() - new Date(s)) / 60000); return m < 1 ? "agora mesmo" : `há ${m} min`; };
+    $("lendo").innerHTML = a.lendo.length ? a.lendo.map(u => `<li><span class="oque">${esc(u.materia ? (nomes?.[u.materia] || u.materia) : NOME_PAGINA[u.pagina] || u.pagina)}</span>
+      <span class="quem">${esc([u.dispositivo, [u.cidade, u.regiao].filter(Boolean).join(" · "), u.origem && "veio do " + u.origem].filter(Boolean).join(" · "))} · abriu ${ha(u.criado_em)}</span></li>`).join("")
+      : `<li class="vazio">Ninguém com o site aberto agora.</li>`;
+  }
+  relogioAgora = setTimeout(carregarAgora, 15000);
+}
 
 async function carregarVisitas(){
   clearTimeout(relogio);
@@ -248,12 +269,13 @@ async function carregarVisitas(){
   desenharVisitas(d);
   $("v-atualiza").textContent = "Atualizado às " + new Date().toLocaleTimeString("pt-BR", {timeZone: "America/Bahia", hour: "2-digit", minute: "2-digit"}) + " · atualiza sozinho a cada minuto";
   relogio = setTimeout(() => !$("visitas").hidden && carregarVisitas(), 60000);
+  carregarAgora();
 }
 
 function desenharVisitas(d){
   const pv = d.visitantes ? (d.visualizacoes / d.visitantes).toFixed(1).replace(".", ",") : "–";
   $("kpis").innerHTML = [
-    ["ao-vivo", "No site agora", num(d.agora), "nos últimos 5 minutos"],
+    ["ao-vivo", "No site agora", num(d.agora), "com o site aberto na tela"],
     ["", "Pessoas", num(d.visitantes), periodo === 1 ? "hoje" : `nos últimos ${periodo} dias`],
     ["", "Páginas vistas", num(d.visualizacoes), `${pv} por pessoa`],
     ["", "Tempo médio", tempo(d.tempo_medio), "em cada página"],
