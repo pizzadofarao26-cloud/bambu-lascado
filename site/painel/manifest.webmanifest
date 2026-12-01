@@ -1,0 +1,21 @@
+{
+  "name": "Olho do Admin",
+  "short_name": "Olho Admin",
+  "description": "Relatos, elogios e visitas do Olho de Caranguejo. Só para a equipe.",
+  "lang": "pt-BR",
+  "id": "/painel/",
+  "start_url": "/painel/",
+  "scope": "/painel/",
+  "display": "standalone",
+  "background_color": "#540612",
+  "theme_color": "#540612",
+  "icons": [
+    {"src": "icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icone-mascara.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Relatos", "url": "/painel/#relatos", "icons": [{"src": "icone-192.png", "sizes": "192x192"}]},
+    {"name": "Visitas agora", "url": "/painel/#visitas", "icons": [{"src": "icone-192.png", "sizes": "192x192"}]}
+  ]
+}

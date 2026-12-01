@@ -3,10 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Painel · Olho de Caranguejo</title>
+<title>Olho do Admin</title>
+<meta name="apple-mobile-web-app-title" content="Olho do Admin">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#540612">
-<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="icon" type="image/png" href="icone-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
@@ -44,6 +50,18 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .entrar{max-width:420px;margin:48px auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:12px}
 .entrar h1{margin:0;font-size:26px}
 .entrar p{margin:0;color:var(--muted)}
+.entrar>*,.entrar .codigo>*{min-width:0;max-width:100%}
+.entrar input{width:100%}
+.entrar .codigo{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.entrar .codigo input{font:inherit;font-size:26px;letter-spacing:.3em;text-align:center;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:8px}
+.marca .nome-app{white-space:nowrap}
+.instalar{background:var(--soft);border-bottom:1px solid var(--line)}
+.instalar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding-block:10px;font-size:14px}
+.instalar .btn{padding:7px 14px;font-size:14px}
+.instalar .fechar{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;text-decoration:underline}
+.tipo-filtro{margin-left:auto}
+.tipo-filtro select{font-size:14px;padding:5px 10px}
+@media (max-width:420px){.marca .nome-app{display:none}}
 .msg{font-weight:600}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;padding-block:22px 12px}
 .chip{border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer}
@@ -114,19 +132,30 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 <body>
 <header class="topo">
   <div class="wrap">
-    <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34">Painel</div>
+    <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34"><span class="nome-app">Olho do Admin</span></div>
     <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#visitas">Visitas</a></nav>
     <button type="button" id="sair" hidden>Sair</button>
   </div>
 </header>
+<div class="instalar" id="instalar" hidden>
+  <div class="wrap">
+    <span id="instalar-txt">Instale o Olho do Admin no celular: abre direto, sem procurar o link.</span>
+    <span><button class="btn" type="button" id="instalar-btn">Instalar app</button> <button class="fechar" type="button" id="instalar-fechar">Agora não</button></span>
+  </div>
+</div>
 
 <main class="wrap">
   <form class="entrar" id="entrar" hidden>
-    <h1>Entrar no painel</h1>
-    <p>Só e-mails autorizados veem os relatos. Mandamos um link de acesso para o seu e-mail.</p>
+    <h1>Entrar no Olho do Admin</h1>
+    <p>Só e-mails autorizados entram. Mandamos um link e um código de acesso para o seu e-mail.</p>
     <input type="email" id="email" required autocomplete="email" placeholder="seu e-mail">
-    <button class="btn" type="submit">Mandar link de acesso</button>
+    <button class="btn" type="submit">Mandar acesso</button>
     <p class="msg" id="msg" role="status"></p>
+    <div class="codigo" id="codigo" hidden>
+      <p>Está no app? Digite aqui o código que chegou no e-mail:</p>
+      <input id="token" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="000000" aria-label="Código do e-mail">
+      <button class="btn leve" type="button" id="entrar-codigo">Entrar com o código</button>
+    </div>
   </form>
 
   <section id="painel" hidden>
@@ -169,7 +198,7 @@ const db = supabase.createClient("https://wuzrxxdvlksqjndkayym.supabase.co", "sb
 const $ = id => document.getElementById(id);
 const TIPOS = {denuncia: "Denúncia", obra: "Obra", servico: "Serviço público", sugestao: "Sugestão", elogio: "Elogio", outro: "Outro"};
 const STATUS = {novo: "Novos", analisando: "Analisando", publicado: "Publicados", arquivado: "Arquivados"};
-let filtro = "novo", relatos = [];
+let filtro = "novo", tipoF = "", relatos = [];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const data = s => new Date(s).toLocaleString("pt-BR", {timeZone: "America/Bahia", dateStyle: "short", timeStyle: "short"});
 
@@ -177,8 +206,31 @@ $("entrar").addEventListener("submit", async e => {
   e.preventDefault();
   $("msg").textContent = "Enviando…";
   const {error} = await db.auth.signInWithOtp({email: $("email").value.trim(), options: {emailRedirectTo: location.origin + "/painel/"}});
-  $("msg").textContent = error ? "Não deu certo: " + error.message : "Pronto! Abra seu e-mail e toque no link (veja também o spam).";
+  $("msg").textContent = error ? "Não deu certo: " + error.message : "Pronto! Abra seu e-mail (veja também o spam).";
+  if (!error) { $("codigo").hidden = false; $("token").focus(); }
 });
+$("entrar-codigo").onclick = async () => {
+  const token = $("token").value.replace(/\D/g, "");
+  if (token.length < 6) { $("msg").textContent = "O código tem 6 números."; return; }
+  $("msg").textContent = "Conferindo…";
+  const {error} = await db.auth.verifyOtp({email: $("email").value.trim(), token, type: "email"});
+  $("msg").textContent = error ? "Código errado ou vencido. Peça outro acesso." : "";
+};
+$("token").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("entrar-codigo").click(); } });
+
+// ---------- app instalável
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+const noApp = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+let pedidoInstalar = null, dispensou = false;
+try { dispensou = localStorage.getItem("oc-admin-instalar") === "nao"; } catch {}
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; if (!noApp && !dispensou) $("instalar").hidden = false; });
+if (!noApp && !dispensou && /iphone|ipad/i.test(navigator.userAgent)) {
+  $("instalar-txt").textContent = "Para instalar no iPhone: toque em Compartilhar (quadrado com seta) e depois em \"Adicionar à Tela de Início\".";
+  $("instalar-btn").hidden = true; $("instalar").hidden = false;
+}
+$("instalar-btn").onclick = async () => { if (!pedidoInstalar) return; pedidoInstalar.prompt(); await pedidoInstalar.userChoice; pedidoInstalar = null; $("instalar").hidden = true; };
+$("instalar-fechar").onclick = () => { $("instalar").hidden = true; try { localStorage.setItem("oc-admin-instalar", "nao"); } catch {} };
+addEventListener("appinstalled", () => { $("instalar").hidden = true; });
 $("sair").onclick = async () => { await db.auth.signOut(); location.reload(); };
 
 let logado = false, carregouRelatos = false;
@@ -210,7 +262,12 @@ async function souAdmin(){ const {data} = await db.from("admins").select("email"
 function desenhar(){
   $("filtros").innerHTML = Object.entries(STATUS).map(([k, v]) =>
     `<button class="chip" type="button" data-f="${k}" aria-pressed="${k === filtro}">${v} (${relatos.filter(r => r.status === k).length})</button>`).join("");
-  const L = relatos.filter(r => r.status === filtro);
+  const doTipo = relatos.filter(r => !tipoF || r.tipo === tipoF);
+  $("filtros").querySelectorAll("[data-f]").forEach(b => b.textContent = `${STATUS[b.dataset.f]} (${doTipo.filter(r => r.status === b.dataset.f).length})`);
+  $("filtros").insertAdjacentHTML("beforeend", `<label class="tipo-filtro"><select id="tipo-f" aria-label="Tipo de relato"><option value="">Todos os tipos</option>${
+    Object.entries(TIPOS).map(([k, v]) => `<option value="${k}" ${k === tipoF ? "selected" : ""}>${v}${k === "elogio" ? "s" : ""} (${relatos.filter(r => r.tipo === k).length})</option>`).join("")}</select></label>`);
+  $("tipo-f").onchange = e => { tipoF = e.target.value; desenhar(); };
+  const L = doTipo.filter(r => r.status === filtro);
   $("lista").innerHTML = L.length ? L.map(cartao).join("") : `<p class="vazio">Nada aqui por enquanto.</p>`;
   L.forEach(r => r.fotos.length && fotos(r));
 }
