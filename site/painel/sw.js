@@ -1,6 +1,6 @@
 // Olho do Admin: guarda a tela do app para abrir rápido. Os dados (relatos, visitas)
 // vêm sempre do Supabase, ao vivo; nada disso fica guardado aqui.
-const CACHE = "oc-admin-v1";
+const CACHE = "oc-admin-v2";
 const BASE = ["./", "manifest.webmanifest", "icone-192.png", "../img/simbolo.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(

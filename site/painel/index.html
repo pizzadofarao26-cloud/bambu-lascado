@@ -147,7 +147,7 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 <main class="wrap">
   <form class="entrar" id="entrar" hidden>
     <h1>Entrar no Olho do Admin</h1>
-    <p>Só e-mails autorizados entram. Mandamos um link e um código de acesso para o seu e-mail.</p>
+    <p>Só e-mails autorizados entram. Mandamos um link de acesso para o seu e-mail.</p>
     <input type="email" id="email" required autocomplete="email" placeholder="seu e-mail">
     <button class="btn" type="submit">Mandar acesso</button>
     <p class="msg" id="msg" role="status"></p>
@@ -207,7 +207,7 @@ $("entrar").addEventListener("submit", async e => {
   $("msg").textContent = "Enviando…";
   const {error} = await db.auth.signInWithOtp({email: $("email").value.trim(), options: {emailRedirectTo: location.origin + "/painel/"}});
   $("msg").textContent = error ? "Não deu certo: " + error.message : "Pronto! Abra seu e-mail (veja também o spam).";
-  if (!error) { $("codigo").hidden = false; $("token").focus(); }
+  // campo de código: fica escondido até o e-mail do Supabase trazer o código (precisa de SMTP próprio)
 });
 $("entrar-codigo").onclick = async () => {
   const token = $("token").value.replace(/\D/g, "");
@@ -224,7 +224,11 @@ const noApp = matchMedia("(display-mode: standalone)").matches || navigator.stan
 let pedidoInstalar = null, dispensou = false;
 try { dispensou = localStorage.getItem("oc-admin-instalar") === "nao"; } catch {}
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; if (!noApp && !dispensou) $("instalar").hidden = false; });
-if (!noApp && !dispensou && /iphone|ipad/i.test(navigator.userAgent)) {
+const naoInstala = /GSA\/|Instagram|FBAN|FBAV|FB_IAB|; wv\)/i.test(navigator.userAgent);
+if (!noApp && naoInstala && /android/i.test(navigator.userAgent)) {
+  $("instalar-txt").textContent = "Você abriu por dentro de outro aplicativo (Google, Instagram…). Para instalar, toque nos 3 pontinhos e escolha \"Abrir no Chrome\".";
+  $("instalar-btn").hidden = true; $("instalar").hidden = false;
+} else if (!noApp && !dispensou && /iphone|ipad/i.test(navigator.userAgent)) {
   $("instalar-txt").textContent = "Para instalar no iPhone: toque em Compartilhar (quadrado com seta) e depois em \"Adicionar à Tela de Início\".";
   $("instalar-btn").hidden = true; $("instalar").hidden = false;
 }
