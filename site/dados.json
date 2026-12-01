@@ -1,7 +1,43 @@
 {
- "atualizado_em": "2026-12-01T00:00:22+00:00",
+ "atualizado_em": "2026-12-01T19:00:40+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4600-2026_12_014600001491",
+   "fonte": "diario",
+   "data": "2026-12-01",
+   "edicao": "4600",
+   "titulo_original": "-LICENÇA SIMPLIFICADA Nº 01/2026.\n-PORTARIA Nº 218/2026 “CONCEDE LICENÇA-PRÊMIO AOS FUNCIONÁRIOS”.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_014600001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_014600001491",
+   "destaque": false,
+   "coletado_em": "2026-12-01T19:00:19+00:00",
+   "paginas": 4,
+   "ia": {
+    "titulo": "Prefeitura dá 90 dias de licença-prêmio a 5 servidores da Saúde",
+    "chamada": "Portaria publicada em 1º de dezembro afasta ao mesmo tempo profissionais de enfermagem, um vigilante e dois agentes comunitários de saúde.",
+    "resumo": "A Prefeitura de Canavieiras concedeu licença-prêmio de 90 dias a cinco servidores efetivos da Secretaria de Saúde. A Portaria nº 218/2026, assinada pelo secretário de Administração, José Carlos Costa Guimarães, saiu no Diário Oficial de 1º de dezembro de 2026. A licença começa no mesmo dia.\n\nLicença-prêmio é um afastamento previsto no Estatuto dos servidores municipais (Lei nº 540/98, artigo 106), ligado ao tempo de serviço. Os cinco estão no 3º quinquênio, ou seja, no terceiro período de cinco anos. São eles: Neila dos Santos Oliveira, técnica de enfermagem; José Raimundo Santos da Paz, vigilante; Raidalva Luiza de Jesus, auxiliar de enfermagem; e Catia Suely de Sá Espinola e Wallace de Jesus Soares, agentes comunitários de saúde. Pelas contas do Olho de Caranguejo, os 90 dias vão até o fim de fevereiro de 2027.\n\nO texto da portaria fala em \"a funcionária abaixo\", no singular, mas lista cinco pessoas. O título da edição também cita uma \"Licença Simplificada nº 01/2026\", mas o conteúdo das páginas 2 e 3 não aparece no texto publicado que recebemos. Não dá para dizer do que se trata.\n\nPara o morador, o ponto prático é a Saúde. Cinco pessoas saem ao mesmo tempo por três meses, duas delas agentes comunitárias, que fazem visita nas casas. A portaria não informa se haverá substituição. Vale acompanhar se o atendimento nos postos e as visitas seguem normais até março.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias, a partir de 01/12/2026, a cinco servidores efetivos da Secretaria de Saúde (3º quinquênio), com base no art. 106 da Lei nº 540/98",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Neila dos Santos Oliveira (téc. de enfermagem), José Raimundo Santos da Paz (vigilante), Raidalva Luiza de Jesus (aux. de enfermagem), Catia Suely de Sá Espinola e Wallace de Jesus Soares (agentes comunitários de saúde)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Licença Simplificada nº 01/2026 citada no título da edição; o conteúdo não aparece no texto recebido",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "📅 A Prefeitura de Canavieiras deu 90 dias de licença-prêmio a cinco servidores da Saúde, a partir de 1º de dezembro. Saem ao mesmo tempo uma técnica e uma auxiliar de enfermagem, um vigilante e dois agentes comunitários de saúde, até o fim de fevereiro de 2027. A portaria não diz se alguém vai cobrir as funções."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4599-2026_11_304599001491",
    "fonte": "diario",
