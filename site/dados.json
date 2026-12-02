@@ -1,7 +1,97 @@
 {
- "atualizado_em": "2026-12-02T00:46:29+00:00",
+ "atualizado_em": "2026-12-02T19:09:26+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4602-2026_12_024602001491",
+   "fonte": "diario",
+   "data": "2026-12-02",
+   "edicao": "4602",
+   "titulo_original": "-ACORDO DE COOPERAÇÃO TÉCNICA Nº 002/2026 - ACORDO DE COOPERAÇÃO TÉCNICA QUE ENTRE SI CELEBRAM O MUNICÍPIO DE CANAVIEIRAS, BAHIA, E A WORLD CARBON ASSOCIATION – WCA, PARA CONSERVAÇÃO DOS ATIVOS ECOSSISTÊMICOS E ESTRUTURAÇÃO DE PROJETOS CLIMÁTICOS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_024602001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_024602001491",
+   "destaque": false,
+   "coletado_em": "2026-12-02T19:08:37+00:00",
+   "paginas": 6,
+   "ia": {
+    "titulo": "Canavieiras firma acordo climático de 24 meses sem repasse de dinheiro",
+    "chamada": "Parceria com associação de Curitiba mira manguezais, rios e pesca artesanal e dá seis meses para tentar verba de um fundo nacional do clima.",
+    "resumo": "A Prefeitura de Canavieiras assinou em 30 de novembro de 2026 um acordo de cooperação técnica com a World Carbon Association (WCA), associação sem fins lucrativos de Curitiba (PR). Acordo de cooperação técnica é uma parceria de trabalho, sem compra nem contratação. O texto saiu no Diário Oficial de 2 de dezembro, assinado pelo prefeito Paulo Cezar Ramos Carvalho e pelo presidente da WCA, Reginaldo Joaquim de Souza. Vale por 24 meses e pode ser prorrogado.\n\nO documento diz que não há repasse de dinheiro nem de patrimônio entre as partes, que a WCA não recebe pagamento e que não há exclusividade. Cada lado banca a própria parte. A meta principal é montar um projeto chamado \"Canavieiras Azul\", voltado a manguezais, rios, estuários, lixo e comunidades tradicionais, e apresentá-lo em até seis meses ao Fundo Nacional sobre Mudança do Clima (Fundo Clima) ou a outro financiador, para buscar dinheiro que não precisa ser devolvido. Isso só acontece se houver edital aberto no período. Se não houver, a proposta fica pronta e o motivo é registrado em ata.\n\nO acordo também fala de créditos de carbono, mas deixa claro que qualquer avaliação é só técnica e que nada garante direito de venda ou certificação. Atividades dentro da Reserva Extrativista de Canavieiras dependem da participação ou autorização do ICMBio, órgão que administra a reserva. A cooperação também não garante aprovação de recurso nenhum.\n\nPara quem vive da pesca, da mariscagem ou do cacau, o plano pode chegar perto de casa. As partes têm 15 dias após a assinatura para indicar os integrantes de um Comitê Gestor, sem salário. O plano prevê relatórios a cada dois meses no primeiro semestre e consultas às comunidades no quinto mês. Vale acompanhar se esses relatórios serão publicados e se o projeto será de fato protocolado até o fim de maio de 2027.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Acordo de Cooperação Técnica nº 002/2026 para conservação de ativos ambientais e preparação de projetos climáticos, com vigência de 24 meses, sem transferência de recursos, sem remuneração da WCA e sem exclusividade",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "World Carbon Association – WCA"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Projeto prioritário \"Canavieiras Azul\": proposta a ser submetida em até 6 meses ao Fundo Clima (não reembolsável) ou outro mecanismo, se houver edital aberto",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Prefeitura de Canavieiras e WCA"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Criação de Comitê Gestor não remunerado, com indicação de representantes em até 15 dias da assinatura; relatórios bimestrais nos primeiros 6 meses e semestrais depois",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "A Prefeitura de Canavieiras fechou um acordo de 24 meses com a World Carbon Association, de Curitiba, para montar projetos de proteção de manguezais, rios e pesca artesanal. Pelo texto publicado no Diário Oficial de 2/12, não há repasse de dinheiro nem pagamento à associação. 📅 A meta é apresentar em até seis meses um projeto ao Fundo Clima para buscar verba que não precisa ser devolvida, se houver edital aberto."
+   },
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4601-2026_12_024601001491",
+   "fonte": "diario",
+   "data": "2026-12-02",
+   "edicao": "4601",
+   "titulo_original": "-DECRETO Nº 121/2026 DE 01 DE DEZEMBRO DE 2026.\n-DECRETO Nº 122/2026 DE 02 DE DEZEMBRO DE 2026.\n-DECRETO Nº 123/2026 DE 02 DE DEZEMBRO DE 2026.\n-DECRETO Nº 124/2026 DE 02 DE DEZEMBRO DE 2026.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_024601001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_024601001491",
+   "destaque": false,
+   "coletado_em": "2026-12-02T19:09:02+00:00",
+   "paginas": 6,
+   "ia": {
+    "titulo": "Comissão de 9 membros vai acompanhar obra do Hospital Regis Pacheco",
+    "chamada": "Decreto cria grupo para fiscalizar a reforma e ampliação do hospital municipal. Na mesma edição, a Prefeitura troca o assessor de Iluminação Pública.",
+    "resumo": "A Prefeitura de Canavieiras criou nesta quarta-feira (2) uma comissão para acompanhar a reforma e ampliação do Hospital Municipal Regis Pacheco. O Decreto 124/2026, assinado pelo prefeito Paulo Cezar Ramos Carvalho, diz que a obra está ligada a um convênio, um acordo de repasse e cooperação, com a Secretaria da Saúde do Estado da Bahia (nº 102/2026) e ao Contrato nº 130/2026.\n\nSão 9 membros, nenhum remunerado. Cinco vêm da Secretaria de Saúde, incluindo o secretário Josielton Santos de Jesus, que preside o grupo, e as diretoras técnica e administrativa do hospital. Há ainda uma engenheira civil da Secretaria de Obras, a presidente do Conselho Municipal de Saúde, o secretário de Limpeza Pública e o controlador-geral do Município. A comissão poderá visitar o canteiro, ver diários de obra, medições e notas de empenho (o registro de cada gasto reservado), cobrar explicações da empresa e dar opinião sobre pedidos de aditivo, que é o acréscimo de prazo ou de valor ao contrato. Precisa entregar relatórios todo mês.\n\nO decreto não informa o valor da obra, o nome da empresa contratada nem o prazo de entrega. Ele também revoga o Decreto 102/2026, de 31 de agosto, sem dizer o que aquele texto tratava. Os relatórios mensais vão para o prefeito e para o secretário de Saúde, que é o próprio presidente da comissão.\n\nNa mesma edição, Edson Alves dos Santos saiu do cargo de assessor de Infraestrutura e Iluminação Pública (CC 02) em 1º de dezembro e, no dia seguinte, foi nomeado assessor de Comunicação (CC 03). Para a vaga de Iluminação Pública, entrou Enivaldo Costa Passos. Os decretos não informam salários.\n\nO hospital atende toda a cidade. Vale acompanhar se os relatórios mensais da comissão serão divulgados e se a obra vai receber pedidos de aditivo.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Decreto 124/2026 cria a Comissão de Acompanhamento de Obra da reforma e ampliação do Hospital Municipal Regis Pacheco, ligada ao convênio estadual 102/2026 e ao Contrato 130/2026; 9 membros sem remuneração, presidida pelo secretário de Saúde; revoga o Decreto 102/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Josielton Santos de Jesus (presidente da comissão)"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Decreto 121/2026 exonera do cargo de Assessor de Infraestrutura e Iluminação Pública (CC 02)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Edson Alves dos Santos"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Decreto 122/2026 nomeia para o cargo de Assessor de Comunicação (CC 03)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Edson Alves dos Santos"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Decreto 123/2026 nomeia para o cargo de Assessor de Infraestrutura e Iluminação Pública (CC 02)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Enivaldo Costa Passos"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "🏥 A Prefeitura criou uma comissão de 9 pessoas, sem salário extra, para acompanhar a reforma e ampliação do Hospital Regis Pacheco. O grupo, presidido pelo secretário de Saúde, terá de fazer relatórios todo mês e poderá opinar sobre pedidos de mais prazo ou dinheiro na obra. O decreto não informa o valor do contrato nem a empresa responsável."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4600-2026_12_014600001491",
    "fonte": "diario",
