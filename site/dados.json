@@ -1,7 +1,37 @@
 {
- "atualizado_em": "2026-12-04T01:20:00+00:00",
+ "atualizado_em": "2026-12-04T18:08:39+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4604-2026_12_044604001491",
+   "fonte": "diario",
+   "data": "2026-12-04",
+   "edicao": "4604",
+   "titulo_original": "-PROCESSO CME: N°09 /2026 PARECER CME: N°09/2026 CP FOI ENCAMINHADA AO CONSELHO MUNICIPAL DE EDUCAÇÃO DE CANAVIEIRAS/BA, PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO, A PROPOSTA DE CALENDÁRIO LETIVO DO ANO DE 2027, PARA APRECIAÇÃO E ANÁLISE DESTE ÓRGÃO COLEGIADO, CONSIDERANDO A ORGANIZAÇÃO DO ANO ESCOLAR DA REDE PÚBLICA MUNICIPAL DE ENSINO.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_044604001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_044604001491",
+   "destaque": false,
+   "coletado_em": "2026-12-04T18:08:23+00:00",
+   "paginas": 11,
+   "ia": {
+    "titulo": "Conselho de Educação analisa calendário escolar de 2027 da rede municipal",
+    "chamada": "O Diário Oficial publica parecer do Conselho Municipal de Educação sobre o ano letivo de 2027 nas escolas da Prefeitura.",
+    "resumo": "O Diário Oficial de Canavieiras de sexta-feira, 4 de dezembro de 2026 (edição nº 4604), publicou o Parecer nº 09/2026 do Conselho Municipal de Educação (CME), dentro do Processo nº 09/2026. O assunto é a proposta de calendário letivo de 2027, ou seja, a organização dos dias de aula do próximo ano na rede pública municipal.\n\nSegundo o título do ato, foi a Secretaria Municipal de Educação que enviou a proposta ao Conselho. O CME é um órgão colegiado, formado por vários membros que decidem juntos, e cabe a ele analisar o calendário antes que ele valha para as escolas.\n\nO texto que recebemos das 11 páginas da edição traz só cabeçalhos e a certificação digital. Por isso, não constam nele o resultado do parecer, se houve aprovação com ou sem mudanças, nem as datas: início e fim das aulas, férias, recessos ou o número de dias letivos. Também não aparece valor em dinheiro, porque o ato não trata de gasto.\n\nPara as famílias, o calendário é o que define quando os filhos voltam à escola em 2027 e quando param. Vale acompanhar a publicação do calendário completo pela Secretaria de Educação, com as datas das aulas e das pausas, para quem precisa organizar trabalho e rotina da casa.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Parecer CME nº 09/2026 (Processo CME nº 09/2026) sobre a proposta de calendário letivo de 2027 da rede pública municipal, enviada pela Secretaria Municipal de Educação para análise do Conselho Municipal de Educação. O conteúdo do parecer e as datas não constam no texto recebido.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Conselho Municipal de Educação de Canavieiras"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "📅 O Conselho Municipal de Educação de Canavieiras publicou no Diário Oficial de 4 de dezembro o parecer sobre o calendário escolar de 2027 da rede municipal. A proposta foi enviada pela Secretaria de Educação. O texto que chegou até nós não traz as datas de início das aulas nem das férias, então quem tem filho na escola municipal precisa esperar a divulgação do calendário completo."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4603-2026_12_034603001491",
    "fonte": "diario",
