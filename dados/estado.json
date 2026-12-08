@@ -163,6 +163,11 @@
  ],
  "execucoes": [
   {
+   "quando": "2026-12-08T20:11:48+00:00",
+   "novos": 0,
+   "erros": []
+  },
+  {
    "quando": "2026-12-08T18:01:28+00:00",
    "novos": 2,
    "erros": []
@@ -468,11 +473,6 @@
    "erros": [
     "TCM-BA: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://e.tcm.ba.gov.br/epp/ConsultaPublica/listView.seam\nCall log:\n  - navigating to \"https://e.tcm.ba.gov.br/epp/ConsultaPublica/listView.seam\", waiting until \"domcontentloaded\"\n"
    ]
-  },
-  {
-   "quando": "2026-11-22T00:05:03+00:00",
-   "novos": 0,
-   "erros": []
   }
  ]
 }
