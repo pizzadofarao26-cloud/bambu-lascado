@@ -1,7 +1,79 @@
 {
- "atualizado_em": "2026-12-08T00:01:51+00:00",
+ "atualizado_em": "2026-12-08T18:01:28+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4606-2026_12_084606001491",
+   "fonte": "diario",
+   "data": "2026-12-08",
+   "edicao": "4606",
+   "titulo_original": "-DECRETO Nº 125/2026 DE 08 DE DEZEMBRO DE 2026 - REGULAMENTA, NO ÂMBITO DO PODER EXECUTIVO DO MUNICÍPIO DE CANAVIEIRAS, ESTADO DA BAHIA, A APLICAÇÃO DA LEI FEDERAL Nº 13.019, DE 31 DE JULHO DE 2014, ÀS PARCERIAS CELEBRADAS COM ORGANIZAÇÕES DA SOCIEDADE CIVIL, E ESTABELECE NORMAS COMPLEMENTARES.\n-DECRETO Nº 126/2026 DE 08 DE DEZEMBRO DE 2026 - INSTITUI O COMITÊ DE IMPLEMENTAÇÃO E MONITORAMENTO DO PLANO DE TRANSFORMAÇÃO ESTRUTURAL DO HOSPITAL MUNICIPAL RÉGIS PACHECO E ESTABELECE SUAS ATRIBUIÇÕES E SEU FUNCIONAMENTO.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_084606001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_084606001491",
+   "destaque": false,
+   "coletado_em": "2026-12-08T18:00:53+00:00",
+   "paginas": 12,
+   "ia": {
+    "titulo": "Prefeitura cria comitê de 6 pessoas para acompanhar plano do Hospital Régis Pacheco",
+    "chamada": "O grupo vai monitorar metas assumidas pela cidade com o Ministério Público para o hospital. No mesmo dia, saíram novas regras para parcerias com entidades.",
+    "resumo": "A Prefeitura de Canavieiras publicou nesta terça-feira (8 de dezembro de 2026) o Decreto 126/2026, que cria um comitê para acompanhar o Plano de Transformação Estrutural do Hospital Municipal Régis Pacheco. O plano nasce de um compromisso firmado pela cidade com o Ministério Público da Bahia, no procedimento IDEA nº 003.9.124336/2025.\n\nO comitê tem seis integrantes. É coordenado pelo secretário de Saúde, Josielton Santos de Jesus, e reúne a diretora técnica médica, a coordenadora de enfermagem, uma assistente social, a coordenadora do controle de infecção hospitalar e uma representante da Secretaria que cuida dos documentos e do contato com o Ministério Público. As reuniões serão a cada dois meses, e o grupo vai acompanhar metas semestrais: estrutura física, regularidade sanitária, gestão do hospital, segurança do paciente e continuidade do atendimento. Ninguém recebe a mais por participar.\n\nO próprio decreto faz questão de dizer o que o comitê não faz. Ele não contrata, não escolhe prestadores e não mexe em prazos do acordo com o Ministério Público. Também não reabre nem prorroga o Edital de Credenciamento nº 004/2026, que é o cadastro de prestadores de serviço do hospital, com validade de 12 meses. O texto não informa quais são as metas nem os prazos do plano, nem cita valores.\n\nNa mesma edição, o Decreto 125/2026 define regras para parcerias da Prefeitura com associações e entidades sem fins lucrativos. A escolha da entidade deve ser feita, como regra, por chamamento público, uma espécie de seleção aberta. Fica proibido cobrar taxa de administração, o dinheiro deve passar por conta bancária própria e a entidade tem até 90 dias após o fim da parceria para prestar contas.\n\nPara quem depende do Régis Pacheco, vale acompanhar as atas e os relatórios que o comitê promete organizar, e se as metas semestrais serão divulgadas à população, como o decreto recomenda.",
+    "pontos": [
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto 126/2026 cria o Comitê de Implementação e Monitoramento (CIM) do Plano de Transformação Estrutural do Hospital Municipal Régis Pacheco, ligado a compromisso com o Ministério Público da Bahia (procedimento IDEA nº 003.9.124336/2025). Seis integrantes, reuniões bimestrais, sem remuneração.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Josielton Santos de Jesus (secretário de Saúde, coordenador do comitê)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Decreto informa que o comitê não reabre, prorroga nem altera o Edital de Chamamento Público para Credenciamento nº 004/2026 (Processo 077/2026), com validade de 12 meses prorrogável.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto 125/2026 regulamenta parcerias da Prefeitura com organizações da sociedade civil: chamamento público como regra, proibição de taxa de administração, conta bancária específica e prestação de contas em até 90 dias após o fim da parceria.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "A Prefeitura criou um comitê de 6 pessoas para acompanhar o plano de reestruturação do Hospital Régis Pacheco. O plano faz parte de um compromisso da cidade com o Ministério Público, e o grupo vai se reunir a cada dois meses para checar metas como estrutura, segurança do paciente e controle de infecção. O decreto não diz quais são as metas nem os prazos 📅"
+   },
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4605-2026_12_084605001491",
+   "fonte": "diario",
+   "data": "2026-12-08",
+   "edicao": "4605",
+   "titulo_original": "-PORTARIA Nº 219/2026 - CONCEDER LICENÇA-PRÊMIO A SIRLEY MARINHO DE CARVALHO",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_084605001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_084605001491",
+   "destaque": false,
+   "coletado_em": "2026-12-08T18:01:17+00:00",
+   "paginas": 2,
+   "ia": {
+    "titulo": "Prefeitura concede 90 dias de licença-prêmio a professora da rede municipal",
+    "chamada": "Portaria publicada no Diário Oficial de 8 de dezembro garante afastamento remunerado a uma servidora da Educação, com efeito retroativo.",
+    "resumo": "A Prefeitura de Canavieiras concedeu 90 dias de licença-prêmio à professora Sirley Marinho de Carvalho, servidora efetiva da Secretaria de Educação. A Portaria nº 219/2026, assinada pelo secretário de Administração, José Carlos Costa Guimarães, saiu no Diário Oficial de 8 de dezembro de 2026.\n\nLicença-prêmio é um afastamento a que o servidor efetivo tem direito depois de cada período de cinco anos de serviço, chamado quinquênio. Segundo a portaria, esta licença corresponde ao 2º quinquênio da professora. O fundamento citado é o artigo 106 da Lei nº 540/98, o Estatuto dos Funcionários Públicos Municipais de Canavieiras.\n\nA licença vale a partir de 1º de dezembro de 2026, ou seja, a portaria foi publicada uma semana depois do início do afastamento e retroage a essa data. Pelas contas do Olho de Caranguejo, os 90 dias vão até o fim de fevereiro de 2027. O documento não informa valores nem diz quem vai assumir as turmas da professora nesse período.\n\nÉ um ato de rotina na administração de pessoal. Para pais e alunos, o que pode mudar é a substituição em sala no início do ano letivo, informação que não consta na portaria.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 219/2026 concede 90 dias de licença-prêmio, referente ao 2º quinquênio, à professora efetiva da Secretaria de Educação (matrícula 182), com efeitos retroativos a 1º de dezembro de 2026, com base no art. 106 da Lei nº 540/98",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Sirley Marinho de Carvalho"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "post": "📅 A Prefeitura de Canavieiras concedeu 90 dias de licença-prêmio à professora Sirley Marinho de Carvalho, da Secretaria de Educação. A portaria saiu no Diário Oficial de 8 de dezembro, mas vale desde 1º de dezembro. É um direito do servidor efetivo a cada cinco anos de serviço, e este é o segundo período dela."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4604-2026_12_044604001491",
    "fonte": "diario",
