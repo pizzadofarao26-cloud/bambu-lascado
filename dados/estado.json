@@ -114,6 +114,7 @@
   "diario-4604-2026_12_044604001491",
   "diario-4605-2026_12_084605001491",
   "diario-4606-2026_12_084606001491",
+  "diario-4607-2026_12_084607001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -162,6 +163,11 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-08T22:00:46+00:00",
+   "novos": 1,
+   "erros": []
+  },
   {
    "quando": "2026-12-08T20:11:48+00:00",
    "novos": 0,
@@ -466,13 +472,6 @@
    "quando": "2026-11-23T22:39:07+00:00",
    "novos": 0,
    "erros": []
-  },
-  {
-   "quando": "2026-11-23T22:35:01+00:00",
-   "novos": 2,
-   "erros": [
-    "TCM-BA: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://e.tcm.ba.gov.br/epp/ConsultaPublica/listView.seam\nCall log:\n  - navigating to \"https://e.tcm.ba.gov.br/epp/ConsultaPublica/listView.seam\", waiting until \"domcontentloaded\"\n"
-   ]
   }
  ]
 }

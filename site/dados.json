@@ -1,7 +1,55 @@
 {
- "atualizado_em": "2026-12-08T20:11:48+00:00",
+ "atualizado_em": "2026-12-08T22:00:46+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4607-2026_12_084607001491",
+   "fonte": "diario",
+   "data": "2026-12-08",
+   "edicao": "4607",
+   "titulo_original": "-AVISO DE DISPENSA DIRETA DE LICITAÇÃO N° 051/2026 PROCESSO ADMINISTRATIVO N° 104/2026 - Contratação de instituição especializada, sem fins lucrativos, de inquestionável reputação ética e profissional, para prestação de serviços técnicos especializados de planejamento, organização, coordenação, execução e finalização de Concurso Público destinado ao provimento de 297 (duzentas e noventa e sete) vagas efetivas nos quadros da Secretaria Municipal de Educação (213 vagas), Secretaria Municipal de Saúde (74 vagas) e Administração Pública Municipal — Guarda Civil Municipal (10 vagas) do Município de Canavieiras/BA.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_084607001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_084607001491",
+   "destaque": true,
+   "coletado_em": "2026-12-08T22:00:20+00:00",
+   "paginas": 42,
+   "ia": {
+    "titulo": "Prefeitura dispensa licitação para escolher banca de concurso com 297 vagas",
+    "chamada": "Valor do serviço é sigiloso, a taxa de inscrição ficou em branco e as instituições têm três dias para mandar proposta. Veja o que diz o edital.",
+    "resumo": "A Prefeitura de Canavieiras publicou no Diário Oficial de 8 de dezembro de 2026 a Dispensa de Licitação nº 051/2026. Ela vai contratar, sem concorrência aberta, uma instituição sem fins lucrativos para organizar um concurso público com 297 vagas efetivas e cadastro de reserva. Dispensa de licitação é quando a lei permite contratar direto, sem disputa ampla entre empresas. As propostas vão de 9 a 11 de dezembro.\n\nA Educação fica com 213 vagas, sendo 171 para professor dos anos iniciais e 33 para os anos finais. A Saúde tem 74, com destaque para 30 técnicos de enfermagem e 9 dentistas. A Guarda Civil Municipal recebe 10. São 21 cargos ao todo. A banca não recebe dinheiro da Prefeitura: é paga com as taxas de inscrição. A previsão é de 5.000 inscritos. Se forem menos de 4.000 e a arrecadação não cobrir os custos mínimos, a Prefeitura completa a diferença com recursos próprios.\n\nAlguns pontos do próprio documento chamam atenção. O valor estimado do contrato ficou sigiloso, e o valor da taxa de inscrição saiu em branco no texto. O Termo de Referência fala em contrato de 12 meses, mas a minuta do contrato diz 24 meses. A tabela de pagamentos prevê a 2ª e a 3ª parcelas \"5 dias úteis antes\" da prova e da homologação, ou seja, antes do serviço feito. O edital também impede a Prefeitura de romper o contrato durante o concurso, salvo descumprimento comprovado, e deixa com a Prefeitura o pagamento de eventuais condenações na Justiça ligadas ao certame. Há ainda divergências menores: a duração da prova aparece de dois jeitos e o prazo de guarda dos dados aparece como 1 ano e como 5 anos.\n\nPara quem mora aqui, o concurso pode trazer professores, enfermeiros e guardas efetivos para escolas e postos. Vale acompanhar qual instituição será escolhida, o valor do contrato, o preço da inscrição e quantos candidatos vão se inscrever, porque é desse número que depende se a Prefeitura vai precisar pôr dinheiro.",
+    "pontos": [
+     {
+      "tipo": "dispensa",
+      "descricao": "Dispensa de Licitação nº 051/2026 (Processo 104/2026) para contratar instituição sem fins lucrativos que vai organizar o concurso público; propostas de 9 a 11/12/2026; valor estimado mantido em sigilo",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Concurso com 297 vagas efetivas em 21 cargos: 213 na Educação (171 professores anos iniciais, 33 anos finais), 74 na Saúde (30 técnicos de enfermagem, 9 odontólogos, entre outros) e 10 na Guarda Civil Municipal",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Remuneração da banca pelas taxas de inscrição, com previsão de 5.000 inscritos; se forem menos de 4.000 e a arrecadação não cobrir os custos mínimos, a Prefeitura complementa a diferença em até 30 dias",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Pagamento em três parcelas: 50% após homologação das inscrições, 30% e 20% previstas para '5 dias úteis antes' da prova objetiva e da homologação final",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "É uma dispensa de licitação com valor sigiloso, taxa de inscrição em branco, só três dias para propostas e previsão de a Prefeitura cobrir a diferença se houver poucos inscritos. O próprio edital traz divergências, como vigência de 12 meses no Termo de Referência e 24 meses na minuta do contrato, além de parcelas pagas antes das etapas.",
+    "post": "📝 A Prefeitura de Canavieiras vai contratar sem licitação a banca de um concurso com 297 vagas: 213 na Educação, 74 na Saúde e 10 na Guarda Municipal. A banca será paga com as taxas de inscrição, mas o valor do contrato é sigiloso e o preço da inscrição saiu em branco no edital. Se tiver menos de 4.000 inscritos, a Prefeitura cobre a diferença."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4606-2026_12_084606001491",
    "fonte": "diario",
