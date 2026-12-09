@@ -115,6 +115,7 @@
   "diario-4605-2026_12_084605001491",
   "diario-4606-2026_12_084606001491",
   "diario-4607-2026_12_084607001491",
+  "diario-4608-2026_12_094608001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -163,6 +164,11 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-09T18:27:57+00:00",
+   "novos": 1,
+   "erros": []
+  },
   {
    "quando": "2026-12-09T00:06:52+00:00",
    "novos": 0,
@@ -466,11 +472,6 @@
   {
    "quando": "2026-11-25T09:57:54+00:00",
    "novos": 1,
-   "erros": []
-  },
-  {
-   "quando": "2026-11-24T09:55:59+00:00",
-   "novos": 0,
    "erros": []
   }
  ]
