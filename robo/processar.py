@@ -62,7 +62,17 @@ todas as frases no mesmo molde.
 perguntas retóricas no começo e frases de efeito no fim.
 - Nada de travessão (—) para enfeitar; use vírgula ou ponto.
 - Não termine com moral da história nem resumo do que já foi dito. Acabou o fato, acabou o texto.
-- Emoji só no post de rede social, no máximo dois, e só se ajudar a entender (💰 para valor, 📅 para data)."""
+- Emoji só nos textos de rede social, e só se ajudar a entender (💰 valor, 📅 data, 🏥 saúde, 📚 escola).
+
+REDES SOCIAIS (Instagram e Facebook)
+- Quem rola o feed decide em 2 segundos. A primeira linha é o gancho: o fato com o número \
+mais forte, curto, sem pergunta e sem exagero.
+- Depois, frases curtas, uma por linha, com uma linha em branco entre os blocos. Nada de bloco \
+de texto corrido.
+- Traga o "e daí?" para o morador: quem é afetado (professores, quem vai ao hospital, quem quer \
+fazer o concurso), sempre com base no documento.
+- Se o documento deixa algo sem resposta (valor sigiloso, nome que não aparece), diga com calma.
+- Continua valendo tudo acima: fonte única, sem acusação, sem sensacionalismo."""
 
 ESQUEMA = {
     "type": "object",
@@ -88,9 +98,15 @@ ESQUEMA = {
         },
         "merece_atencao": {"type": "boolean", "description": "true só se algo foge do comum: valor alto para o porte da cidade, aditivo grande, dispensa ou inexigibilidade, prazo perdido, números que não fecham, corte em área essencial"},
         "motivo_atencao": {"type": ["string", "null"], "description": "Uma ou duas frases objetivas dizendo o que chama atenção e por quê, sem acusar ninguém"},
+        "tema": {"type": "string", "enum": ["saude", "educacao", "concurso", "pessoal", "contratos", "obras", "dinheiro", "leis", "assistencia", "outro"],
+                 "description": "Assunto principal, para a cor e a etiqueta da arte nas redes. 'pessoal' = nomeação, exoneração, licença, férias; 'dinheiro' = orçamento, crédito, repasse; 'contratos' = licitação, dispensa, contrato, aditivo"},
+        "destaque_numero": {"type": "string", "description": "O número que mais chama atenção, curto, para aparecer grande na arte: '297', 'R$ 1,9 mi', '90', '6'. Vazio se não houver número que importe (datas e números de decreto não servem)"},
+        "destaque_rotulo": {"type": "string", "description": "O que o número significa, até 28 caracteres, minúsculas: 'vagas no concurso', 'dias de licença', 'pessoas no comitê'. Vazio se destaque_numero estiver vazio"},
+        "rede_social": {"type": "string", "description": "Legenda do Instagram e do Facebook, até 700 caracteres, seguindo REDES SOCIAIS: 1ª linha = gancho de até 70 caracteres com um emoji no começo; linha em branco; 2 a 4 linhas curtas com os fatos e os números, cada uma começando com um emoji que ajude a entender; linha em branco; uma linha dizendo quem é afetado ou o que o documento não responde. Não coloque link, hashtag nem pedido de curtir/comentar: o robô acrescenta"},
         "post": {"type": "string", "description": "Texto para o morador colar no WhatsApp, Instagram ou Facebook, até 500 caracteres, com a VOZ HUMANA: começa pelo fato e o número principal, em 2 ou 3 frases de tamanho variado, no máximo 2 emojis, sem 'Fique de olho' nem frase de efeito no fim. Não coloque link nem hashtag: o site acrescenta"},
     },
-    "required": ["titulo", "chamada", "resumo", "pontos", "merece_atencao", "motivo_atencao", "post"],
+    "required": ["titulo", "chamada", "resumo", "pontos", "merece_atencao", "motivo_atencao", "tema",
+                 "destaque_numero", "destaque_rotulo", "rede_social", "post"],
     "additionalProperties": False,
 }
 
@@ -139,7 +155,13 @@ def extrair_texto(pdf: Path) -> tuple[str, int]:
 
 
 def _parece_escaneado(texto: str, n_paginas: int) -> bool:
-    return n_paginas > 0 and len(texto) / n_paginas < 150
+    """True se alguma página (fora a capa) quase não tem texto: é imagem escaneada e só o PDF
+    mostra o que está escrito nela. Ex.: Decreto 127/2026, cuja página 2 é uma foto do decreto."""
+    if n_paginas <= 0:
+        return False
+    paginas = {int(n): t for n, t in re.findall(r"\[Página (\d+)\]\n?(.*?)(?=\n\[Página \d+\]|\Z)", texto or "", re.S)}
+    miolo = range(2, n_paginas + 1) if n_paginas > 1 else [1]
+    return any(len(paginas.get(p, "").strip()) < 400 for p in miolo)
 
 
 def resumir(item: dict, pdf: Path | None) -> dict | None:
@@ -159,12 +181,19 @@ def resumir(item: dict, pdf: Path | None) -> dict | None:
         texto = item.get("transcricao") or ""
         if texto and not _parece_escaneado(texto, item.get("paginas", 1)):
             conteudo.append({"type": "text", "text": "Texto do documento oficial:\n\n" + texto})
-        elif pdf.stat().st_size < 30 * 1024 * 1024:
-            # PDF escaneado: o Claude lê a imagem das páginas e também transcreve.
+        elif pdf.stat().st_size < 30 * 1024 * 1024 and item.get("paginas", 1) <= 90:
+            # Alguma página é imagem (escaneada): o Claude lê o PDF inteiro, texto e imagens.
             conteudo.append({"type": "document", "source": {
                 "type": "base64", "media_type": "application/pdf",
                 "data": base64.standard_b64encode(pdf.read_bytes()).decode()}})
-            instrucao += " O documento está escaneado; leia as páginas com atenção."
+            instrucao += (" Parte do documento está escaneada (páginas em imagem): leia todas as páginas com "
+                          "atenção, inclusive nomes, cargos e valores que só aparecem na imagem.")
+        elif texto:
+            # PDF grande demais para mandar inteiro: vai o texto, com aviso para não afirmar o que não leu.
+            conteudo.append({"type": "text", "text": "Texto do documento oficial (algumas páginas são imagem e "
+                             "NÃO estão neste texto):\n\n" + texto})
+            instrucao += (" Algumas páginas do documento são imagens que você não recebeu: nunca diga que um "
+                          "nome, valor ou trecho 'não consta'; diga apenas que não foi possível ler essas páginas.")
     conteudo.append({"type": "text", "text": instrucao})
 
     resposta = cliente.beta.messages.create(

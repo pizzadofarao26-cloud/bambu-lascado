@@ -101,6 +101,7 @@ input.campo{flex:1 1 220px}
 .pill.bad{color:var(--bad)}.pill.ok{color:var(--ok)}.pill.warn{color:var(--warn)}.pill.info{color:var(--info)}.pill.neutro{color:var(--muted)}
 .item h3{margin:0;font-size:21px;font-weight:700;line-height:1.25;letter-spacing:-.01em;overflow-wrap:anywhere}
 .item h3 a{color:inherit;text-decoration:none}
+.correcao{margin:10px 0 0;padding:10px 14px;border-left:4px solid var(--warn);background:var(--soft);border-radius:0 10px 10px 0;font-size:14px;color:var(--ink)}
 .item h3 a:hover{text-decoration:underline;text-decoration-color:var(--casco)}
 .chamada{margin:0;font-size:17px;max-width:62ch;color:var(--ink)}
 .sinais{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--muted)}
@@ -553,7 +554,8 @@ function filtrados(){
   return ITENS.filter(it => (filtro === "todos" || it.fonte === filtro) && (!so || it.destaque) &&
     (!q || semAcento(JSON.stringify([it.titulo_original, it.ia, it.parlamentar, it.documentos])).includes(q)));
 }
-const artigo = it => `<article class="item" id="${esc(it.id)}"><div class="meta">${meta(it)}</div><h3>${esc(titulo(it))}</h3>${corpoItem(it)}</article>`;
+const correcao = it => it.ia?.corrigido_em ? `<p class="correcao"><b>Matéria corrigida em ${dataBR(it.ia.corrigido_em)}.</b> A primeira versão não tinha lido as páginas do Diário Oficial que vieram como imagem e dizia que algumas informações não constavam. O texto foi refeito com o documento completo.</p>` : "";
+const artigo = it => `<article class="item" id="${esc(it.id)}"><div class="meta">${meta(it)}</div><h3>${esc(titulo(it))}</h3>${correcao(it)}${corpoItem(it)}</article>`;
 const linkItem = it => "#" + encodeURIComponent(it.id);
 function primeiraFrase(t, max = 130){
   t = String(t || "").trim(); if (!t) return "";

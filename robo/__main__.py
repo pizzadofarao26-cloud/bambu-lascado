@@ -50,13 +50,18 @@ def _publicar_site(todos, erros):
     return agora
 
 
-def resumir_pendentes(n: int, fonte: str | None) -> int:
+def resumir_pendentes(n: int, fonte: str | None, ids=None) -> int:
     """Gera resumos para itens antigos (sem baixar nada de novo, exceto o PDF do Diário se preciso)."""
     if not config.ANTHROPIC_API_KEY:
         print("Falta ANTHROPIC_API_KEY (no arquivo .env ou nas variáveis de ambiente).")
         return 1
     todos = _ler(config.ARQ_ITENS, [])
-    pend = [i for i in todos if not i.get("ia") and (not fonte or i["fonte"] == fonte)]
+    if ids is not None:   # --refazer: só os itens pedidos, mesmo que já tenham matéria
+        for i in todos:
+            if i["id"] in ids and i.get("ia"):
+                i["ia_anterior_em"] = i.get("coletado_em")
+                i["ia"] = None
+    pend = [i for i in todos if not i.get("ia") and (not fonte or i["fonte"] == fonte) and (ids is None or i["id"] in ids)]
     pend.sort(key=lambda i: i.get("data", ""), reverse=True)    # mais novos primeiro
     pend.sort(key=lambda i: not i.get("destaque"))              # destaques na frente
     erros, feitos = [], 0
@@ -78,6 +83,8 @@ def resumir_pendentes(n: int, fonte: str | None) -> int:
         try:
             item["ia"] = processar.resumir(item, pdf)
             feitos += bool(item["ia"])
+            if item["ia"] and item.pop("ia_anterior_em", None):   # avisa no site que a matéria foi corrigida
+                item["ia"]["corrigido_em"] = datetime.now(timezone.utc).date().isoformat()
         except Exception as e:
             traceback.print_exc()
             erros.append(f"IA {item['id']}: {e}")
@@ -98,11 +105,22 @@ def main():
     ap.add_argument("--resumir-pendentes", type=int, metavar="N", default=0,
                     help="só gera resumos para N itens já coletados que ainda não têm resumo")
     ap.add_argument("--fonte", choices=["diario", "tcm", "emendas"], help="limita --resumir-pendentes a uma fonte")
+    ap.add_argument("--refazer", action="store_true",
+                    help="refaz as matérias listadas em dados/refazer.json (ex.: depois de achar um erro) e esvazia a lista")
     args = ap.parse_args()
     if args.sem_ia:
         config.ANTHROPIC_API_KEY = ""
     if args.resumir_pendentes:
         return resumir_pendentes(args.resumir_pendentes, args.fonte)
+    if args.refazer:
+        arq = config.PASTA_DADOS / "refazer.json"
+        ids = _ler(arq, [])
+        if not ids:
+            print("Nada para refazer.")
+            return 0
+        r = resumir_pendentes(len(ids), None, ids=set(ids))
+        _gravar(arq, [i for i in ids if not next((x for x in _ler(config.ARQ_ITENS, []) if x["id"] == i and x.get("ia")), None)])
+        return r
 
     estado = _ler(config.ARQ_ESTADO, {"vistos": [], "execucoes": []})
     vistos = set(estado["vistos"])
