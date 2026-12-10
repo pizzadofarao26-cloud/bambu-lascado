@@ -35,7 +35,7 @@ LETRAS = Path(__file__).parent / "letras"
 POR_RODADA = 3          # no máximo 3 posts por rodada (12 por dia): não encher o feed de quem segue
 DIAS_VALIDADE = 3       # matéria com mais de 3 dias não vai mais para o Instagram
 NOME = {"diario": "Diário Oficial", "tcm": "TCM-BA", "emendas": "Emenda federal"}
-TAGS = "#Canavieiras #OlhoDeCaranguejo"
+TAGS = "#Canavieiras #OlhoDeCaranguejo #SulDaBahia #TransparênciaPública"
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -111,12 +111,116 @@ def chamada(it) -> str:
     return primeira_frase(primeira_linha(it.get("titulo_original")), 160)
 
 
-def legenda(it) -> str:
-    fim = f"\n\nMatéria completa no site (link na bio):\n{link(it)}\n\n{TAGS}"
+# Assunto da matéria: dá a cor da arte, a etiqueta, o emoji do gancho e uma hashtag a mais.
+TEMAS_ASSUNTO = {   # rótulo, emoji, hashtag, cor de fundo, cor de destaque
+    "saude":       ("SAÚDE", "🏥", "#Saúde", "#0b4a52", "#e2563b"),
+    "educacao":    ("EDUCAÇÃO", "📚", "#Educação", "#1f3b7a", "#f2b632"),
+    "concurso":    ("CONCURSO", "📝", "#Concurso", "#3d1f6b", "#f2b632"),
+    "pessoal":     ("SERVIDORES", "👥", "#ServidorPúblico", "#2f3e46", "#e07a3a"),
+    "contratos":   ("CONTRATOS", "📄", "#Licitação", "#540612", "#d23c18"),
+    "obras":       ("OBRAS", "🚧", "#Obras", "#6b3a0e", "#f2b632"),
+    "dinheiro":    ("DINHEIRO PÚBLICO", "💰", "#DinheiroPúblico", "#12452f", "#d9a21b"),
+    "leis":        ("LEIS E DECRETOS", "⚖️", "#Leis", "#540612", "#d23c18"),
+    "assistencia": ("ASSISTÊNCIA SOCIAL", "🤝", "#AssistênciaSocial", "#7a1f4b", "#f2b632"),
+    "outro":       ("PREFEITURA", "🏛️", "", "#540612", "#d23c18"),
+}
+PALAVRAS_TEMA = [   # quando a IA não disse o assunto (matérias antigas), adivinha pelo título
+    ("concurso", r"concurso|processo seletivo|banca"),
+    ("saude", r"sa[úu]de|hospital|posto|m[ée]dic|vacina|enferm"),
+    ("educacao", r"escola|educa[çc]|professor|aluno|creche|ensino"),
+    ("obras", r"obra|pavimenta|reforma|constru"),
+    ("assistencia", r"assist[êe]ncia social|cras|fam[íi]lias|bolsa"),
+    ("pessoal", r"nomeia|nomea|exonera|licen[çc]a|f[ée]rias|servidor|cargo|portaria"),
+    ("contratos", r"contrat|licita|dispensa|aditivo|preg[ãa]o|inexigib"),
+    ("dinheiro", r"cr[ée]dito|or[çc]amento|remaneja|repasse|emenda|r\$"),
+    ("leis", r"\blei\b|decreto"),
+]
+
+
+def tema(it) -> str:
+    t = (it.get("ia") or {}).get("tema")
+    if t in TEMAS_ASSUNTO:
+        return t
+    if it["fonte"] == "emendas":
+        return "dinheiro"
+    texto = f"{titulo(it)} {chamada(it)}".lower()
+    return next((k for k, rx in PALAVRAS_TEMA if re.search(rx, texto)), "outro")
+
+
+def destaque(it) -> tuple[str, str]:
+    """(número, o que ele significa) para a arte. Vem da IA; nas matérias antigas, sai do título."""
     ia = it.get("ia") or {}
-    if ia.get("post"):
-        t = re.sub(r"\n*(👉[^\n]*|#Canavieiras[^\n]*)$", "", ia["post"], flags=re.I | re.M)
-        return re.sub(r"\n*Fique de olho!?\s*$", "", t, flags=re.I).strip() + fim
+    if ia.get("destaque_numero"):
+        return ia["destaque_numero"], ia.get("destaque_rotulo") or ""
+    if it["fonte"] == "emendas" and it.get("valor"):
+        return _numero(it), "em emenda Pix"
+    m = re.search(r"(\d[\d.]*)\s+(vagas|dias|pessoas|servidores|professores|alunos|escolas|meses|leitos|integrantes|cargos|contratos|famílias)", titulo(it), re.I)
+    if m:
+        return m[1], m[2].lower()
+    m = re.search(r"R\$\s?[\d.,]+(?:\s?(?:mil|milhão|milhões|mi|bi))?", titulo(it))
+    return (m[0], "") if m else ("", "")
+
+
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿️]+\\s*")
+
+
+def _frases(t) -> list[str]:
+    t = re.sub(r"\s+([.,;:!?])", r"\1", EMOJI.sub(" ", str(t or ""))).strip()
+    fr = [f.strip() for f in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9“\"])", t) if f.strip()]
+    return [f if re.search(r"[.!?…:\"”)]$", f) else f + "." for f in fr]
+
+
+def _palavras(t) -> set:
+    return set(re.findall(r"\w+", t.lower()))
+
+
+def _pedido(it) -> str:
+    """Convite para comentar/compartilhar, variando de post para post (e combinando com o assunto)."""
+    tm = tema(it)
+    proprios = {
+        "concurso": "📌 Vai fazer o concurso? Salve este post e marque quem também vai.",
+        "educacao": "👩‍🏫 Conhece alguém da rede municipal de ensino? Mande para essa pessoa.",
+        "saude": "🏥 Usa o hospital ou o posto da cidade? Mande para quem também usa.",
+        "pessoal": "👥 Trabalha na Prefeitura? Compartilhe com os colegas.",
+    }
+    gerais = [
+        "📲 Mande para quem mora em Canavieiras e precisa saber disso.",
+        "💬 O que você acha? Comente aqui embaixo.",
+        "🔖 Salve este post para acompanhar o caso.",
+        "🔁 Compartilhe: informação pública é de todo mundo.",
+    ]
+    opcoes = ([proprios[tm]] if tm in proprios else []) + gerais
+    return opcoes[sum(ord(c) * (i + 1) for i, c in enumerate(it["id"])) % len(opcoes)]
+
+
+def legenda(it, facebook=False) -> str:
+    """Gancho na 1ª linha, frases curtas separadas, convite e link. Fiel ao que o site publicou."""
+    ia = it.get("ia") or {}
+    tm = tema(it)
+    rotulo, emoji, tag = TEMAS_ASSUNTO[tm][:3]
+    if ia.get("rede_social"):   # matérias novas: a IA já escreve no formato de rede social
+        corpo = re.sub(r"\n*(#\w[^\n]*|👉[^\n]*)\s*$", "", ia["rede_social"].strip())
+    else:
+        if ia.get("post"):
+            frases = _frases(ia["post"])
+        elif it["fonte"] == "tcm" or it["fonte"] == "emendas":
+            frases = _frases(_texto_fonte(it))
+        else:
+            frases = _frases(f"Saiu no Diário Oficial de Canavieiras de {data_br(it.get('data'))}, edição {it.get('edicao')}.")
+        frases = [f for f in frases if not re.fullmatch(r"fique de olho!?\.?", f, re.I)]
+        if frases and len(_palavras(frases[0]) - _palavras(titulo(it))) < 6:
+            frases = frases[1:]
+        corpo = f"{emoji} {titulo(it)}\n\n" + "\n\n".join(frases[:4])
+        if ia.get("merece_atencao") and ia.get("motivo_atencao"):
+            corpo += f"\n\n⚠️ Chama atenção: {_frases(ia['motivo_atencao'])[0]}"
+    url = f"https://{link(it)}" if facebook else link(it)
+    leia = f"🔗 Matéria completa: {url}" if facebook else f"🔗 Matéria completa no link da bio\n👉 {url}"
+    fonte = "\n📎 Fonte: Transferegov (governo federal)." if it["fonte"] == "emendas" else ""
+    return f"{corpo}{fonte}\n\n{_pedido(it)}\n\n{leia}\n\n{TAGS}{' ' + tag if tag else ''}"
+
+
+def _texto_fonte(it) -> str:
+    """Texto das matérias do TCM e das emendas (sem IA), em frases curtas."""
     if it["fonte"] == "tcm":
         quem = "A Câmara de Vereadores de Canavieiras" if re.search("camara", it.get("unidade", ""), re.I) else "A Prefeitura de Canavieiras"
         c = it.get("competencia") or ""
@@ -125,19 +229,15 @@ def legenda(it) -> str:
                 f"a prestação de contas de {MESES[int(c[:2]) - 1]} de {c[3:]}" if re.fullmatch(r"\d{2}/\d{4}", c) else
                 f"a prestação de contas de {c}")
         if re.search("fora do prazo", it.get("status") or "", re.I):
-            corpo = f"{quem} mandou {oque} para o Tribunal de Contas dos Municípios em {it.get('data_envio')}. O próprio TCM marcou a entrega como fora do prazo."
-        else:
-            corpo = f"{quem} mandou {oque} para o Tribunal de Contas dos Municípios em {it.get('data_envio')}, e o TCM registrou a entrega como {(it.get('status') or '').lower()}."
-        return corpo + fim
-    if it["fonte"] == "emendas":
-        dt = it.get("detalhes") or {}
-        t = f"💰 {it.get('parlamentar')} indicou {brl(it.get('valor'))} em emenda Pix para Canavieiras em {it.get('ano')}."
-        if dt.get("pagamentos"):
-            t += f" O governo federal pagou o valor em {data_br(dt['pagamentos'][-1]['data'])}."
-        elif re.search("impedido", it.get("situacao") or "", re.I):
-            t += " O dinheiro ainda não saiu: a emenda está impedida no Transferegov."
-        return t + "\n\nFonte: Transferegov." + fim
-    return f"Saiu no Diário Oficial de Canavieiras de {data_br(it.get('data'))}, edição {it.get('edicao')}: {titulo(it)}." + fim
+            return f"{quem} mandou {oque} para o Tribunal de Contas dos Municípios em {it.get('data_envio')}. O próprio TCM marcou a entrega como fora do prazo."
+        return f"{quem} mandou {oque} para o Tribunal de Contas dos Municípios em {it.get('data_envio')}. O TCM registrou a entrega como {(it.get('status') or '').lower()}."
+    dt = it.get("detalhes") or {}
+    t = f"{it.get('parlamentar')} indicou {brl(it.get('valor'))} em emenda Pix para Canavieiras em {it.get('ano')}."
+    if dt.get("pagamentos"):
+        t += f" O governo federal pagou o valor em {data_br(dt['pagamentos'][-1]['data'])}."
+    elif re.search("impedido", it.get("situacao") or "", re.I):
+        t += " O dinheiro ainda não saiu: a emenda está impedida no Transferegov."
+    return t
 
 
 # ---------- imagem 1080x1350, igual à do botão Instagram do site ----------
@@ -213,14 +313,37 @@ def _pilula(d, x, y, texto, fundo, cor):
     return y + 70
 
 
+def _mistura(a, b, f):
+    a, b = [int(a[i:i + 2], 16) for i in (1, 3, 5)], [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * f):02x}" for x, y in zip(a, b))
+
+
+def _cores(it):
+    """Diário: cor pelo assunto (saúde, escola, concurso...). TCM e emendas mantêm a cor da fonte."""
+    if it["fonte"] != "diario":
+        return TEMAS[it["fonte"]]
+    fundo, dest = TEMAS_ASSUNTO[tema(it)][3:5]
+    return {"fundo": fundo, "destaque": dest, "rotulo": _mistura(dest, "#ffffff", .35), "texto": "#fff8ec",
+            "sub": _mistura(fundo, "#ffffff", .82), "claro": _mistura(fundo, "#fbf6ec", .93), "escuro": _mistura(fundo, "#000000", .3)}
+
+
+def _sobre(fundo, t):
+    r, g, b = [int(fundo[i:i + 2], 16) for i in (1, 3, 5)]
+    return t["escuro"] if (0.299 * r + 0.587 * g + 0.114 * b) > 160 else t["texto"]
+
+
 def desenhar(it, destino: Path, estilo: int = 0):
-    """Três layouts que se revezam (0 clássico, 1 caranguejo grande, 2 faixa) e uma cor por fonte."""
+    """Quatro layouts que se revezam (0 clássico, 1 caranguejo grande, 2 faixa, 3 número gigante),
+    com a cor do assunto e o número que mais importa em destaque."""
     W, H, M = 1080, 1350, 84
-    t = TEMAS.get(it["fonte"], TEMAS["diario"])
-    estilo %= 3
+    t = _cores(it)
+    num, num_rot = destaque(it)
+    estilo %= 4
+    if estilo == 3 and not num:
+        estilo = 0
     img = Image.new("RGB", (W, H), t["claro"] if estilo == 2 else t["fundo"])
     d = ImageDraw.Draw(img)
-    rot = NOME.get(it["fonte"], "") + (f" · {data_br(it.get('data'))}" if it["fonte"] == "diario" else "")
+    rot = TEMAS_ASSUNTO[tema(it)][0] + " · " + NOME.get(it["fonte"], "") + (f" · {data_br(it.get('data'))[:5]}" if it["fonte"] == "diario" else "")
     selo = _selo(it)
     marca = _fonte("Bricolage.ttf", 38, 700)
     fr = _fonte("PublicSans.ttf", 32, 600)
@@ -234,7 +357,7 @@ def desenhar(it, destino: Path, estilo: int = 0):
         d.text((M, 96), "Olho de Caranguejo", font=marca, fill=t["claro"])
         d.text((M, 150), rot.upper(), font=fr, fill=t["rotulo"])
         y = 340
-        if selo: y = _pilula(d, M, 260, selo, t["destaque"], t["texto"]) + 10
+        if selo: y = _pilula(d, M, 260, selo, t["destaque"], _sobre(t["destaque"], t)) + 10
         ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 560)
         cor_tit, cor_sub, lim = t["texto"], t["sub"], H - 260
     elif estilo == 1:    # caranguejo grande espiando no canto de baixo
@@ -244,19 +367,42 @@ def desenhar(it, destino: Path, estilo: int = 0):
         d.rectangle([0, H - 150, W, H], fill=t["escuro"])
         d.text((M, 80), rot.upper(), font=fr, fill=t["rotulo"])
         y = 150
-        if selo: y = _pilula(d, M, 140, selo, t["destaque"], t["texto"])
+        if selo: y = _pilula(d, M, 140, selo, t["destaque"], _sobre(t["destaque"], t))
         ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 600, maior=88)
         cor_tit, cor_sub, lim = t["texto"], t["sub"], H - 520
+    elif estilo == 3:    # número gigante: o dado mais forte ocupa o alto da arte
+        d.rectangle([0, H - 150, W, H], fill=t["destaque"])
+        c = _caranguejo(190)
+        if c: img.paste(c, (W - M - 190, 60), c)
+        d.text((M, 80), rot.upper(), font=fr, fill=t["rotulo"])
+        tam_n = 300
+        while tam_n > 140 and d.textlength(num, font=_fonte("Bricolage.ttf", tam_n, 800)) > W - 2 * M:
+            tam_n -= 20
+        d.text((M, 150), num, font=_fonte("Bricolage.ttf", tam_n, 800), fill=t["destaque"])
+        y = 150 + tam_n * 1.05
+        if num_rot:
+            d.text((M, y), num_rot.upper(), font=_fonte("PublicSans.ttf", 46, 800), fill=t["texto"])
+            y += 80
+        d.rectangle([M, y + 10, M + 140, y + 18], fill=t["destaque"])
+        y += 60
+        if selo: y = _pilula(d, M, y, selo, t["destaque"], _sobre(t["destaque"], t))
+        ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, H - 300 - y, maior=64, menor=40)
+        cor_tit, cor_sub, lim = t["texto"], t["sub"], H - 250
     else:                # faixa: número grande no alto, texto escuro em fundo claro
         d.rectangle([0, 0, W, 400], fill=t["fundo"])
         d.rectangle([0, H - 150, W, H], fill=t["fundo"])
         c = _caranguejo(200)
         if c: img.paste(c, (W - M - 200, 60), c)
         d.text((M, 70), rot.upper(), font=fr, fill=t["rotulo"])
-        num = _numero(it)
-        if num: d.text((M, 140), num, font=_fonte("Bricolage.ttf", 150, 800), fill=t["texto"])
+        if num:
+            f150 = _fonte("Bricolage.ttf", 150, 800)
+            d.text((M, 130), num, font=f150, fill=t["texto"])
+            if num_rot:
+                d.text((M, 300), num_rot.upper(), font=_fonte("PublicSans.ttf", 38, 800), fill=t["rotulo"])
+        else:
+            d.text((M, 150), TEMAS_ASSUNTO[tema(it)][0], font=_fonte("Bricolage.ttf", 110, 800), fill=t["texto"])
         y = 450
-        if selo: y = _pilula(d, M, 440, selo, t["destaque"], t["texto"])
+        if selo: y = _pilula(d, M, 440, selo, t["destaque"], _sobre(t["destaque"], t))
         ft, linhas, tam = _titulo_ajustado(d, titulo(it), W - 2 * M, 440, maior=72, menor=44)
         cor_tit, cor_sub, lim = t["escuro"], t["fundo"], H - 230
 
@@ -270,7 +416,8 @@ def desenhar(it, destino: Path, estilo: int = 0):
             break
         d.text((M, y), l, font=fc, fill=cor_sub)
         y += 54
-    d.text((M, H - 98), "Leia completo: olhodecaranguejo.com.br", font=rodape, fill=t["texto"])
+    faixa = t["destaque"] if estilo in (0, 3) else t["escuro"] if estilo == 1 else t["fundo"]
+    d.text((M, H - 98), "Leia completo: olhodecaranguejo.com.br", font=rodape, fill=_sobre(faixa, t))
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=88, optimize=True)
 
@@ -353,9 +500,7 @@ FB_TOKEN = config.FACEBOOK_TOKEN.strip()
 
 
 def legenda_fb(it) -> str:
-    t = legenda(it)
-    return t.replace(f"Matéria completa no site (link na bio):\n{link(it)}",
-                     f"Matéria completa: https://{link(it)}")
+    return legenda(it, facebook=True)
 
 
 def _token_pagina():
