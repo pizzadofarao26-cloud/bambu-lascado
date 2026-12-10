@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-10T00:14:46+00:00",
+ "atualizado_em": "2026-12-10T01:27:18+00:00",
  "erros": [],
  "itens": [
   {
@@ -15,20 +15,25 @@
    "coletado_em": "2026-12-09T18:27:42+00:00",
    "paginas": 2,
    "ia": {
-    "titulo": "Prefeitura nomeia assessor adjunto de recrutamento de pessoal no Decreto 127",
-    "chamada": "Decreto publicado nesta quarta-feira cria uma nomeação para a área de recrutamento da Prefeitura. O texto disponível deixa lacunas importantes.",
-    "resumo": "A Prefeitura de Canavieiras publicou no Diário Oficial desta quarta-feira, 9 de dezembro de 2026 (edição nº 4608), o Decreto nº 127/2026. Ele nomeia um assessor adjunto de recrutamento de pessoal, cargo ligado à seleção e contratação de servidores da cidade. A ementa, o resumo que abre o decreto, diz ainda que o ato \"dá outras providências\".\n\nO texto do decreto não aparece na versão da edição a que o Olho de Caranguejo teve acesso. A página 2, onde ele deveria estar, traz só o cabeçalho e a certificação digital. Por isso o documento não informa o nome da pessoa nomeada, o salário do cargo, a data de início nem quais seriam as \"outras providências\".\n\nNomear assessor é um ato comum de qualquer governo. Os cargos de assessoria costumam ser de livre escolha do prefeito, sem concurso. O que falta aqui é a informação básica para o morador saber quem assumiu a função e quanto ela custa à folha de pagamento.\n\nVale conferir a íntegra da edição nº 4608 no site oficial da Prefeitura, pelo QR Code indicado no próprio diário, para saber quem foi nomeado e se o decreto traz mais alguma medida além da nomeação.",
+    "titulo": "Prefeitura nomeia assessor de recrutamento com efeito desde 1º de dezembro",
+    "chamada": "Decreto publicado no dia 9 cria efeito retroativo para nomeação na Secretaria de Administração. O salário do cargo não aparece no texto.",
+    "resumo": "O prefeito Paulo Cézar Ramos Carvalho nomeou Wenderson dos Santos Costa para o cargo de Assessor Adjunto de Recrutamento e Contratos de Pessoal, na Secretaria de Administração. A nomeação está no Decreto nº 127/2026, assinado e publicado no Diário Oficial de 9 de dezembro de 2026, edição 4608.\n\nO cargo é de símbolo CC03. CC é a sigla usada para cargo comissionado, aquele de livre nomeação, sem concurso. O decreto vale a partir da publicação, mas \"retroage\" os efeitos a 1º de dezembro. Na prática, a nomeação conta como se tivesse começado oito dias antes de o ato sair no Diário Oficial.\n\nO documento não informa o salário do cargo CC03, nem quantas vagas de assessor adjunto existem na estrutura da Prefeitura. Há também pequenas diferenças de redação: o título fala em \"Recrutamento de Pessoal\", e o artigo 1º fala em \"Recrutamento e Contratos de Pessoal\". O texto diz ainda \"fica nomeada\" e, logo depois, \"o Sr.\".\n\nO cargo fica na área que cuida de contratação de pessoal da Prefeitura. Para saber quanto essa nomeação custa por mês, é preciso conferir a tabela de vencimentos dos cargos comissionados e a folha de pagamento de dezembro.",
     "pontos": [
      {
       "tipo": "pessoal",
-      "descricao": "Decreto nº 127/2026, de 9 de dezembro de 2026: nomeia assessor adjunto de recrutamento de pessoal do Município de Canavieiras e dá outras providências. Nome do nomeado, salário e demais providências não constam no texto disponível.",
+      "descricao": "Nomeação para o cargo comissionado de Assessor Adjunto de Recrutamento e Contratos de Pessoal (símbolo CC03), na Secretaria de Administração, pelo Decreto nº 127/2026, com efeitos retroativos a 1º de dezembro de 2026",
       "valor_reais": null,
-      "empresa_ou_pessoa": null
+      "empresa_ou_pessoa": "Wenderson dos Santos Costa"
      }
     ],
     "merece_atencao": false,
     "motivo_atencao": null,
-    "post": "A Prefeitura de Canavieiras nomeou um assessor adjunto de recrutamento de pessoal pelo Decreto 127/2026, publicado no Diário Oficial de 9 de dezembro 📅. A versão da edição que chegou até nós não traz o texto do decreto. Por isso ainda não dá para saber o nome da pessoa, o salário do cargo nem quais são as \"outras providências\" citadas no título."
+    "tema": "pessoal",
+    "destaque_numero": "",
+    "destaque_rotulo": "",
+    "rede_social": "👤 Prefeitura nomeia novo assessor de recrutamento de pessoal\n\n📄 Decreto nº 127/2026 nomeia Wenderson dos Santos Costa\n🏛️ Cargo comissionado CC03, na Secretaria de Administração\n📅 Publicado em 9/12, mas vale desde 1º de dezembro\n\nO decreto não informa o salário do cargo.",
+    "post": "A Prefeitura de Canavieiras nomeou Wenderson dos Santos Costa como Assessor Adjunto de Recrutamento e Contratos de Pessoal, cargo comissionado CC03 na Secretaria de Administração. O decreto saiu no dia 9 de dezembro, mas a nomeação vale desde o dia 1º. O salário do cargo não aparece no texto. 📄",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
@@ -165,20 +170,49 @@
    "coletado_em": "2026-12-04T18:08:23+00:00",
    "paginas": 11,
    "ia": {
-    "titulo": "Conselho de Educação analisa calendário escolar de 2027 da rede municipal",
-    "chamada": "O Diário Oficial publica parecer do Conselho Municipal de Educação sobre o ano letivo de 2027 nas escolas da Prefeitura.",
-    "resumo": "O Diário Oficial de Canavieiras de sexta-feira, 4 de dezembro de 2026 (edição nº 4604), publicou o Parecer nº 09/2026 do Conselho Municipal de Educação (CME), dentro do Processo nº 09/2026. O assunto é a proposta de calendário letivo de 2027, ou seja, a organização dos dias de aula do próximo ano na rede pública municipal.\n\nSegundo o título do ato, foi a Secretaria Municipal de Educação que enviou a proposta ao Conselho. O CME é um órgão colegiado, formado por vários membros que decidem juntos, e cabe a ele analisar o calendário antes que ele valha para as escolas.\n\nO texto que recebemos das 11 páginas da edição traz só cabeçalhos e a certificação digital. Por isso, não constam nele o resultado do parecer, se houve aprovação com ou sem mudanças, nem as datas: início e fim das aulas, férias, recessos ou o número de dias letivos. Também não aparece valor em dinheiro, porque o ato não trata de gasto.\n\nPara as famílias, o calendário é o que define quando os filhos voltam à escola em 2027 e quando param. Vale acompanhar a publicação do calendário completo pela Secretaria de Educação, com as datas das aulas e das pausas, para quem precisa organizar trabalho e rotina da casa.",
+    "titulo": "Conselho propõe antecipar início das aulas de 2027 para 17 de fevereiro",
+    "chamada": "Conselho de Educação aprovou o calendário escolar de 2027 e as regras de matrícula, mas pediu mudanças. Uma delas mexe com a volta às aulas.",
+    "resumo": "O Conselho Municipal de Educação de Canavieiras aprovou, em 19 de novembro de 2026, a proposta de calendário escolar de 2027 da rede municipal e sugeriu antecipar o início das aulas de 22 para 17 de fevereiro. Os pareceres saíram no Diário Oficial de 4 de dezembro. O calendário mantém 200 dias letivos e 800 horas de aula no ano.\n\nCom a antecipação, a Jornada Pedagógica, que é o período de planejamento dos professores, ficaria em 11 e 12 de fevereiro para toda a rede e em 15 e 16 de fevereiro dentro de cada escola. Os três dias a mais que sobram no calendário seriam usados assim: 25 de março (Quinta-feira Santa), 28 de maio (ponto facultativo após Corpus Christi) e um dia livre para a gestão decidir. O Conselho também pediu tirar do calendário a legenda de sábados letivos, porque não há nenhum previsto.\n\nAs escolas do campo receberam atenção especial. O parecer recomenda organizar antes o transporte escolar e a merenda para que os alunos da zona rural comecem as aulas no mesmo dia que os da sede, cumpram a jornada diária completa e os 200 dias, sem encerrar o ano mais cedo. Pede ainda transporte para os profissionais do campo participarem da Jornada Pedagógica à noite.\n\nNo mesmo dia, o Conselho aprovou com ressalvas a portaria de matrículas e rematrículas de 2027, enviada pela Secretaria em outubro. A aprovação depende de ajustes: incluir as normas das escolas do campo, atualizar referências ao Plano Nacional de Educação e à Educação de Jovens e Adultos, e corrigir erros de digitação, concordância e numeração. O documento publicado não traz as datas da matrícula.\n\nOs dois pareceres ainda aparecem com o campo de homologação, que é a aprovação final do secretário de Educação, Tiago Souza Santos, em branco. Para pais e alunos, vale acompanhar a publicação do calendário definitivo e da portaria de matrícula com as datas.",
     "pontos": [
      {
       "tipo": "outro",
-      "descricao": "Parecer CME nº 09/2026 (Processo CME nº 09/2026) sobre a proposta de calendário letivo de 2027 da rede pública municipal, enviada pela Secretaria Municipal de Educação para análise do Conselho Municipal de Educação. O conteúdo do parecer e as datas não constam no texto recebido.",
+      "descricao": "Parecer CME nº 09/2026 aprova o calendário letivo de 2027, com 200 dias letivos, e sugere antecipar o início das aulas de 22 para 17 de fevereiro de 2027",
       "valor_reais": null,
       "empresa_ou_pessoa": "Conselho Municipal de Educação de Canavieiras"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Sugestão de usar os 3 dias extras em 25 de março, 28 de maio e um dia a critério da gestão; Jornada Pedagógica em 11, 12, 15 e 16 de fevereiro",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Conselho Municipal de Educação de Canavieiras"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Recomendação de organizar transporte escolar e alimentação para alunos do campo começarem as aulas junto com a sede, sem encerramento antecipado",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Secretaria Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Parecer CME nº 10/2026 aprova com ressalvas a portaria de matrícula e rematrícula de 2027, condicionada a ajustes legais e correções de texto",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Rosangela Claudia dos Santos Lisboa Souza (relatora)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Homologação pelo secretário municipal de Educação aparece em branco nos dois pareceres",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Tiago Souza Santos"
      }
     ],
     "merece_atencao": false,
     "motivo_atencao": null,
-    "post": "📅 O Conselho Municipal de Educação de Canavieiras publicou no Diário Oficial de 4 de dezembro o parecer sobre o calendário escolar de 2027 da rede municipal. A proposta foi enviada pela Secretaria de Educação. O texto que chegou até nós não traz as datas de início das aulas nem das férias, então quem tem filho na escola municipal precisa esperar a divulgação do calendário completo."
+    "tema": "educacao",
+    "destaque_numero": "200",
+    "destaque_rotulo": "dias letivos em 2027",
+    "rede_social": "📚 Aulas de 2027 podem começar em 17 de fevereiro em Canavieiras\n\n📅 Conselho de Educação sugeriu antecipar a volta, que estava marcada para 22/02\n🗓️ Dias extras iriam para 25/03 e 28/05, e um dia fica a critério da gestão\n🚌 Pedido: transporte e merenda prontos para alunos do campo começarem junto com a sede\n📝 Regras de matrícula aprovadas com ressalvas e correções\n\nAfeta pais, alunos e professores da rede municipal. As datas da matrícula ainda não foram publicadas.",
+    "post": "O Conselho de Educação sugeriu antecipar o começo das aulas de 2027 na rede municipal de 22 para 17 de fevereiro 📚 O calendário segue com 200 dias letivos. O parecer também pede transporte e merenda organizados para que os alunos do campo comecem no mesmo dia que os da sede. As datas de matrícula ainda não saíram.",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
@@ -195,26 +229,37 @@
    "coletado_em": "2026-12-03T19:08:40+00:00",
    "paginas": 5,
    "ia": {
-    "titulo": "Portaria renova licença ambiental do Canes Yatch Club, concedida em 2022",
-    "chamada": "Diário Oficial de 3 de dezembro traz a renovação de uma licença ambiental para empreendimento privado e uma desistência na seleção de 2026.",
-    "resumo": "A edição nº 4603 do Diário Oficial de Canavieiras, de 3 de dezembro de 2026, publicou a Portaria AAMA nº 006/26. Ela renova a Licença Ambiental Simplificada nº 02/2022, dada à empresa LMC Administradora de Bens Próprios Ltda para o empreendimento Canes Yatch Club. Licença ambiental simplificada é a autorização de um órgão ambiental para que uma atividade funcione dentro de regras de proteção ao meio ambiente. A renovação significa que a permissão concedida em 2022 continua valendo.\n\nA mesma edição traz uma certidão de desistência no Processo Seletivo Simplificado nº 001/2026. Esse tipo de seleção é usado para contratações temporárias. A certidão registra que um candidato abriu mão da vaga.\n\nO texto completo dos dois atos não pôde ser lido na versão do diário recebida pelo Olho de Caranguejo. As páginas chegaram apenas com cabeçalho e certificação digital. Por isso não constam aqui o novo prazo da licença, as condições ambientais exigidas da empresa, a localização exata do empreendimento nem o cargo em que houve a desistência. Nenhum dos dois atos traz valor em dinheiro nos dados disponíveis.\n\nPara quem mora perto do empreendimento, vale conferir na íntegra da Portaria quais condições foram impostas na renovação e por quanto tempo ela vale. Sobre a seleção, vale acompanhar se a vaga deixada será preenchida por outro candidato da lista.",
+    "titulo": "Prefeitura renova por 3 anos licença ambiental da marina Canes Yatch Club",
+    "chamada": "Renovação sai com 13 exigências. Duas delas, ligadas à Marinha e à União, ainda precisam ser cumpridas em 120 dias.",
+    "resumo": "A Prefeitura de Canavieiras renovou por 3 anos a Licença Ambiental Simplificada nº 02/2022 da empresa LMC Administradora de Bens Próprios Ltda., dona do empreendimento Canes Yatch Club, no Sítio Histórico Paulo Souto, no Centro. A Portaria AAMA nº 006/26, da Assessoria de Assuntos do Meio Ambiente, foi assinada em 3 de dezembro de 2026 pelo assessor Bruno Sarmento Rodrigues Gama. A decisão se apoia no Parecer Técnico nº 021/2026, que foi favorável à empresa.\n\nA licença vale para marina, atracadouro e manutenção de embarcações, com capacidade total para 200 pessoas e carga de 0,5 tonelada por metro quadrado. A empresa tem 13 condições a cumprir. Entre elas: priorizar mão de obra local, fornecer equipamento de proteção aos trabalhadores, não jogar lixo na água, ter plano contra vazamento de combustível e óleo, manter o píer sem prender sedimentos e fazer manutenção anual das estruturas.\n\nO ponto que chama atenção está nos prazos. A licença foi renovada antes de dois documentos de outros órgãos chegarem à Prefeitura. A empresa tem 120 dias, contados da publicação, para entregar o parecer de obras da Capitania dos Portos (Marinha do Brasil) sobre as estruturas e a autorização ou certidão da Secretaria do Patrimônio da União (SPU) para o uso da área. A própria portaria diz que ela só cobre a análise ambiental municipal. As outras autorizações são responsabilidade da empresa.\n\nA mesma edição traz um ato de pessoal. Victoria dos Santos Damasceno, 13ª colocada para professor de Pedagogia na sede no Processo Seletivo Simplificado nº 01/2026, com 87 pontos, desistiu da vaga. Foi convocada, compareceu e alegou incompatibilidade com o trabalho atual e mudança de planos. Com isso, a vaga fica aberta para o próximo da lista.\n\nPara quem usa o rio e a orla, o que importa acompanhar é se os documentos da Marinha e da SPU serão entregues até o prazo de 120 dias, por volta do início de abril de 2027.",
     "pontos": [
      {
       "tipo": "outro",
-      "descricao": "Portaria AAMA nº 006/26, de 3/12/2026: renovação da Licença Ambiental Simplificada nº 02/2022 para o empreendimento Canes Yatch Club",
+      "descricao": "Renovação por 3 anos da Licença Ambiental Simplificada nº 02/2022 para o Canes Yatch Club (marina, atracadouro e manutenção de embarcações, até 200 pessoas), com 13 condicionantes. Portaria AAMA nº 006/26, Parecer Técnico nº 021/2026, Processo nº 2025.000445",
       "valor_reais": null,
-      "empresa_ou_pessoa": "LMC Administradora de Bens Próprios Ltda"
+      "empresa_ou_pessoa": "LMC Administradora de Bens Próprios Ltda."
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Condicionantes com prazo de 120 dias: entregar parecer de obras da Capitania dos Portos (Marinha do Brasil) e autorização ou certidão da Secretaria do Patrimônio da União (SPU) para uso da área",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "LMC Administradora de Bens Próprios Ltda."
      },
      {
       "tipo": "pessoal",
-      "descricao": "Certidão de desistência no Processo Seletivo Simplificado nº 001/2026; cargo e nome não constam no texto disponível",
+      "descricao": "Desistência da 13ª colocada (87 pontos, ampla concorrência) para Professor Pedagogia (Sede) no Processo Seletivo Simplificado nº 01/2026, certificada pela comissão presidida por Glaubet Façanha Cerqueira",
       "valor_reais": null,
-      "empresa_ou_pessoa": null
+      "empresa_ou_pessoa": "Victoria dos Santos Damasceno"
      }
     ],
-    "merece_atencao": false,
-    "motivo_atencao": null,
-    "post": "A Prefeitura de Canavieiras renovou a licença ambiental do Canes Yatch Club, da empresa LMC Administradora de Bens Próprios Ltda. A licença era de 2022 e foi renovada pela Portaria AAMA nº 006/26, no Diário Oficial de 3 de dezembro 📅. Prazo e condições da renovação não aparecem no texto que conseguimos ler. A mesma edição registra uma desistência na seleção simplificada de 2026."
+    "merece_atencao": true,
+    "motivo_atencao": "A licença foi renovada por 3 anos antes de a empresa apresentar o parecer da Capitania dos Portos e a autorização da SPU para uso da área. A portaria dá 120 dias para isso, e vale acompanhar se o prazo será cumprido.",
+    "tema": "outro",
+    "destaque_numero": "3",
+    "destaque_rotulo": "anos de licença renovada",
+    "rede_social": "⚓ Marina Canes Yatch Club tem licença ambiental renovada por 3 anos\n\n📄 Portaria da Assessoria de Meio Ambiente foi publicada em 3/12\n👥 Capacidade de até 200 pessoas no empreendimento, no Centro\n✅ São 13 exigências, como não jogar lixo na água e ter plano contra vazamento de combustível\n📅 A empresa tem 120 dias para entregar o parecer da Marinha e a autorização da União para usar a área\n\nPara quem usa o rio: a licença saiu antes desses dois documentos, e a entrega deles é o que vale acompanhar.",
+    "post": "A Prefeitura renovou por 3 anos a licença ambiental da marina Canes Yatch Club, no Centro, com 13 exigências para a empresa ⚓ Duas delas ainda estão pendentes: o parecer da Capitania dos Portos e a autorização da União para uso da área. O prazo para entregar é de 120 dias a partir da publicação, feita em 3 de dezembro.",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
@@ -321,26 +366,55 @@
    "coletado_em": "2026-12-01T19:00:19+00:00",
    "paginas": 4,
    "ia": {
-    "titulo": "Prefeitura dá 90 dias de licença-prêmio a 5 servidores da Saúde",
-    "chamada": "Portaria publicada em 1º de dezembro afasta ao mesmo tempo profissionais de enfermagem, um vigilante e dois agentes comunitários de saúde.",
-    "resumo": "A Prefeitura de Canavieiras concedeu licença-prêmio de 90 dias a cinco servidores efetivos da Secretaria de Saúde. A Portaria nº 218/2026, assinada pelo secretário de Administração, José Carlos Costa Guimarães, saiu no Diário Oficial de 1º de dezembro de 2026. A licença começa no mesmo dia.\n\nLicença-prêmio é um afastamento previsto no Estatuto dos servidores municipais (Lei nº 540/98, artigo 106), ligado ao tempo de serviço. Os cinco estão no 3º quinquênio, ou seja, no terceiro período de cinco anos. São eles: Neila dos Santos Oliveira, técnica de enfermagem; José Raimundo Santos da Paz, vigilante; Raidalva Luiza de Jesus, auxiliar de enfermagem; e Catia Suely de Sá Espinola e Wallace de Jesus Soares, agentes comunitários de saúde. Pelas contas do Olho de Caranguejo, os 90 dias vão até o fim de fevereiro de 2027.\n\nO texto da portaria fala em \"a funcionária abaixo\", no singular, mas lista cinco pessoas. O título da edição também cita uma \"Licença Simplificada nº 01/2026\", mas o conteúdo das páginas 2 e 3 não aparece no texto publicado que recebemos. Não dá para dizer do que se trata.\n\nPara o morador, o ponto prático é a Saúde. Cinco pessoas saem ao mesmo tempo por três meses, duas delas agentes comunitárias, que fazem visita nas casas. A portaria não informa se haverá substituição. Vale acompanhar se o atendimento nos postos e as visitas seguem normais até março.",
+    "titulo": "Prefeitura libera posto de combustível com 45 mil litros no Centro por 5 anos",
+    "chamada": "Licença ambiental para posto na Avenida Professor Assis Gonçalves vem com 25 exigências. Na mesma edição, cinco servidores da Saúde saem por 90 dias.",
+    "resumo": "O prefeito Paulo Cézar Ramos Carvalho concedeu a Licença Simplificada nº 01/2026 à empresa Posto Canavieiras 02 Ltda., publicada no Diário Oficial de 1º de dezembro de 2026. A licença ambiental vale por 5 anos, contados da publicação, para um posto de venda de gasolina e outros combustíveis na Avenida Professor Assis Gonçalves, nº 1535, no Centro. A capacidade total de armazenamento é de 45 mil litros.\n\nO documento classifica o posto como de pequeno porte e potencial poluidor médio. A licença se apoia em parecer técnico da AAMA, o órgão ambiental do município, em parecer jurídico e em ata do CONDEMA, o conselho municipal de meio ambiente. Todos se manifestaram a favor. São 25 condições. Entre elas: dar preferência a mão de obra local, fazer descarga de combustível por sistema selado, testar os tanques contra vazamento, manter separados os esgotos de chuva e de óleo e, em caso de vazamento, avisar a AAMA na hora, com relatório preliminar em 48 horas e conclusivo em 15 dias. O lava-jato não está incluído e precisa de licença própria. A renovação deve ser pedida com pelo menos 120 dias de antecedência.\n\nNa mesma edição, a Portaria nº 218/2026, assinada pelo secretário de Administração, José Carlos Costa Guimarães, concede licença-prêmio de 90 dias, a partir de 1º de dezembro, a cinco servidores efetivos da Secretaria de Saúde. Licença-prêmio é um afastamento remunerado previsto no estatuto dos servidores, conquistado por tempo de serviço; todos estão no 3º quinquênio. Saem uma técnica de enfermagem, uma auxiliar de enfermagem, um vigilante e dois agentes comunitários de saúde.\n\nPara quem mora perto do posto, a licença diz o que a empresa tem de cumprir e que o documento deve ficar à vista no local. Para quem depende do posto de saúde ou da visita do agente comunitário, a portaria não informa quem vai cobrir as funções durante os três meses de afastamento.",
     "pontos": [
      {
-      "tipo": "pessoal",
-      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias, a partir de 01/12/2026, a cinco servidores efetivos da Secretaria de Saúde (3º quinquênio), com base no art. 106 da Lei nº 540/98",
+      "tipo": "outro",
+      "descricao": "Licença Simplificada nº 01/2026: licença ambiental de 5 anos para posto de combustíveis com capacidade de 45 mil litros na Av. Professor Assis Gonçalves, 1535, Centro, com 25 condicionantes (Processo 2026.000339)",
       "valor_reais": null,
-      "empresa_ou_pessoa": "Neila dos Santos Oliveira (téc. de enfermagem), José Raimundo Santos da Paz (vigilante), Raidalva Luiza de Jesus (aux. de enfermagem), Catia Suely de Sá Espinola e Wallace de Jesus Soares (agentes comunitários de saúde)"
+      "empresa_ou_pessoa": "Posto Canavieiras 02 Ltda."
      },
      {
-      "tipo": "outro",
-      "descricao": "Licença Simplificada nº 01/2026 citada no título da edição; o conteúdo não aparece no texto recebido",
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias a partir de 01/12/2026 para técnica de enfermagem da Secretaria de Saúde (3º quinquênio)",
       "valor_reais": null,
-      "empresa_ou_pessoa": null
+      "empresa_ou_pessoa": "Neila dos Santos Oliveira"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias para vigilante da Secretaria de Saúde (3º quinquênio)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "José Raimundo Santos da Paz"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias para auxiliar de enfermagem da Secretaria de Saúde (3º quinquênio)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Raidalva Luiza de Jesus"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias para agente comunitária de saúde (3º quinquênio)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Catia Suely de Sá Espinola"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 218/2026: licença-prêmio de 90 dias para agente comunitário de saúde (3º quinquênio)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Wallace de Jesus Soares"
      }
     ],
     "merece_atencao": false,
     "motivo_atencao": null,
-    "post": "📅 A Prefeitura de Canavieiras deu 90 dias de licença-prêmio a cinco servidores da Saúde, a partir de 1º de dezembro. Saem ao mesmo tempo uma técnica e uma auxiliar de enfermagem, um vigilante e dois agentes comunitários de saúde, até o fim de fevereiro de 2027. A portaria não diz se alguém vai cobrir as funções."
+    "tema": "outro",
+    "destaque_numero": "45 mil",
+    "destaque_rotulo": "litros de combustível",
+    "rede_social": "⛽ Posto no Centro ganha licença ambiental de 5 anos\n\n🛢️ Capacidade de 45 mil litros de combustível\n📍 Avenida Professor Assis Gonçalves, 1535\n📋 São 25 exigências, como teste de vazamento nos tanques e aviso imediato à AAMA em caso de acidente\n🏥 Na mesma edição, 5 servidores da Saúde entram em licença-prêmio de 90 dias\n\nA portaria não diz quem cobre a enfermagem e os dois agentes comunitários de saúde nesses três meses.",
+    "post": "⛽ A Prefeitura deu licença ambiental de 5 anos para o Posto Canavieiras 02, no Centro, com capacidade para 45 mil litros de combustível. São 25 exigências, de teste de vazamento nos tanques a relatório em 48 horas se houver acidente. No mesmo Diário, cinco servidores da Saúde, entre eles dois agentes comunitários, saem de licença-prêmio por 90 dias.",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
@@ -828,25 +902,37 @@
    "coletado_em": "2026-11-23T22:34:52+00:00",
    "paginas": 4,
    "ia": {
-    "titulo": "Prefeitura anula portaria que designou vice-diretora do Colégio Municipal Paulo Freire",
-    "resumo": "O Diário Oficial de 23 de novembro de 2026 publicou a Portaria nº 204/2026. Ela torna sem efeito, ou seja, cancela, a Portaria nº 095/2025, que tinha designado a servidora efetiva Milena Santos Silva para a função de vice-diretora (20 horas) do Colégio Municipal Paulo Freire. O título do diário também cita uma Portaria AAMA nº 005/26, mas o texto dela não aparece no material disponível. O documento não informa o motivo do cancelamento nem quem assume a função.",
+    "titulo": "Usina solar de 2,5 MW em Oiticica tem licença renovada e muda de titular",
+    "chamada": "Licença ambiental da usina de energia solar na BA-001 passa para nova empresa e vale por 3 anos, com uma lista de exigências e prazos a cumprir.",
+    "resumo": "A Assessoria de Assuntos do Meio Ambiente (AAMA) da Prefeitura renovou por 3 anos, em 23 de novembro de 2026, a licença ambiental da UFV Canavieiras, uma usina de energia solar na Fazenda Guará III, Rodovia BA-001, km 75,5, Povoado de Oiticica. A licença passou do Consórcio RZ Pernambuco para a Gera Power GD Ltda., que antes se chamava Raízen GD Ltda. A portaria tem o nº 005/26 e é assinada pelo assessor Bruno Sarmento Rodrigues Gama.\n\nO empreendimento ocupa cerca de 9 hectares e tem capacidade instalada de 2,5 MW. A decisão se apoia no processo nº 2026.000313 e em parecer técnico favorável (nº 020/2026). A licença é a Simplificada nº 02/2024, ou seja, uma licença ambiental de rito mais curto, que existe desde 2024 e agora foi renovada.\n\nA empresa tem condições a cumprir. Deve dar preferência a mão de obra de Canavieiras e, na falta, de trabalhadores da Bahia. Precisa usar plantas nativas no paisagismo, evitar queimadas na limpeza da área e só pode instalar a usina depois de obter do INEMA a autorização para retirar vegetação. Tem 45 dias para afixar uma placa com os dados da licença e 180 dias para cercar toda a usina com alambrado. Antes de começar a operar, precisa comprovar sistema de detecção de incêndio. O documento não diz se a usina já está construída ou em funcionamento.\n\nPara quem mora em Oiticica e arredores, a portaria lista o que pode ser cobrado da empresa: emprego local, placa visível e cerca no prazo. O Conselho Municipal de Defesa do Meio Ambiente (CONDEMA) pode mudar as exigências, suspender ou cancelar a licença se houver descumprimento ou risco ambiental grave.\n\nNa mesma edição, o prefeito Paulo Cezar Ramos Carvalho tornou sem efeito a Portaria nº 095/2025, que havia designado a servidora efetiva Milena Santos Silva como vice-diretora (20 horas) do Colégio Municipal Paulo Freire. O documento não informa o motivo nem quem assume a função.",
     "pontos": [
      {
-      "tipo": "pessoal",
-      "descricao": "Portaria nº 204/2026 cancela a Portaria nº 095/2025, que designava a servidora efetiva (matrícula 5300) como vice-diretora 20h do Colégio Municipal Paulo Freire. Motivo e substituto não constam.",
+      "tipo": "outro",
+      "descricao": "Alteração de razão social, transferência de titularidade e renovação por 3 anos da Licença Ambiental Simplificada nº 02/2024 da usina solar UFV Canavieiras (cerca de 9 ha, 2,5 MW), na Fazenda Guará III, BA-001, km 75,5, Povoado de Oiticica. A titularidade passa do Consórcio RZ Pernambuco para a nova titular. Portaria AAMA nº 005/26.",
       "valor_reais": null,
-      "empresa_ou_pessoa": "Milena Santos Silva"
+      "empresa_ou_pessoa": "Gera Power GD Ltda. (antiga Raízen GD Ltda.)"
      },
      {
       "tipo": "outro",
-      "descricao": "Portaria AAMA nº 005/26, de 23 de novembro de 2026, citada no título da edição. O conteúdo não consta no texto disponível.",
+      "descricao": "Condicionantes da licença: preferência a mão de obra local, placa da licença em 45 dias, cerca perimetral em 180 dias, sistema contra incêndio antes da operação e instalação só após autorização de supressão de vegetação do INEMA.",
       "valor_reais": null,
-      "empresa_ou_pessoa": null
+      "empresa_ou_pessoa": "Gera Power GD Ltda."
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 204/2026 torna sem efeito a Portaria nº 095/2025, que designou servidora efetiva como vice-diretora 20h do Colégio Municipal Paulo Freire.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Milena Santos Silva"
      }
     ],
     "merece_atencao": false,
     "motivo_atencao": null,
-    "post": "📢 Diário Oficial de Canavieiras, 23/11/2026\n\nA Prefeitura cancelou a portaria de 2025 que designava a servidora Milena Santos Silva como vice-diretora do Colégio Municipal Paulo Freire. O documento não diz o motivo nem quem fica no lugar.\n\nA edição também cita uma Portaria AAMA nº 005/26, mas o texto dela não foi publicado no material que tivemos acesso.\n\n#Canavieiras #BambuLascado #TransparênciaPública"
+    "tema": "outro",
+    "destaque_numero": "2,5 MW",
+    "destaque_rotulo": "capacidade da usina solar",
+    "rede_social": "☀️ Usina solar de 2,5 MW em Oiticica tem licença renovada\n\n📄 A licença ambiental passou do Consórcio RZ Pernambuco para a Gera Power GD Ltda.\n📏 A usina ocupa cerca de 9 hectares na BA-001, km 75,5\n📅 A licença vale por 3 anos, com cerca em 180 dias e placa em 45 dias\n👷 A empresa deve dar preferência a trabalhadores de Canavieiras\n\n🏫 Na mesma edição, a Prefeitura anulou a designação da vice-diretora do Colégio Municipal Paulo Freire, sem informar o motivo.",
+    "post": "A Prefeitura renovou por 3 anos a licença ambiental da usina solar de 2,5 MW no Povoado de Oiticica, que agora está no nome da Gera Power GD Ltda. ☀️ A empresa tem 180 dias para cercar a área e deve dar preferência a mão de obra da cidade. O documento não diz se a usina já está funcionando.",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
@@ -940,37 +1026,55 @@
    "coletado_em": "2026-11-21T23:58:30+00:00",
    "paginas": 18,
    "ia": {
-    "titulo": "Prefeitura suspende licitação do concurso público após impugnação de cidadã",
-    "resumo": "A Prefeitura suspendeu a licitação que vai escolher a empresa organizadora do concurso público, marcada para 19/11/2026, depois que uma cidadã apontou falhas no edital (o documento com as regras da disputa). O prefeito aceitou a contestação e mandou corrigir e republicar o edital com nova data. A mesma edição traz um contrato sem licitação para formação de professores e dois aditivos de prazo, um deles na obra de pavimentação da Avenida Tucunaré e Beira Mar. O sumário cita uma certidão de desistência do Processo Seletivo Simplificado 001/2026, mas o texto dela não aparece nas páginas.",
+    "titulo": "Prefeitura suspende licitação da empresa do concurso de 297 cargos",
+    "chamada": "Uma cidadã contestou o edital e a própria Prefeitura reconheceu falhas. A disputa marcada para 19 de novembro não acontece mais.",
+    "resumo": "A Prefeitura de Canavieiras suspendeu a licitação que vai escolher a empresa responsável pelo próximo concurso público. A sessão estava marcada para 19 de novembro, às 9h. Em 17 de novembro, o prefeito Paulo Cézar Ramos Carvalho acolheu a impugnação (contestação formal do edital) apresentada pela cidadã Ellen Kelly Dias Araújo. O edital da Concorrência Eletrônica nº 005/2026 será corrigido, passará pela Procuradoria e será republicado com nova data.\n\nA impugnação, publicada na mesma edição, diz que o concurso prevê 297 cargos efetivos. A Prefeitura reconheceu parte das falhas. O edital não define quais cargos terão prova de títulos, teste físico, avaliação psicológica ou prova prática de direção, mas exige que o custo de todas essas etapas já esteja no preço. Ele também condiciona a publicação do edital do concurso a uma lei municipal e ao fim do reenquadramento dos professores efetivos. Segundo a impugnante, o magistério passaria de 237 cargos, previstos em lei de 1995, para 400, com 204 vagas, número que ainda não teria lei em vigor. A decisão aponta ainda contradição nas declarações de microempresa e divergência no prazo da garantia do contrato.\n\nA edição traz outros atos. Um deles é uma inexigibilidade (contratação sem disputa, quando a lei permite) de R$ 12.776,83 com o profissional Cauim Benfica, para formação de gestores e professores do ensino fundamental e da EJA, com vigência até 31/12/2026. O ato foi assinado em 24 de setembro e só saiu no Diário quase dois meses depois. O 2º aditivo de prazo da pavimentação da Avenida Tucunaré e Beira Mar, com a Portal Construções, foi assinado em 5 de junho e só agora aparece publicado. Ele estende o contrato até 31/12/2026, e o extrato não informa valor. O contrato de arrecadação de tributos com o Bradesco foi prorrogado até 08/10/2027. Há também a desistência de uma candidata ao cargo de Auxiliar de Serviços Gerais no seletivo 001/2026.\n\nQuem espera o concurso ainda não tem data. Vale acompanhar a republicação do edital, o número final de vagas e se a lei que cria os cargos será aprovada. Pela impugnação, o orçamento da licitação é sigiloso, e o valor estimado não aparece no documento.",
     "pontos": [
      {
       "tipo": "licitacao",
-      "descricao": "Suspensa a Concorrência Eletrônica 005/2026, que contrataria a empresa para organizar o concurso público (a impugnante cita 297 cargos). A impugnação, um pedido formal de correção do edital, foi aceita. Problemas reconhecidos: falta definir quais provas extras cada cargo terá (títulos, aptidão física, psicológica, direção), o concurso depende de lei municipal ainda não comprovada e do reenquadramento dos professores, há contradições sobre declaração de microempresa e falhas nas regras de garantia, pagamento e descontos. O edital será revisado, passará pela Procuradoria e será republicado com nova data. O valor estimado não consta.",
+      "descricao": "Suspensão da Concorrência Eletrônica nº 005/2026 (empresa para organizar concurso público) após acolhimento de impugnação; edital será revisado e republicado com nova data",
       "valor_reais": null,
       "empresa_ou_pessoa": "Ellen Kelly Dias Araújo (impugnante)"
      },
      {
+      "tipo": "outro",
+      "descricao": "Impugnação aponta 297 cargos no concurso, quadro do magistério projetado em 400 cargos (204 vagas) sem lei vigente, etapas de prova indefinidas, estimativa de 4.970 inscritos contra 5.000 fixados e orçamento sigiloso",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Ellen Kelly Dias Araújo"
+     },
+     {
       "tipo": "dispensa",
-      "descricao": "Contratação sem licitação (inexigibilidade, usada quando só aquele profissional pode prestar o serviço) para formação continuada de gestores, coordenadores e professores do Ensino Fundamental I e II e da EJA. Contrato 150/2026, de 24/09/2026 a 31/12/2026. O ato é de setembro, mas só foi publicado em novembro.",
+      "descricao": "Inexigibilidade nº 017/2026 e Contrato 150/2026: formação continuada para gestores e professores do Ensino Fundamental I e II e EJA, vigência 24/09/2026 a 31/12/2026, assinado em 24/09 e publicado em 18/11",
       "valor_reais": 12776.83,
       "empresa_ou_pessoa": "Cauim Benfica"
      },
      {
       "tipo": "aditivo",
-      "descricao": "1º termo aditivo (documento que altera um contrato já existente) prorrogando de 08/10/2026 a 08/10/2027 o contrato 240/2021 para arrecadação de tributos e receitas municipais pelos canais do banco. O valor não consta.",
+      "descricao": "2º aditivo de prazo do Contrato 112/2025, pavimentação da Avenida Tucunaré e Beira Mar, vigência de 05/06/2026 a 31/12/2026, assinado em 05/06 e publicado em 18/11; valor não informado",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Portal Construções e Empreendimentos EIRELI"
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "1º aditivo de prazo do Contrato 240/2021, arrecadação de tributos e receitas municipais pelos canais do banco, vigência de 08/10/2026 a 08/10/2027",
       "valor_reais": null,
       "empresa_ou_pessoa": "Banco Bradesco S.A."
      },
      {
-      "tipo": "aditivo",
-      "descricao": "2º termo aditivo de prazo do contrato 112/2025, da pavimentação da Avenida Tucunaré e Beira Mar. A vigência foi estendida de 05/06/2026 até 31/12/2026. O ato é de junho, mas só foi publicado em novembro. O valor da obra não consta.",
+      "tipo": "pessoal",
+      "descricao": "Desistência de candidata classificada em 49º lugar para Auxiliar de Serviços Gerais (sede) no Processo Seletivo Simplificado nº 001/2026",
       "valor_reais": null,
-      "empresa_ou_pessoa": "Portal Construções e Empreendimentos EIRELI"
+      "empresa_ou_pessoa": "Neilma Carvalho do Espírito Santo"
      }
     ],
     "merece_atencao": true,
-    "motivo_atencao": "O edital do concurso público tinha falhas reconhecidas pela própria Prefeitura, o que atrasa a contratação. A obra da Av. Tucunaré e Beira Mar já está no 2º aditivo de prazo. O aditivo da obra (junho) e o contrato sem licitação (setembro) só foram publicados em novembro.",
-    "post": "📢 Canavieiras: a licitação para escolher a organizadora do concurso público foi SUSPENSA. Uma cidadã apontou falhas no edital, e a Prefeitura reconheceu os problemas. O edital será corrigido e republicado com nova data.\n\nNa mesma edição:\n🛣️ A obra da Av. Tucunaré e Beira Mar ganhou mais prazo, até 31/12/2026 (2º aditivo).\n📚 Contrato sem licitação de R$ 12.776,83 para formação de professores.\n🏦 Contrato com o Bradesco para arrecadar tributos foi prorrogado até 10/2027.\n\n#Canavieiras #ConcursoPúblico #BambuLascado"
+    "motivo_atencao": "A própria Prefeitura reconheceu falhas no edital do concurso, que dependia de lei ainda não vigente para os cargos. Também chama atenção a publicação tardia de uma contratação sem licitação e de um aditivo de obra, assinados meses antes.",
+    "tema": "concurso",
+    "destaque_numero": "297",
+    "destaque_rotulo": "cargos previstos no concurso",
+    "rede_social": "📝 Licitação do concurso de 297 cargos é suspensa\n\n⚖️ Cidadã contestou o edital e a Prefeitura reconheceu falhas\n📅 A sessão de 19 de novembro foi cancelada e terá nova data\n📚 Edital dependia de lei ainda não vigente e do reenquadramento dos professores\n💰 Na mesma edição: R$ 12,7 mil sem licitação para formação de professores\n\nQuem espera o concurso ainda não tem data, e o valor estimado da licitação é sigiloso.",
+    "post": "A Prefeitura de Canavieiras suspendeu a licitação da empresa que vai fazer o concurso de 297 cargos. Uma cidadã contestou o edital e a própria Prefeitura admitiu falhas, entre elas a falta de lei para parte dos cargos e etapas de prova sem definição. O edital vai ser corrigido e republicado, ainda sem nova data. 📝",
+    "corrigido_em": "2026-12-10"
    },
    "tem_transcricao": true
   },
