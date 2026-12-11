@@ -1,5 +1,57 @@
 [
  {
+  "id": "diario-4609-2026_12_114609001491",
+  "fonte": "diario",
+  "data": "2026-12-11",
+  "edicao": "4609",
+  "titulo_original": "-SELETIVO 2026 CONVOCAÇÃO 003/2026",
+  "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_114609001491",
+  "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+  "arquivo_id": "2026_12_114609001491",
+  "destaque": false,
+  "coletado_em": "2026-12-11T18:31:12+00:00",
+  "transcricao": "[Página 1]\nPrefeitura Municipal de Canavieiras\nSexta-feira • 11 de Dezembro de 2026 • Ano XXI • Nº 4609\nEsta edição encontra-se no site oficial deste ente.\n \nCERTIFICAÇÃO DIGITAL: QZDFMTDENEYWMDU1MZMYRK\nSumário\nAtos Administrativos ............................................................................... 02 a 02\nAcesse o QR Code e tenha acesso a esse diário na íntegra\n\n[Página 2]\nSexta-feira\n11 de Dezembro de 2026\n2 - Ano XXI - Nº 4609 Prefeitura Municipal de Canavieiras\nAtos Administrativos\nCERTIFICAÇÃO DIGITAL: QZDFMTDENEYWMDU1MZMYRK\nEsta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA\nSERVIÇO PÚBLICO MUNICIPAL\nPREFEITURA MUNICIPAL DE CANAVIEIRAS\nSECRETARIA MUNICIPAL DE SAÚDE DE CANAVIEIRAS\nSELETIVO 2026\nCONVOCAÇÃO 003/2026\nCARGO 01 - ENFERMEIRO EMERGENCISTA - CANAVIEIRAS\nINSC. NOME\n0001651 DANIELLE DE OLIVEIRA CUNHA RAMOS\n0000913 MARLEI SOUZA SANTOS\nOBS: Diante da desistência de enfermeiros anteriormente convocado e \naumento da demanda na sala de parto com ausência de enfermeiro \nplantonista diário, para causar desassistência estamos convocando as \nduas próximas de acordo a lista e classificação final do seletivo 001/2026.\nCARGO 05 – TECNICIO EM ENFERMAGEM – CANAVIEIRAS\nInsc. Nome\n0001000 RAFAELA COSTA DE CARVALHO\nOBS: Afastamento  por  doença  do  técnico  da  equipe,  não  podendo \nfuncionar com técnico a menos a equipe.\nCARGO 13 – CONDUTOR SOCORRISTA – CANAVIEIRAS\nInsc. Nome\n0000632 ABÍLIO JOSÉ DOS SANTOS FILHO\nOBS: Compor a equipe que está com desfalque de um motorista",
+  "paginas": 2,
+  "ia": {
+   "titulo": "Saúde convoca 4 aprovados no seletivo após falta de enfermeiro na sala de parto",
+   "chamada": "A Secretaria de Saúde chamou mais quatro aprovados do seletivo. O próprio edital explica o motivo: equipes desfalcadas, inclusive na sala de parto.",
+   "resumo": "A Secretaria Municipal de Saúde de Canavieiras publicou nesta sexta-feira (11 de dezembro de 2026), no Diário Oficial nº 4609, a Convocação 003/2026 do Seletivo 2026. Quatro pessoas aprovadas no seletivo 001/2026 foram chamadas, seguindo a lista de classificação final.\n\nSão duas enfermeiras emergencistas (Danielle de Oliveira Cunha Ramos e Marlei Souza Santos), uma técnica em enfermagem (Rafaela Costa de Carvalho) e um condutor socorrista, que é o motorista da equipe de socorro (Abílio José dos Santos Filho). Todos para atuar em Canavieiras.\n\nO que chama atenção são as justificativas escritas no próprio documento. Para as enfermeiras, a Secretaria cita a desistência de enfermeiros convocados antes e o aumento da demanda na sala de parto, onde, segundo o texto, falta enfermeiro plantonista diário. A técnica entra porque um técnico da equipe está afastado por doença, e a nota diz que a equipe não pode funcionar com um a menos. O condutor vem para cobrir a falta de um motorista.\n\nPara o morador, isso mexe direto com o atendimento de urgência e com quem vai dar à luz na cidade. O documento não informa salário, prazo para os convocados se apresentarem nem em qual unidade cada um vai trabalhar. Vale acompanhar se as vagas serão de fato ocupadas, já que houve desistências nas convocações anteriores.",
+   "pontos": [
+    {
+     "tipo": "pessoal",
+     "descricao": "Convocação de enfermeira emergencista (Cargo 01) do Seletivo 001/2026, por desistência de convocados anteriores e falta de enfermeiro plantonista na sala de parto",
+     "valor_reais": null,
+     "empresa_ou_pessoa": "Danielle de Oliveira Cunha Ramos"
+    },
+    {
+     "tipo": "pessoal",
+     "descricao": "Convocação de enfermeira emergencista (Cargo 01) do Seletivo 001/2026, pelo mesmo motivo",
+     "valor_reais": null,
+     "empresa_ou_pessoa": "Marlei Souza Santos"
+    },
+    {
+     "tipo": "pessoal",
+     "descricao": "Convocação de técnica em enfermagem (Cargo 05) para cobrir afastamento por doença de técnico da equipe",
+     "valor_reais": null,
+     "empresa_ou_pessoa": "Rafaela Costa de Carvalho"
+    },
+    {
+     "tipo": "pessoal",
+     "descricao": "Convocação de condutor socorrista (Cargo 13) para cobrir desfalque de motorista na equipe",
+     "valor_reais": null,
+     "empresa_ou_pessoa": "Abílio José dos Santos Filho"
+    }
+   ],
+   "merece_atencao": true,
+   "motivo_atencao": "O próprio documento registra que a sala de parto estava sem enfermeiro plantonista diário e que houve desistência de enfermeiros convocados antes. É uma lacuna em área essencial da saúde.",
+   "tema": "saude",
+   "destaque_numero": "4",
+   "destaque_rotulo": "convocados para a saúde",
+   "rede_social": "🏥 Saúde de Canavieiras convoca 4 aprovados do seletivo\n\n👩‍⚕️ 2 enfermeiras emergencistas, após desistência de convocados anteriores\n🤱 O documento diz que faltava enfermeiro plantonista diário na sala de parto\n🩺 1 técnica em enfermagem, para cobrir colega afastado por doença\n🚑 1 condutor socorrista, para suprir falta de motorista\n\nAfeta quem precisa de urgência e quem vai ter bebê na cidade. Salário e prazo de apresentação não constam.",
+   "post": "A Secretaria de Saúde de Canavieiras convocou mais 4 aprovados do seletivo nesta sexta (11/12). 🏥 São duas enfermeiras, uma técnica em enfermagem e um condutor de ambulância. Segundo o próprio Diário Oficial, a sala de parto estava sem enfermeiro plantonista diário depois que convocados anteriores desistiram."
+  }
+ },
+ {
   "id": "diario-4608-2026_12_094608001491",
   "fonte": "diario",
   "data": "2026-12-09",
