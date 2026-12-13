@@ -55,6 +55,8 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .entrar .codigo{display:grid;gap:8px;border-top:1px solid var(--line);padding-top:12px}
 .entrar .codigo input{font:inherit;font-size:26px;letter-spacing:.3em;text-align:center;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:8px}
 .marca .nome-app{white-space:nowrap}
+.topo-botoes{display:flex;gap:6px;flex:none}
+@media (max-width:560px){.topo .wrap{flex-wrap:wrap;row-gap:8px;padding-block:10px}.abas{order:3;width:100%;justify-content:space-between}.abas a{flex:1;text-align:center}.topo button{padding:6px 10px;font-size:13px}}
 .instalar{background:var(--soft);border-bottom:1px solid var(--line)}
 .instalar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding-block:10px;font-size:14px}
 .instalar .btn{padding:7px 14px;font-size:14px}
@@ -166,7 +168,7 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
   <div class="wrap">
     <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34"><span class="nome-app">Olho do Admin</span></div>
     <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#postar">Postar</a><a href="#visitas">Visitas</a></nav>
-    <button type="button" id="sair" hidden>Sair</button>
+    <div class="topo-botoes"><button type="button" id="atalho-instalar" hidden aria-label="Instalar o app no celular">📲 Instalar</button><button type="button" id="sair" hidden>Sair</button></div>
   </div>
 </header>
 <div class="instalar" id="instalar" hidden>
@@ -306,7 +308,19 @@ if (!noApp && naoInstala && /android/i.test(navigator.userAgent)) {
 }
 $("instalar-btn").onclick = async () => { if (!pedidoInstalar) return; pedidoInstalar.prompt(); await pedidoInstalar.userChoice; pedidoInstalar = null; $("instalar").hidden = true; };
 $("instalar-fechar").onclick = () => { $("instalar").hidden = true; try { localStorage.setItem("oc-admin-instalar", "nao"); } catch {} };
-addEventListener("appinstalled", () => { $("instalar").hidden = true; });
+addEventListener("appinstalled", () => { $("instalar").hidden = true; $("atalho-instalar").hidden = true; });
+// atalho fixo no topo: aparece sempre que o painel não está aberto como app, mesmo depois de "Agora não"
+$("atalho-instalar").hidden = !!noApp;
+$("atalho-instalar").onclick = async () => {
+  if (pedidoInstalar) { pedidoInstalar.prompt(); const r = await pedidoInstalar.userChoice; pedidoInstalar = null; if (r.outcome === "accepted") $("atalho-instalar").hidden = true; return; }
+  const ua = navigator.userAgent;
+  $("instalar-txt").textContent =
+    naoInstala ? "Você abriu por dentro de outro aplicativo (Google, Instagram…). Toque nos 3 pontinhos e escolha \"Abrir no Chrome\". Lá, toque em 📲 Instalar de novo." :
+    /iphone|ipad/i.test(ua) ? "No iPhone: abra no Safari, toque em Compartilhar (quadrado com seta) e depois em \"Adicionar à Tela de Início\"." :
+    /android/i.test(ua) ? "No Chrome: toque nos 3 pontinhos (⋮) lá em cima e escolha \"Instalar app\" ou \"Adicionar à tela inicial\". Se já instalou, procure o ícone \"Olho do Admin\" na tela do celular." :
+    "No computador: clique no ícone de instalar no fim da barra de endereço do Chrome ou do Edge.";
+  $("instalar-btn").hidden = true; $("instalar").hidden = false; $("instalar").scrollIntoView({block: "nearest"});
+};
 $("sair").onclick = async () => { await db.auth.signOut(); location.reload(); };
 
 let logado = false, carregouRelatos = false;
