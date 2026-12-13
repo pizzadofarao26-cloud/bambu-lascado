@@ -56,6 +56,14 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .entrar .codigo input{font:inherit;font-size:26px;letter-spacing:.3em;text-align:center;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:8px}
 .marca .nome-app{white-space:nowrap}
 .topo-botoes{display:flex;gap:6px;flex:none}
+@media (max-width:420px){.topo-botoes .txt{display:none}}
+.caixa-senha{max-width:420px;margin:20px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:10px}
+.caixa-senha h2{margin:0;font-size:21px}
+.caixa-senha p{margin:0;color:var(--muted);font-size:14px}
+.caixa-senha input,.entrar input[type=password]{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:9px 12px}
+.caixa-senha div{display:flex;flex-wrap:wrap;gap:8px}
+.ou{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}
+.ou::before,.ou::after{content:"";flex:1;border-top:1px solid var(--line)}
 @media (max-width:560px){.topo .wrap{flex-wrap:wrap;row-gap:8px;padding-block:10px}.abas{order:3;width:100%;justify-content:space-between}.abas a{flex:1;text-align:center}.topo button{padding:6px 10px;font-size:13px}}
 .instalar{background:var(--soft);border-bottom:1px solid var(--line)}
 .instalar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding-block:10px;font-size:14px}
@@ -168,7 +176,7 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
   <div class="wrap">
     <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34"><span class="nome-app">Olho do Admin</span></div>
     <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#postar">Postar</a><a href="#visitas">Visitas</a></nav>
-    <div class="topo-botoes"><button type="button" id="atalho-instalar" hidden aria-label="Instalar o app no celular">📲 Instalar</button><button type="button" id="sair" hidden>Sair</button></div>
+    <div class="topo-botoes"><button type="button" id="atalho-instalar" hidden aria-label="Instalar o app no celular">📲<span class="txt"> Instalar</span></button><button type="button" id="btn-senha" hidden>🔑 Senha</button><button type="button" id="sair" hidden>Sair</button></div>
   </div>
 </header>
 <div class="instalar" id="instalar" hidden>
@@ -178,12 +186,30 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
   </div>
 </div>
 
+<div class="instalar" id="aviso-senha" hidden>
+  <div class="wrap">
+    <span>Crie uma senha: da próxima vez você entra direto, sem esperar e-mail.</span>
+    <span><button class="btn" type="button" id="aviso-senha-btn">Criar senha</button> <button class="fechar" type="button" id="aviso-senha-fechar">Agora não</button></span>
+  </div>
+</div>
+
 <main class="wrap">
+  <form class="caixa-senha" id="f-senha" hidden>
+    <h2>Criar ou trocar senha</h2>
+    <p>Com senha você entra no Olho do Admin com o e-mail e a senha, sem depender do link no e-mail.</p>
+    <input type="password" id="senha-nova" autocomplete="new-password" minlength="8" required placeholder="Nova senha (pelo menos 8 letras ou números)" aria-label="Nova senha">
+    <input type="password" id="senha-conf" autocomplete="new-password" minlength="8" required placeholder="Repita a senha" aria-label="Repita a senha">
+    <div><button class="btn" type="submit">Salvar senha</button><button class="btn leve" type="button" id="senha-fechar">Fechar</button></div>
+    <p class="msg" id="senha-msg" role="status"></p>
+  </form>
   <form class="entrar" id="entrar" hidden>
     <h1>Entrar no Olho do Admin</h1>
-    <p>Só e-mails autorizados entram. Mandamos um link de acesso para o seu e-mail.</p>
-    <input type="email" id="email" required autocomplete="email" placeholder="seu e-mail">
-    <button class="btn" type="submit">Mandar acesso</button>
+    <p>Só e-mails autorizados entram.</p>
+    <input type="email" id="email" required autocomplete="username" placeholder="seu e-mail">
+    <input type="password" id="senha" autocomplete="current-password" placeholder="sua senha" aria-label="Senha">
+    <button class="btn" type="button" id="entrar-senha">Entrar com senha</button>
+    <div class="ou">ainda não tem senha?</div>
+    <button class="btn leve" type="submit">Mandar link de acesso para o e-mail</button>
     <p class="msg" id="msg" role="status"></p>
     <div class="codigo" id="codigo" hidden>
       <p>Está no app? Digite aqui o código que chegou no e-mail:</p>
@@ -280,9 +306,20 @@ $("entrar").addEventListener("submit", async e => {
   e.preventDefault();
   $("msg").textContent = "Enviando…";
   const {error} = await db.auth.signInWithOtp({email: $("email").value.trim(), options: {emailRedirectTo: location.origin + "/painel/"}});
-  $("msg").textContent = error ? "Não deu certo: " + error.message : "Pronto! Abra seu e-mail (veja também o spam).";
+  $("msg").textContent = !error ? "Pronto! Abra seu e-mail (veja também o spam). Toque no link e, lá dentro, crie sua senha." :
+    /rate limit/i.test(error.message) ? "O sistema grátis só manda 2 e-mails de acesso por hora. Espere um pouco ou entre com a senha." : "Não deu certo: " + error.message;
   // campo de código: fica escondido até o e-mail do Supabase trazer o código (precisa de SMTP próprio)
 });
+$("entrar-senha").onclick = async () => {
+  const email = $("email").value.trim(), password = $("senha").value;
+  if (!email || !password) { $("msg").textContent = "Digite o e-mail e a senha."; return; }
+  $("msg").textContent = "Entrando…";
+  const {error} = await db.auth.signInWithPassword({email, password});
+  $("msg").textContent = !error ? "" :
+    /invalid login/i.test(error.message) ? "E-mail ou senha errados. Se ainda não criou senha, use o link de acesso e crie lá dentro." :
+    /rate limit/i.test(error.message) ? "Muitas tentativas. Espere alguns minutos." : "Não deu certo: " + error.message;
+};
+$("senha").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("entrar-senha").click(); } });
 $("entrar-codigo").onclick = async () => {
   const token = $("token").value.replace(/\D/g, "");
   if (token.length < 6) { $("msg").textContent = "O código tem 6 números."; return; }
@@ -321,12 +358,31 @@ $("atalho-instalar").onclick = async () => {
     "No computador: clique no ícone de instalar no fim da barra de endereço do Chrome ou do Edge.";
   $("instalar-btn").hidden = true; $("instalar").hidden = false; $("instalar").scrollIntoView({block: "nearest"});
 };
+let senhaOk = false;
+try { senhaOk = localStorage.getItem("oc-admin-senha") === "ok"; } catch {}
+const abrirSenha = () => { $("aviso-senha").hidden = true; $("f-senha").hidden = false; $("senha-msg").textContent = ""; $("senha-nova").focus(); };
+$("btn-senha").onclick = abrirSenha; $("aviso-senha-btn").onclick = abrirSenha;
+$("senha-fechar").onclick = () => { $("f-senha").hidden = true; };
+$("aviso-senha-fechar").onclick = () => { $("aviso-senha").hidden = true; try { localStorage.setItem("oc-admin-senha", "ok"); } catch {} };
+$("f-senha").addEventListener("submit", async e => {
+  e.preventDefault();
+  const a = $("senha-nova").value, b = $("senha-conf").value;
+  if (a.length < 8) { $("senha-msg").textContent = "A senha precisa ter pelo menos 8 caracteres."; return; }
+  if (a !== b) { $("senha-msg").textContent = "As duas senhas estão diferentes."; return; }
+  $("senha-msg").textContent = "Salvando…";
+  const {error} = await db.auth.updateUser({password: a});
+  if (error) { $("senha-msg").textContent = /same|different from the old/i.test(error.message) ? "Essa já é a sua senha." : /weak|short/i.test(error.message) ? "Senha fraca demais. Use uma mais longa, misturando letras e números." : "Não deu certo: " + error.message; return; }
+  $("f-senha").reset(); $("senha-msg").textContent = "Senha salva! Da próxima vez, entre com o e-mail e essa senha.";
+  try { localStorage.setItem("oc-admin-senha", "ok"); } catch {}
+  setTimeout(() => { $("f-senha").hidden = true; }, 2500);
+});
 $("sair").onclick = async () => { await db.auth.signOut(); location.reload(); };
 
 let logado = false, carregouRelatos = false;
 db.auth.onAuthStateChange((_ev, sessao) => {
   logado = !!sessao;
-  $("entrar").hidden = logado; $("sair").hidden = !logado; $("abas").hidden = !logado;
+  $("entrar").hidden = logado; $("sair").hidden = $("btn-senha").hidden = !logado; $("abas").hidden = !logado;
+  $("aviso-senha").hidden = !logado || senhaOk; if (!logado) $("f-senha").hidden = true;
   if (logado) setTimeout(trocarAba, 0); else $("painel").hidden = $("visitas").hidden = $("postar").hidden = true;
 });
 function trocarAba(){
