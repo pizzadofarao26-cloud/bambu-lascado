@@ -124,6 +124,38 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 .tabela table{width:100%;border-collapse:collapse;font-size:14px}
 .tabela th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line)}
 .tabela td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap;max-width:340px;overflow:hidden;text-overflow:ellipsis}
+.p-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:20px;align-items:start;padding-bottom:24px}
+@media (max-width:820px){.p-grade{grid-template-columns:minmax(0,1fr)}}
+.p-form{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:14px;min-width:0}
+.campo{display:grid;gap:6px;min-width:0}
+.campo>span{font-weight:600;font-size:14px}
+.campo small{color:var(--muted);font-size:13px}
+.campo input[type=text],.campo input[type=url],.campo textarea,.campo select{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:9px 12px}
+.campo textarea{min-height:170px;resize:vertical}
+.dupla{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px}
+.temas{display:flex;flex-wrap:wrap;gap:6px}
+.temas button{border:2px solid transparent;color:#f8efdc;font:inherit;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;cursor:pointer}
+.temas button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--surface) inset}
+.marcar{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}
+.marcar label{display:flex;gap:6px;align-items:center}
+.foto-linha{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.conta{font-size:13px;color:var(--muted);text-align:right}
+.p-previa{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);display:grid;gap:10px;min-width:0}
+.p-previa canvas{width:100%;height:auto;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);display:block}
+.leg-previa{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:260px;overflow:auto}
+.confirmar{border:2px solid var(--casco);border-radius:12px;padding:12px 14px;display:grid;gap:10px;background:color-mix(in srgb,var(--casco) 7%,var(--surface))}
+.confirmar p{margin:0;font-weight:600}
+.confirmar div,.p-botoes{display:flex;flex-wrap:wrap;gap:8px}
+.p-status{font-weight:600;margin:0}
+.p-status.ok{color:var(--ok)} .p-status.bad{color:var(--bad)}
+.historico{display:grid;gap:10px;padding-bottom:48px}
+.h-item{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px;align-items:center}
+.h-item img{width:72px;height:90px;object-fit:cover;border-radius:8px;display:block}
+.h-item .t{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h-item .l{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--muted);align-items:center}
+.h-item .erro{color:var(--bad);font-size:13px;overflow-wrap:anywhere}
+.tag.publicado{background:color-mix(in srgb,var(--ok) 20%,var(--surface))}
+.tag.erro{background:color-mix(in srgb,var(--bad) 20%,var(--surface))}
 .nota-priv{font-size:13px;color:var(--muted);padding-bottom:40px;max-width:65ch}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .grafico .barra.ativa{fill:var(--casco-txt)}}
 :root[data-theme="dark"] .grafico .barra.ativa{fill:var(--casco-txt)}
@@ -133,7 +165,7 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
 <header class="topo">
   <div class="wrap">
     <div class="marca"><img src="../img/simbolo.png" alt="" width="34" height="34"><span class="nome-app">Olho do Admin</span></div>
-    <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#visitas">Visitas</a></nav>
+    <nav class="abas" id="abas" hidden><a href="#relatos">Relatos</a><a href="#postar">Postar</a><a href="#visitas">Visitas</a></nav>
     <button type="button" id="sair" hidden>Sair</button>
   </div>
 </header>
@@ -161,6 +193,46 @@ input[type=email],textarea,select{font:inherit;color:var(--ink);background:var(-
   <section id="painel" hidden>
     <div class="filtros" id="filtros"></div>
     <div class="lista" id="lista"></div>
+  </section>
+
+  <section id="postar" hidden>
+    <div class="v-topo"><h1>Novo post</h1></div>
+    <p class="atualiza">Vai para o Instagram e o Facebook do Olho de Caranguejo em até 15 minutos: o robô confere a fila a cada 10 minutos.</p>
+    <div class="p-grade">
+      <form class="p-form" id="p-form" autocomplete="off">
+        <div class="campo"><span>Assunto</span><div class="temas" id="p-temas"></div></div>
+        <label class="campo"><span>Chamada da arte</span>
+          <input type="text" id="p-titulo" maxlength="110" placeholder="Ex.: Hospital fica sem pediatra aos fins de semana">
+          <small>Frase curta que aparece grande na imagem.</small></label>
+        <div class="campo"><span>Número em destaque <small>(opcional)</small></span>
+          <div class="dupla"><input type="text" id="p-numero" maxlength="12" placeholder="R$ 1,9 mi" aria-label="Número">
+          <input type="text" id="p-rotulo" maxlength="30" placeholder="o que o número significa" aria-label="O que o número significa"></div></div>
+        <div class="campo"><span>Foto <small>(opcional; sem foto, a arte usa a cor do assunto)</small></span>
+          <div class="foto-linha"><input type="file" id="p-foto" accept="image/*"><button class="btn leve" type="button" id="p-tirar" hidden>Tirar a foto</button></div></div>
+        <label class="campo"><span>Legenda</span>
+          <textarea id="p-texto" maxlength="2000" placeholder="Comece pelo fato mais importante. Frases curtas, uma por linha."></textarea>
+          <div class="conta" id="p-conta"></div></label>
+        <label class="campo"><span>Link <small>(opcional: clicável no Facebook; no Instagram vira "link da bio")</small></span>
+          <input type="url" id="p-link" placeholder="https://olhodecaranguejo.com.br/..."></label>
+        <div class="marcar">
+          <label><input type="checkbox" id="p-ig" checked> Instagram</label>
+          <label><input type="checkbox" id="p-fb" checked> Facebook</label>
+          <label><input type="checkbox" id="p-tags" checked> Hashtags</label>
+        </div>
+        <div class="p-botoes"><button class="btn" type="submit" id="p-publicar">Publicar</button><button class="btn leve" type="button" id="p-limpar">Limpar</button></div>
+        <div class="confirmar" id="p-confirmar" hidden>
+          <p id="p-confirmar-txt"></p>
+          <div><button class="btn" type="button" id="p-sim">Sim, publicar</button><button class="btn leve" type="button" id="p-nao">Voltar e revisar</button></div>
+        </div>
+        <p class="p-status" id="p-status" role="status"></p>
+      </form>
+      <div class="p-previa">
+        <canvas id="p-arte" width="1080" height="1350" aria-label="Prévia da imagem do post"></canvas>
+        <div class="leg-previa" id="p-leg" aria-label="Prévia da legenda"></div>
+      </div>
+    </div>
+    <h2>Posts feitos aqui</h2>
+    <div class="historico" id="p-hist"></div>
   </section>
 
   <section id="visitas" hidden>
@@ -241,16 +313,206 @@ let logado = false, carregouRelatos = false;
 db.auth.onAuthStateChange((_ev, sessao) => {
   logado = !!sessao;
   $("entrar").hidden = logado; $("sair").hidden = !logado; $("abas").hidden = !logado;
-  if (logado) setTimeout(trocarAba, 0); else $("painel").hidden = $("visitas").hidden = true;
+  if (logado) setTimeout(trocarAba, 0); else $("painel").hidden = $("visitas").hidden = $("postar").hidden = true;
 });
 function trocarAba(){
   if (!logado) return;
-  const v = location.hash === "#visitas";
-  $("painel").hidden = v; $("visitas").hidden = !v;
-  document.querySelectorAll("#abas a").forEach(a => a.hash === (v ? "#visitas" : "#relatos") ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-  if (v) carregarVisitas(); else if (!carregouRelatos) { carregouRelatos = true; carregar(); }
+  const aba = ["#visitas", "#postar"].includes(location.hash) ? location.hash : "#relatos";
+  $("painel").hidden = aba !== "#relatos"; $("visitas").hidden = aba !== "#visitas"; $("postar").hidden = aba !== "#postar";
+  document.querySelectorAll("#abas a").forEach(a => a.hash === aba ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (aba === "#visitas") carregarVisitas();
+  else if (aba === "#postar") abrirPostar();
+  else if (!carregouRelatos) { carregouRelatos = true; carregar(); }
 }
 addEventListener("hashchange", trocarAba);
+
+
+// ---------- postar no Instagram e no Facebook
+const TEMAS = {   // mesmas cores da arte automática do robô (robo/instagram.py)
+  saude: ["SAÚDE", "#Saúde", "#0b4a52", "#e2563b"], educacao: ["EDUCAÇÃO", "#Educação", "#1f3b7a", "#f2b632"],
+  concurso: ["CONCURSO", "#Concurso", "#3d1f6b", "#f2b632"], pessoal: ["SERVIDORES", "#ServidorPúblico", "#2f3e46", "#e07a3a"],
+  contratos: ["CONTRATOS", "#Licitação", "#540612", "#d23c18"], obras: ["OBRAS", "#Obras", "#6b3a0e", "#f2b632"],
+  dinheiro: ["DINHEIRO PÚBLICO", "#DinheiroPúblico", "#12452f", "#d9a21b"], leis: ["LEIS E DECRETOS", "#Leis", "#540612", "#d23c18"],
+  assistencia: ["ASSISTÊNCIA SOCIAL", "#AssistênciaSocial", "#7a1f4b", "#f2b632"], denuncia: ["DENÚNCIA", "#Denúncia", "#2b2b2b", "#d23c18"],
+  outro: ["CANAVIEIRAS", "", "#540612", "#d23c18"],
+};
+const TAGS_FIXAS = "#Canavieiras #OlhoDeCaranguejo #SulDaBahia #TransparênciaPública";
+const PUB = "https://wuzrxxdvlksqjndkayym.supabase.co/storage/v1/object/public/posts/";
+let temaP = "outro", fotoP = null, abriuPostar = false, simbolo = null;
+
+function abrirPostar(){
+  if (!abriuPostar) {
+    abriuPostar = true;
+    $("p-temas").innerHTML = Object.entries(TEMAS).map(([k, [n,, cor]]) =>
+      `<button type="button" data-t="${k}" style="background:${cor}" aria-pressed="${k === temaP}">${esc(n.charAt(0) + n.slice(1).toLowerCase())}</button>`).join("");
+    simbolo = new Image(); simbolo.src = "../img/simbolo.png"; simbolo.onload = arte;
+    Promise.all(['800 100px "Bricolage Grotesque"', '700 30px "Public Sans"', '600 30px "Public Sans"'].map(f => document.fonts.load(f))).then(arte, arte);
+  }
+  atualizarPrevia(); carregarHist();
+}
+$("p-temas").addEventListener("click", e => {
+  const b = e.target.closest("button[data-t]"); if (!b) return;
+  temaP = b.dataset.t; $("p-temas").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); atualizarPrevia();
+});
+["p-titulo", "p-numero", "p-rotulo", "p-texto", "p-link", "p-tags", "p-ig", "p-fb"].forEach(id => $(id).addEventListener("input", atualizarPrevia));
+$("p-foto").addEventListener("change", () => {
+  const f = $("p-foto").files[0]; if (!f) return;
+  const img = new Image();
+  img.onload = () => { fotoP = img; $("p-tirar").hidden = false; atualizarPrevia(); };
+  img.onerror = () => { $("p-status").textContent = "Não consegui abrir essa foto. Tente outra (JPG ou PNG)."; };
+  img.src = URL.createObjectURL(f);
+});
+$("p-tirar").onclick = () => { fotoP = null; $("p-foto").value = ""; $("p-tirar").hidden = true; atualizarPrevia(); };
+$("p-limpar").onclick = () => { $("p-form").reset(); fotoP = null; $("p-tirar").hidden = true; $("p-status").textContent = ""; $("p-confirmar").hidden = true; atualizarPrevia(); };
+
+function legendaFinal(){
+  let t = $("p-texto").value.trim();
+  if ($("p-tags").checked) t += "\n\n" + (TAGS_FIXAS + " " + TEMAS[temaP][1]).trim();
+  return t;
+}
+function atualizarPrevia(){
+  const leg = legendaFinal(), link = $("p-link").value.trim();
+  $("p-conta").textContent = `${leg.length} de 2.200 caracteres`;
+  $("p-leg").textContent = leg ? leg + (link ? "\n\n🔗 " + link : "") : "A legenda aparece aqui.";
+  arte();
+}
+
+function quebrar(ctx, texto, larg){
+  const linhas = []; let atual = "";
+  for (const p of String(texto).split(/\s+/).filter(Boolean)) {
+    const tenta = atual ? atual + " " + p : p;
+    if (ctx.measureText(tenta).width <= larg || !atual) atual = tenta; else { linhas.push(atual); atual = p; }
+  }
+  if (atual) linhas.push(atual);
+  return linhas;
+}
+function tituloAjustado(ctx, texto, larg, altMax, maior, menor){
+  for (let t = maior; t >= menor; t -= 4) {
+    ctx.font = `800 ${t}px "Bricolage Grotesque", "Segoe UI", sans-serif`;
+    const l = quebrar(ctx, texto, larg);
+    if (l.length * t * 1.08 <= altMax) return [l, t];
+  }
+  return [quebrar(ctx, texto, larg), menor];
+}
+function arte(){
+  const c = $("p-arte"), ctx = c.getContext("2d"), W = 1080, H = 1350, M = 80;
+  const [nome,, fundo, cor] = TEMAS[temaP], creme = "#f8efdc";
+  const titulo = $("p-titulo").value.trim() || "Escreva a chamada da arte", numero = $("p-numero").value.trim(), rotulo = $("p-rotulo").value.trim();
+  ctx.fillStyle = fundo; ctx.fillRect(0, 0, W, H);
+  let topoTexto = 230;
+  if (fotoP) {   // foto ocupa a parte de cima, recortada para caber, e some num degradê da cor do assunto
+    const hFoto = 820, k = Math.max(W / fotoP.naturalWidth, hFoto / fotoP.naturalHeight);
+    const lw = fotoP.naturalWidth * k, lh = fotoP.naturalHeight * k;
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, hFoto); ctx.clip();
+    ctx.drawImage(fotoP, (W - lw) / 2, (hFoto - lh) / 2, lw, lh); ctx.restore();
+    const g = ctx.createLinearGradient(0, hFoto - 330, 0, hFoto);
+    g.addColorStop(0, fundo + "00"); g.addColorStop(1, fundo); ctx.fillStyle = g; ctx.fillRect(0, hFoto - 330, W, 330);
+    const g2 = ctx.createLinearGradient(0, 0, 0, 200); g2.addColorStop(0, "rgba(0,0,0,.45)"); g2.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = g2; ctx.fillRect(0, 0, W, 200);
+    topoTexto = 760;
+  } else {   // textura leve: faixa diagonal na cor de destaque
+    ctx.save(); ctx.globalAlpha = .12; ctx.fillStyle = cor;
+    ctx.beginPath(); ctx.moveTo(W * .55, 0); ctx.lineTo(W, 0); ctx.lineTo(W, H * .45); ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+  // etiqueta do assunto
+  ctx.font = '700 30px "Public Sans", "Segoe UI", sans-serif';
+  const etq = nome + " · OLHO DE CARANGUEJO", le = ctx.measureText(etq).width + 44;
+  ctx.fillStyle = cor; ctx.beginPath(); ctx.roundRect(M, 90, le, 58, 29); ctx.fill();
+  ctx.fillStyle = cor === "#f2b632" || cor === "#d9a21b" ? "#2b1206" : "#fff8ec"; ctx.textBaseline = "middle"; ctx.fillText(etq, M + 22, 120);
+  ctx.textBaseline = "alphabetic";
+  let y = topoTexto;
+  if (numero && !fotoP) {   // número gigante, como no estilo 3 do robô
+    let t = 300; ctx.font = `800 ${t}px "Bricolage Grotesque", "Segoe UI", sans-serif`;
+    while (ctx.measureText(numero).width > W - 2 * M && t > 120) { t -= 10; ctx.font = `800 ${t}px "Bricolage Grotesque", "Segoe UI", sans-serif`; }
+    ctx.fillStyle = cor; ctx.fillText(numero, M - 6, y + t * .78); y += t * .78 + 20;
+    if (rotulo) { ctx.font = '700 46px "Public Sans", "Segoe UI", sans-serif'; ctx.fillStyle = creme; ctx.fillText(rotulo.toUpperCase(), M, y + 46); y += 46; }
+    y += 70;
+  } else if (numero) {
+    ctx.font = '800 96px "Bricolage Grotesque", "Segoe UI", sans-serif'; ctx.fillStyle = cor; ctx.fillText(numero, M, y);
+    if (rotulo) { const ln = ctx.measureText(numero).width; ctx.font = '700 34px "Public Sans", "Segoe UI", sans-serif'; ctx.fillStyle = creme; ctx.fillText(rotulo.toUpperCase(), M + ln + 20, y - 8); }
+    y += 40;
+  }
+  const altMax = H - 200 - y;
+  const [linhas, t] = tituloAjustado(ctx, titulo, W - 2 * M, altMax, fotoP ? 80 : (numero ? 88 : 108), 44);
+  ctx.fillStyle = creme;
+  linhas.forEach((l, i) => ctx.fillText(l, M, y + t + i * t * 1.08));
+  // rodapé
+  ctx.fillStyle = "rgba(248,239,220,.22)"; ctx.fillRect(M, H - 150, W - 2 * M, 2);
+  if (simbolo?.complete && simbolo.naturalWidth) ctx.drawImage(simbolo, M, H - 118, 64, 64);
+  ctx.font = '700 32px "Public Sans", "Segoe UI", sans-serif'; ctx.fillStyle = creme; ctx.fillText("olhodecaranguejo.com.br", M + 84, H - 76);
+  ctx.font = '600 26px "Public Sans", "Segoe UI", sans-serif'; ctx.fillStyle = "rgba(248,239,220,.75)";
+  const arroba = "@olhodecaranguejo26"; ctx.fillText(arroba, W - M - ctx.measureText(arroba).width, H - 78);
+}
+
+$("p-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const redes = [$("p-ig").checked && "Instagram", $("p-fb").checked && "Facebook"].filter(Boolean);
+  const st = $("p-status"); st.className = "p-status";
+  if (!$("p-titulo").value.trim()) { st.textContent = "Escreva a chamada da arte."; $("p-titulo").focus(); return; }
+  if (!$("p-texto").value.trim()) { st.textContent = "Escreva a legenda."; $("p-texto").focus(); return; }
+  if (!redes.length) { st.textContent = "Marque Instagram, Facebook ou os dois."; return; }
+  const link = $("p-link").value.trim();
+  if (link && !/^https?:\/\/\S+$/.test(link)) { st.textContent = "O link precisa começar com https://"; $("p-link").focus(); return; }
+  st.textContent = "";
+  $("p-confirmar-txt").textContent = `Publicar no ${redes.join(" e no ")}? Vai ao ar em até 15 minutos. Depois de publicado, só dá para editar ou apagar pelo próprio aplicativo.`;
+  $("p-confirmar").hidden = false; $("p-sim").focus();
+});
+$("p-nao").onclick = () => { $("p-confirmar").hidden = true; };
+$("p-sim").onclick = async () => {
+  $("p-confirmar").hidden = true;
+  const st = $("p-status"); st.className = "p-status";
+  $("p-publicar").disabled = $("p-sim").disabled = true;
+  try {
+    st.textContent = "Enviando a imagem…";
+    const blob = await new Promise(r => $("p-arte").toBlob(r, "image/jpeg", .9));
+    const agora = new Date(), caminho = `${agora.toISOString().slice(0,7)}/${crypto.randomUUID()}.jpg`;
+    const up = await db.storage.from("posts").upload(caminho, blob, {contentType: "image/jpeg"});
+    if (up.error) throw new Error("imagem: " + up.error.message);
+    const redes = [$("p-ig").checked && "instagram", $("p-fb").checked && "facebook"].filter(Boolean);
+    const {data: linha, error} = await db.from("posts").insert({
+      titulo: $("p-titulo").value.trim(), texto: legendaFinal(), tema: temaP, link: $("p-link").value.trim() || null, imagem: caminho, redes,
+    }).select().single();
+    if (error) throw new Error(error.message);
+    st.className = "p-status ok"; st.textContent = "Pronto! O post entrou na fila e vai ao ar em até 15 minutos.";
+    $("p-form").reset(); fotoP = null; $("p-tirar").hidden = true; atualizarPrevia();
+  } catch (e) {
+    st.className = "p-status bad"; st.textContent = "Não deu certo: " + e.message;
+  } finally { $("p-publicar").disabled = $("p-sim").disabled = false; carregarHist(); }
+};
+async function carregarHist(){
+  const {data: lista, error} = await db.from("posts").select("*").order("criado_em", {ascending: false}).limit(20);
+  if (error) { $("p-hist").innerHTML = `<p class="vazio">Erro ao carregar: ${esc(error.message)}</p>`; return; }
+  let feitos = {};   // o robô anota aqui o que publicou (dados/posts_manuais.json, no GitHub)
+  try {
+    const r = await fetch("https://api.github.com/repos/pizzadofarao26-cloud/bambu-lascado/contents/dados/posts_manuais.json",
+      {headers: {Accept: "application/vnd.github.raw+json"}, cache: "no-store"});
+    if (r.ok) feitos = await r.json();
+  } catch {}
+  for (const p of lista) {
+    const f = feitos[p.id]; if (!f) continue;
+    p.status = f.status; p.erro = f.status === "erro" ? (f.tentativas >= 3 ? "Desisti depois de 3 tentativas. " : "Vou tentar de novo em 10 minutos. ") + f.erro : null;
+    p.instagram_link = f.instagram?.link; p.facebook_id = f.facebook; p.publicado_em = f.quando;
+  }
+  const NOME_ST = {fila: "Na fila", publicando: "Publicando", publicado: "Publicado", erro: "Com erro"};
+  $("p-hist").innerHTML = lista.length ? lista.map(p => `<div class="h-item">
+      <img src="${PUB + encodeURI(p.imagem)}" alt="" loading="lazy" width="72" height="90">
+      <div style="min-width:0;display:grid;gap:4px">
+        <div class="t">${esc(p.titulo || p.texto.split("\n")[0])}</div>
+        <div class="l"><span class="tag ${p.status}">${NOME_ST[p.status]}</span><span>${data(p.publicado_em || p.criado_em)}</span>
+          ${p.instagram_link ? `<a href="${esc(p.instagram_link)}" target="_blank" rel="noopener">Ver no Instagram</a>` : ""}
+          ${p.facebook_id ? `<a href="https://www.facebook.com/${esc(p.facebook_id)}" target="_blank" rel="noopener">Ver no Facebook</a>` : ""}
+          ${p.status === "fila" ? `<button class="btn perigo" type="button" data-apagar="${p.id}" style="padding:4px 10px;font-size:13px">Cancelar</button>` : ""}</div>
+        ${p.erro ? `<div class="erro">${esc(p.erro)}</div>` : ""}
+      </div></div>`).join("") : `<p class="vazio">Nenhum post feito aqui ainda.</p>`;
+}
+$("p-hist").addEventListener("click", async e => {
+  const b = e.target.closest("[data-apagar]"); if (!b) return;
+  if (b.dataset.certeza !== "1") { b.dataset.certeza = "1"; b.textContent = "Tem certeza? Toque de novo"; return; }
+  b.disabled = true;
+  const {error} = await db.from("posts").delete().eq("id", b.dataset.apagar);
+  if (error) { b.textContent = "Não deu: " + error.message; return; }
+  carregarHist();
+});
 
 async function carregar(){
   const {data: linhas, error} = await db.from("relatos").select("*").order("criado_em", {ascending: false}).limit(500);
