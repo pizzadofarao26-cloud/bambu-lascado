@@ -1,10 +1,10 @@
 {
  "345100fb-39e0-4730-aa00-bdb1dd55415c": {
   "criado_em": "2026-12-14T14:59:25.482952+00:00",
-  "tentativas": 2,
+  "tentativas": 3,
   "facebook": "1507201492470230_122111915415560465",
-  "quando": "2026-12-14T17:06:57+00:00",
+  "quando": "2026-12-14T18:27:47+00:00",
   "status": "erro",
-  "erro": "Instagram: 17841459534060010/media: 400 {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJlVw9VOXLH24NgJ42ub7Ya\"}}"
+  "erro": "Instagram: 17841459534060010/media: 400 {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AASPQPbBOo1pTYmePwYcflb\"}}"
  }
 }
