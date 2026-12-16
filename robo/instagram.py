@@ -432,7 +432,7 @@ def preparar() -> int:
         print(f"Instagram: conectado como @{eu.get('username')}")
     except Exception as e:
         print(f"Instagram: a chave não funcionou ({len(TOKEN)} caracteres; a chave certa tem mais de 100): {e}")
-        return 0
+        # segue mesmo assim: o Facebook usa a mesma arte e não pode parar porque o Instagram bloqueou
     itens = _ler(config.ARQ_ITENS, [])
     est = _ler(ARQ, None)
     if est is None:   # primeira vez: o que já está no site não vai para o Instagram
@@ -441,6 +441,9 @@ def preparar() -> int:
         return 0
     vistos, limite = set(est["vistos"]), (date.today() - timedelta(days=DIAS_VALIDADE)).isoformat()
     novos = [i for i in itens if i["id"] not in vistos]
+    # se o Instagram ficou fora do ar, o que envelheceu na fila não é publicado atrasado
+    datas = {i["id"]: i.get("data") or "" for i in itens}
+    est["fila"] = [k for k in est["fila"] if datas.get(k, "") >= limite]
     for i in novos:
         est["vistos"].append(i["id"])
         # Diário sem matéria da IA (só o título do ato) e itens velhos não vão para o feed
