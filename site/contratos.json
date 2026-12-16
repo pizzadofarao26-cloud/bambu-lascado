@@ -2,6 +2,177 @@
  "desde": "2024-12-30",
  "contratos": [
   {
+   "id": "contrato-289-2023",
+   "numero": "289/2023",
+   "empresa": "SARA DOS SANTOS PINTO",
+   "cnpj": null,
+   "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE ENGENHARIA CIVIL, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA DE OBRAS E TRANSPORTES",
+   "modalidade": "Inexigibilidade",
+   "valor": 58500.0,
+   "valor_de": "aditivo",
+   "fim": "2027-11-07",
+   "assinatura": null,
+   "ultimo_ato": "2026-12-16",
+   "atos": [
+    {
+     "tipo": "aditivo",
+     "ordem": 2,
+     "valor": 58500.0,
+     "fim": "2026-11-07",
+     "assinatura": "2025-11-07",
+     "publicado": "2025-12-17",
+     "edicao": "4287",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2025_12_174287001491",
+     "pagina": 3,
+     "item": "diario-4287-2025_12_174287001491"
+    },
+    {
+     "tipo": "aditivo",
+     "ordem": 3,
+     "valor": null,
+     "fim": "2027-11-07",
+     "assinatura": "2026-11-06",
+     "publicado": "2026-12-16",
+     "edicao": "4610",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+     "pagina": 7,
+     "item": "diario-4610-2026_12_164610001491"
+    }
+   ]
+  },
+  {
+   "id": "contrato-162-2026-40630600",
+   "numero": "162/2026",
+   "empresa": "POTENCIAL ESTRUTURAS E EVENTOS LTDA",
+   "cnpj": "40.630.600/0001-58",
+   "objeto": "AQUISIÇÃO DE MATERIAIS DE HIGIENE E LIMPEZA, ATENDENDO AS DEMANDAS DA SECRETARIA DE ADMINISTRAÇÃO",
+   "modalidade": "Dispensa de licitação",
+   "valor": 32699.18,
+   "valor_de": "contrato",
+   "fim": null,
+   "assinatura": "2026-11-18",
+   "ultimo_ato": "2026-12-16",
+   "atos": [
+    {
+     "tipo": "contrato",
+     "ordem": null,
+     "valor": 32699.18,
+     "fim": null,
+     "assinatura": "2026-11-18",
+     "publicado": "2026-12-16",
+     "edicao": "4610",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+     "pagina": 11,
+     "item": "diario-4610-2026_12_164610001491"
+    }
+   ]
+  },
+  {
+   "id": "contrato-160-2026-96845896",
+   "numero": "160/2026",
+   "empresa": "COMPRATES COMERCIAL FARMACEUTICA E HOSPITALAR LTDA-EPP",
+   "cnpj": "96.845.896/0001-89",
+   "objeto": "AQUISIÇÃO DE MEDICAMENTOS SOLUÇÕES E MATERIAIS MÉDICO- HOSPITALARES, ATENDENDO ASSIM AS DEMANDAS DA SECRETARIA DE SAÚDE",
+   "modalidade": "Dispensa de licitação",
+   "valor": 64796.37,
+   "valor_de": "contrato",
+   "fim": "2027-02-18",
+   "assinatura": "2026-11-18",
+   "ultimo_ato": "2026-12-16",
+   "atos": [
+    {
+     "tipo": "contrato",
+     "ordem": null,
+     "valor": 64796.37,
+     "fim": "2027-02-18",
+     "assinatura": "2026-11-18",
+     "publicado": "2026-12-16",
+     "edicao": "4610",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+     "pagina": 9,
+     "item": "diario-4610-2026_12_164610001491"
+    }
+   ]
+  },
+  {
+   "id": "contrato-110-2025-31882098",
+   "numero": "110/2025",
+   "empresa": "RAFAEL NIELLA DE SOUZA - ME",
+   "cnpj": "31.882.098/0001-81",
+   "objeto": "AQUISIÇÃO DE MADEIRA E ACESSÓRIOS DIVERSOS DESTINADOS À MANUTENÇÃO DE PARQUES E JARDINS, BEM COMO À EXECUÇÃO DE OBRAS DE CONSTRUÇÃO, REFORMA E MANUTENÇÃO DE PRÉDIOS PUBLICOS, VISANDO ATENDER ÀS DEMANDAS OPERACIONAIS DA SECRETARIA MUNICIPAL DE OBRAS E TRANSPORTES",
+   "modalidade": "Pregão",
+   "valor": 59150.0,
+   "valor_de": "aditivo",
+   "fim": "2026-12-31",
+   "assinatura": null,
+   "ultimo_ato": "2026-12-16",
+   "atos": [
+    {
+     "tipo": "aditivo",
+     "ordem": 1,
+     "valor": 236600.0,
+     "fim": "2026-12-31",
+     "assinatura": "2025-12-29",
+     "publicado": "2026-02-26",
+     "edicao": "4337",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_02_264337001491",
+     "pagina": 14,
+     "item": "diario-4337-2026_02_264337001491"
+    },
+    {
+     "tipo": "aditivo",
+     "ordem": 2,
+     "valor": 59150.0,
+     "fim": "2026-12-31",
+     "assinatura": "2026-11-30",
+     "publicado": "2026-12-16",
+     "edicao": "4610",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+     "pagina": 4,
+     "item": "diario-4610-2026_12_164610001491"
+    }
+   ]
+  },
+  {
+   "id": "contrato-018-2025",
+   "numero": "018/2025",
+   "empresa": "EDELSON RAIMUNDO SANTOS",
+   "cnpj": null,
+   "objeto": "LOCAÇÃO DE 01 (UM) IMÓVEL DESTINADO AO FUNCIONAMENTO DA CASA DE CONSELHOS E ANEXOS DO CRAS (CENTRO DE REFERÊNCIA DA ASSISTÊNCIA SOCIAL), LOCALIZADO NA AVENIDA DRº EDMUNDO LOPES DE CASTRO, 365-A, BIRINDIBA, ATENDENDO A DEMANDA DA SECRETARIA DE ASSISTÊNCIA SOCIAL",
+   "modalidade": "Inexigibilidade",
+   "valor": 7120.19,
+   "valor_de": "aditivo",
+   "fim": "2027-11-30",
+   "assinatura": null,
+   "ultimo_ato": "2026-12-16",
+   "atos": [
+    {
+     "tipo": "aditivo",
+     "ordem": 1,
+     "valor": 7120.19,
+     "fim": "2026-11-30",
+     "assinatura": "2025-12-29",
+     "publicado": "2026-02-26",
+     "edicao": "4338",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_02_264338001491",
+     "pagina": 18,
+     "item": "diario-4338-2026_02_264338001491"
+    },
+    {
+     "tipo": "aditivo",
+     "ordem": 2,
+     "valor": 7120.19,
+     "fim": "2027-11-30",
+     "assinatura": "2026-11-30",
+     "publicado": "2026-12-16",
+     "edicao": "4610",
+     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+     "pagina": 2,
+     "item": "diario-4610-2026_12_164610001491"
+    }
+   ]
+  },
+  {
    "id": "contrato-240-2021-60746948",
    "numero": "240/2021",
    "empresa": "BANCO BRADESCO S.A",
@@ -6173,33 +6344,6 @@
    ]
   },
   {
-   "id": "contrato-110-2025-31882098",
-   "numero": "110/2025",
-   "empresa": "RAFAEL NIELLA DE SOUZA - ME",
-   "cnpj": "31.882.098/0001-81",
-   "objeto": "AQUISIÇÃO DE MADEIRA E ACESSÓRIOS DIVERSOS DESTINADOS À MANUTENÇÃO DE PARQUES E JARDINS, BEM COMO À EXECUÇÃO DE OBRAS DE CONSTRUÇÃO, REFORMA E MANUTENÇÃO DE PRÉDIOS PUBLICOS, VISANDO ATENDER ÀS DEMANDAS OPERACIONAIS DA SECRETARIA MUNICIPAL DE OBRAS E TRANSPORTES",
-   "modalidade": "Pregão",
-   "valor": 236600.0,
-   "valor_de": "aditivo",
-   "fim": "2026-12-31",
-   "assinatura": null,
-   "ultimo_ato": "2026-02-26",
-   "atos": [
-    {
-     "tipo": "aditivo",
-     "ordem": 1,
-     "valor": 236600.0,
-     "fim": "2026-12-31",
-     "assinatura": "2025-12-29",
-     "publicado": "2026-02-26",
-     "edicao": "4337",
-     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_02_264337001491",
-     "pagina": 14,
-     "item": "diario-4337-2026_02_264337001491"
-    }
-   ]
-  },
-  {
    "id": "contrato-110-2024-96827563",
    "numero": "110/2024",
    "empresa": "MEDISIL MEDICAMENTOS LTDA",
@@ -6581,33 +6725,6 @@
    ]
   },
   {
-   "id": "contrato-018-2025",
-   "numero": "018/2025",
-   "empresa": "EDELSON RAIMUNDO SANTOS",
-   "cnpj": null,
-   "objeto": "LOCAÇÃO DE 01 (UM) IMÓVEL DESTINADO AO FUNCIONAMENTO DA CASA DE CONSELHOS E ANEXOS DO CRAS (CENTRO DE REFERÊNCIA DA ASSISTÊNCIA SOCIAL), LOCALIZADO NA AVENIDA DRº EDMUNDO LOPES DE CASTRO, 365-A, BIRINDIBA, ATENDENDO A DEMANDA DA SECRETARIA DE ASSISTÊNCIA SOCIAL",
-   "modalidade": "Inexigibilidade",
-   "valor": 7120.19,
-   "valor_de": "aditivo",
-   "fim": "2026-11-30",
-   "assinatura": null,
-   "ultimo_ato": "2026-02-26",
-   "atos": [
-    {
-     "tipo": "aditivo",
-     "ordem": 1,
-     "valor": 7120.19,
-     "fim": "2026-11-30",
-     "assinatura": "2025-12-29",
-     "publicado": "2026-02-26",
-     "edicao": "4338",
-     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_02_264338001491",
-     "pagina": 18,
-     "item": "diario-4338-2026_02_264338001491"
-    }
-   ]
-  },
-  {
    "id": "contrato-017-2025",
    "numero": "017/2025",
    "empresa": "EDELSON RAIMUNDO SANTOS",
@@ -6928,33 +7045,6 @@
      "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_01_194313001491",
      "pagina": 2,
      "item": "diario-4313-2026_01_194313001491"
-    }
-   ]
-  },
-  {
-   "id": "contrato-289-2023",
-   "numero": "289/2023",
-   "empresa": "SARA DOS SANTOS PINTO",
-   "cnpj": null,
-   "objeto": "CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE ENGENHARIA CIVIL, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA DE OBRAS E TRANSPORTES",
-   "modalidade": "Inexigibilidade",
-   "valor": 58500.0,
-   "valor_de": "aditivo",
-   "fim": "2026-11-07",
-   "assinatura": null,
-   "ultimo_ato": "2025-12-17",
-   "atos": [
-    {
-     "tipo": "aditivo",
-     "ordem": 2,
-     "valor": 58500.0,
-     "fim": "2026-11-07",
-     "assinatura": "2025-11-07",
-     "publicado": "2025-12-17",
-     "edicao": "4287",
-     "pdf": "https://diof.io.org.br/api/diario-oficial/download/2025_12_174287001491",
-     "pagina": 3,
-     "item": "diario-4287-2025_12_174287001491"
     }
    ]
   },

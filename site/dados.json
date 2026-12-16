@@ -1,7 +1,129 @@
 {
- "atualizado_em": "2026-12-16T00:19:29+00:00",
+ "atualizado_em": "2026-12-16T22:16:12+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4611-2026_12_164611001491",
+   "fonte": "diario",
+   "data": "2026-12-16",
+   "edicao": "4611",
+   "titulo_original": "-ATA DE JULGAMENTO DISPENSA DE LICITAÇÃO Nº 051/2026 PROCESSO ADMINISTRATIVO Nº 104/2026 - Contratação de instituição especializada, sem fins lucrativos, de inquestionável reputação ética e profissional, para prestação de serviços técnicos especializados de planejamento, organização, coordenação, execução e finalização de Concurso Público destinado ao provimento de 297 (duzentas e noventa e sete) vagas efetivas nos quadros da Secretaria Municipal de Educação (213 vagas), Secretaria Municipal de Saúde (74 vagas) e Administração Pública Municipal — Guarda Civil Municipal (10 vagas) do Município de Canavieiras/BA.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164611001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_164611001491",
+   "destaque": true,
+   "coletado_em": "2026-12-16T22:15:11+00:00",
+   "paginas": 6,
+   "ia": {
+    "titulo": "Concurso de 297 vagas: Prefeitura escolhe Funpas por R$ 545 mil sem licitação",
+    "chamada": "A fundação venceu com a quinta proposta mais barata entre oito. As quatro ofertas mais em conta foram descartadas pela comissão.",
+    "resumo": "A Comissão de Licitação da Prefeitura de Canavieiras declarou a Fundação Parque do Saber (Funpas) vencedora da disputa para organizar o próximo concurso público da cidade, por R$ 544.996. A ata foi publicada no Diário Oficial de 16 de dezembro de 2026. A contratação é por dispensa de licitação, uma compra sem concorrência formal, que a lei permite para instituições sem fins lucrativos. O concurso terá 297 vagas: 213 na Educação, 74 na Saúde e 10 na Guarda Civil Municipal, além de cadastro de reserva.\n\nOito instituições mandaram propostas. A Prefeitura estimou o serviço em R$ 625.155, valor mantido em sigilo durante a disputa. A mais barata, do Instituto ISET (R$ 189,8 mil), foi desclassificada por ser considerada impossível de cumprir, cerca de 70% abaixo da estimativa. Os institutos OMMI e Sarmento, ambos com R$ 259.150, foram inabilitados por não entregarem os documentos exigidos. O Instituto Exittus (R$ 312,4 mil) caiu porque, segundo a ata, seus atestados não comprovavam experiência com teste físico, avaliação psicológica e exame toxicológico, faltava a certidão do FGTS e vários papéis estavam sem assinatura.\n\nAssim, a vitória ficou com a quinta proposta mais barata. Pelas contas do Olho de Caranguejo com os números publicados, a Funpas custa R$ 285,8 mil a mais que a segunda colocada, mais que o dobro, e R$ 80,2 mil (cerca de 13%) a menos que a estimativa da Prefeitura. Dá perto de R$ 1.835 por vaga. Também chama atenção que duas instituições diferentes, OMMI e Sarmento, ofereceram exatamente o mesmo valor. A ata não comenta esse empate.\n\nPara quem quer ser professor, trabalhar na saúde ou entrar na Guarda, o resultado define quem vai cuidar das provas. A ata ainda não é o contrato: o processo segue para autorização da autoridade competente. Vale acompanhar a assinatura do contrato, o valor final e a publicação do edital do concurso, que o documento não traz datas.",
+    "pontos": [
+     {
+      "tipo": "dispensa",
+      "descricao": "Vencedora da Dispensa nº 051/2026 para organizar concurso público com 297 vagas (213 Educação, 74 Saúde, 10 Guarda Civil Municipal), habilitada em 15/12/2026",
+      "valor_reais": 544996,
+      "empresa_ou_pessoa": "Fundação Parque do Saber (Funpas)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Valor estimado pela Prefeitura para o serviço, mantido em sigilo durante a disputa",
+      "valor_reais": 625155,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Proposta mais barata, desclassificada por ser considerada inexequível (cerca de 69,64% abaixo da estimativa)",
+      "valor_reais": 189790.6,
+      "empresa_ou_pessoa": "Instituto ISET"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Proposta inabilitada por falta de documentos de habilitação",
+      "valor_reais": 259150,
+      "empresa_ou_pessoa": "Instituto OMMI"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Proposta de mesmo valor da OMMI, inabilitada por falta de documentos de habilitação",
+      "valor_reais": 259150,
+      "empresa_ou_pessoa": "Instituto Sarmento"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Proposta inabilitada por falta de comprovação técnica, ausência da certidão do FGTS e documentos sem assinatura",
+      "valor_reais": 312400,
+      "empresa_ou_pessoa": "Instituto Exittus de Gestão"
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "A contratação é sem licitação e a vencedora ficou em quinto lugar no preço, custando mais que o dobro da segunda colocada, após as quatro mais baratas serem descartadas. Duas instituições diferentes apresentaram exatamente o mesmo valor, sem comentário na ata.",
+    "tema": "concurso",
+    "destaque_numero": "297",
+    "destaque_rotulo": "vagas no concurso",
+    "rede_social": "📝 Concurso de 297 vagas já tem organizadora: Funpas, por R$ 545 mil\n\n📚 São 213 vagas na Educação, 74 na Saúde e 10 na Guarda Municipal\n💰 A Prefeitura estimava R$ 625 mil. Foi contratação sem licitação, por dispensa\n📉 Oito instituições disputaram. As quatro mais baratas foram descartadas\n⚖️ A segunda colocada cobrava R$ 259 mil, menos da metade do valor vencedor\n\n👥 Interessa a quem quer fazer o concurso. A ata não traz data para o edital nem o contrato assinado.",
+    "post": "A Prefeitura escolheu a Fundação Parque do Saber para organizar o concurso de 297 vagas em Educação, Saúde e Guarda Municipal, por R$ 544.996, sem licitação. Oito instituições disputaram e a vencedora tinha só a quinta oferta mais barata: as quatro mais em conta foram descartadas por preço considerado inviável ou falta de documentos. O edital do concurso ainda não tem data."
+   },
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4610-2026_12_164610001491",
+   "fonte": "diario",
+   "data": "2026-12-16",
+   "edicao": "4610",
+   "titulo_original": "-EXTRATO DE CONTRATO 2º TERMO ADITIVO DO CONTRATO Nº 018/2025 - CONTRATADO: EDELSON RAIMUNDO SANTOS.\n-TERMO DE HOMOLOGAÇÃO 2º TERMO ADITIVO DO CONTRATO Nº 018/2025 - OBJETO É A LOCAÇÃO DE 01 (UM) IMÓVEL DESTINADO AO FUNCIONAMENTO DA CASA DE CONSELHOS E ANEXOS DO CRAS (CENTRO DE REFERÊNCIA DA ASSISTÊNCIA SOCIAL), LOCALIZADO NA AVENIDA DRº EDMUNDO LOPES DE CASTRO, 365-A, BIRINDIBA, ATENDENDO A DEMANDA DA SECRETARIA DE ASSISTÊNCIA SOCIAL\n-EXTRATO DE CONTRATO 2º TERMO ADITIVO DO CONTRATO Nº 110/2025 - CONTRATADO: RAFAEL NIELLA DE SOUZA - ME\n-TERMO DE HOMOLOGAÇÃO 2º TERMO ADITIVO DO CONTRATO Nº 110/2025 - EMPRESA RAFAEL NIELLA DE SOUZA - ME\n-TERMO DE HOMOLOGAÇÃO 3º TERMO ADITIVO DO CONTRATO Nº 289/2023 - OBJETO É O CONTRATAÇÃO DE PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE ENGENHARIA CIVIL, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA DE OBRAS E TRANSPORTES, REALIZADA PELO MUNICÍPIO DE CANAVIEIRAS - BA.\n-EXTRATO DE CONTRATO 3° TERMO ADITIVO DO CONTRATO Nº 289/2023 - CONTRATADA: SARA DOS SANTOS PINTO\n-TERMO DE AUTORIZAÇÃO RATIFICAÇÃO E HOMOLOGAÇÃO DE DISPENSA DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 101/2026 - CONTRATADO: COMPRATES COMERCIAL FARMACEUTICA E HOSPITALAR LTDAEPP\n-EXTRATO DE CONTRATO Nº 160/2026 – DISPENSA DE LICITAÇÃO Nº 048/2026 - CONTRATADO: COMPRATES COMERCIAL FARMACEUTICA E HOSPITALAR LTDA-EPP.\n-TERMO DE AUTORIZAÇÃO RATIFICAÇÃO E HOMOLOGAÇÃO DE DISPENSA DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 102/2026 - CONTRATADO: POTENCIAL ESTRUTURAS E EVENTOS LTDA\n-EXTRATO DE CONTRATO Nº 162/2026 – DISPENSA DE LICITAÇÃO Nº 049/2026 - CONTRATADO: POTENCIAL ESTRUTURAS E EVENTOS LTDA",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_164610001491",
+   "destaque": true,
+   "coletado_em": "2026-12-16T22:15:41+00:00",
+   "paginas": 11,
+   "ia": {
+    "titulo": "Prefeitura fecha R$ 222 mil em aditivos e duas compras sem licitação",
+    "chamada": "Remédios, material de limpeza, madeira, engenharia e o aluguel do prédio do CRAS. Um dos extratos traz um prazo que termina antes da assinatura.",
+    "resumo": "O Diário Oficial de Canavieiras de 16 de dezembro de 2026 publicou cinco contratos da Prefeitura. Pela soma do Olho de Caranguejo com os valores publicados, eles chegam a R$ 222,3 mil. Duas são compras novas feitas por dispensa de licitação, quando a Prefeitura escolhe o fornecedor sem concorrência: R$ 64,8 mil em medicamentos e material hospitalar para a Saúde, com a Comprates Comercial Farmacêutica e Hospitalar, de Eunápolis, e R$ 32,7 mil em material de higiene e limpeza para a Administração, com a Potencial Estruturas e Eventos, de Canavieiras.\n\nOs outros três são aditivos, que alteram contratos já existentes. O serviço de engenharia civil da Secretaria de Obras, com a engenheira Sara dos Santos Pinto, foi renovado pela terceira vez, até 7 de novembro de 2027, por R$ 58,5 mil, o que dá cerca de R$ 4,9 mil por mês. O contrato de madeira e acessórios para praças, jardins e prédios públicos, com Rafael Niella de Souza ME, ganhou acréscimo de 25% do valor inicial e passou a R$ 59,1 mil, válido até 31 de dezembro de 2026. O aluguel do imóvel da Casa de Conselhos e anexos do CRAS, no Birindiba, com Edelson Raimundo Santos, foi prorrogado até 30 de novembro de 2027, com valor global de R$ 7,1 mil.\n\nAlguns pontos chamam atenção. O extrato da compra de limpeza diz que o contrato vale até 18 de fevereiro de 2026, data anterior à própria assinatura, em 18 de novembro de 2026. O termo de autorização da mesma compra fala em 18 de fevereiro de 2027. No aditivo da madeira, o documento não deixa claro se os R$ 59,1 mil são o total do contrato ou só o acréscimo. O aluguel do CRAS e a engenharia foram contratados por inexigibilidade, quando a Prefeitura entende que não há como fazer concorrência. Os atos foram assinados entre 6 e 30 de novembro e só saíram no Diário em 16 de dezembro.\n\nOs remédios abastecem a rede de saúde e o aluguel mantém de pé um espaço da assistência social. Os contratos de remédios e de limpeza vencem em fevereiro de 2027. Vale acompanhar se a data errada será corrigida e como essas compras serão feitas depois disso.",
+    "pontos": [
+     {
+      "tipo": "dispensa",
+      "descricao": "Contrato 160/2026 (Dispensa 048/2026): compra de medicamentos, soluções e materiais médico-hospitalares para a Secretaria de Saúde, até 18/02/2027",
+      "valor_reais": 64796.37,
+      "empresa_ou_pessoa": "Comprates Comercial Farmacêutica e Hospitalar Ltda-EPP"
+     },
+     {
+      "tipo": "dispensa",
+      "descricao": "Contrato 162/2026 (Dispensa 049/2026): compra de materiais de higiene e limpeza para a Secretaria de Administração. Extrato indica fim em 18/02/2026; termo de autorização indica 18/02/2027",
+      "valor_reais": 32699.18,
+      "empresa_ou_pessoa": "Potencial Estruturas e Eventos Ltda"
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "3º aditivo do contrato 289/2023 (Inexigibilidade 039/2023): renovação dos serviços técnicos de engenharia civil para a Secretaria de Obras, de 08/11/2026 a 07/11/2027",
+      "valor_reais": 58500,
+      "empresa_ou_pessoa": "Sara dos Santos Pinto"
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "2º aditivo do contrato 110/2025 (Pregão 025/2025): acréscimo de 25% do valor inicial na compra de madeira e acessórios para parques, jardins e prédios públicos, vigência até 31/12/2026. Valor global aditivado informado",
+      "valor_reais": 59150,
+      "empresa_ou_pessoa": "Rafael Niella de Souza ME"
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "2º aditivo do contrato 018/2025 (Inexigibilidade 014/2025): prorrogação até 30/11/2027 do aluguel do imóvel da Casa de Conselhos e anexos do CRAS, no Birindiba",
+      "valor_reais": 7120.19,
+      "empresa_ou_pessoa": "Edelson Raimundo Santos"
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "Duas compras somando R$ 97,5 mil saíram por dispensa de licitação, e o extrato de uma delas traz prazo final (18/02/2026) anterior à assinatura. Há ainda um acréscimo de 25% em contrato de madeira sem deixar claro se o valor publicado é o total ou o acréscimo.",
+    "tema": "contratos",
+    "destaque_numero": "R$ 222 mil",
+    "destaque_rotulo": "em cinco contratos",
+    "rede_social": "💰 R$ 222 mil em cinco contratos da Prefeitura no Diário\n\n💊 R$ 64,8 mil em remédios e material hospitalar, sem licitação\n🧽 R$ 32,7 mil em material de limpeza, também sem licitação\n👷 R$ 58,5 mil para renovar a engenharia civil das Obras até nov/2027\n🪵 Madeira para praças e prédios ganha mais 25% e vai a R$ 59,1 mil\n\n📅 O extrato da compra de limpeza diz que o contrato acaba em fevereiro de 2026, antes de ter sido assinado. O termo de autorização fala em 2027.",
+    "post": "A Prefeitura publicou R$ 222 mil em cinco contratos no Diário de 16/12. Dois são compras sem licitação: R$ 64,8 mil em remédios para a Saúde e R$ 32,7 mil em material de limpeza. No extrato da limpeza, o prazo final aparece como fevereiro de 2026, antes da assinatura, enquanto outro documento da mesma compra fala em 2027 📅"
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4609-2026_12_114609001491",
    "fonte": "diario",
