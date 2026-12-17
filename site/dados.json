@@ -1,9 +1,47 @@
 {
- "atualizado_em": "2026-12-17T06:34:35+00:00",
- "erros": [
-  "Emendas federais: 403 Client Error: Forbidden for url: https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_acao_especial?cnpj_beneficiario_plano_acao=eq.13817804000120&order=ano_emenda_parlamentar_plano_acao.desc"
- ],
+ "atualizado_em": "2026-12-17T18:02:27+00:00",
+ "erros": [],
  "itens": [
+  {
+   "id": "diario-4612-2026_12_174612001491",
+   "fonte": "diario",
+   "data": "2026-12-17",
+   "edicao": "4612",
+   "titulo_original": "-PORTARIA N° 220/2026 - OUTORGA PODERES AO SERVIDOR PARA PRÁTICA DE ATOS ADMINISTRATIVOS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_174612001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_174612001491",
+   "destaque": false,
+   "coletado_em": "2026-12-17T18:02:10+00:00",
+   "paginas": 2,
+   "ia": {
+    "titulo": "Servidor ganha poder para autorizar pedidos de compra na Secretaria de Administração",
+    "chamada": "Portaria do secretário José Carlos Costa Guimarães dá a um servidor três atribuições na pasta, uma delas ligada às compras da Prefeitura.",
+    "resumo": "O secretário municipal de Administração de Canavieiras, José Carlos Costa Guimarães, passou ao servidor Wenderson dos Santos Costa o poder de praticar alguns atos em nome da pasta. A decisão está na Portaria nº 220/2026, assinada em 10 de dezembro e publicada no Diário Oficial de 17 de dezembro de 2026.\n\nSão três tarefas. O servidor pode assinar e enviar correspondências oficiais da Secretaria e receber e encaminhar as que chegarem à pasta. A terceira pesa mais: ele pode autorizar solicitações de compras no sistema interno da Prefeitura, \"observadas as normas legais\". A portaria cita o servidor como ligado ao Decreto nº 127/2026, mas não informa o cargo que ele ocupa.\n\nO secretário se baseou no Decreto nº 016/2025, de 2 de janeiro de 2025, que deu a ele competências que agora repassa em parte. O texto diz que o servidor vai agir sob supervisão direta do secretário. A portaria não fixa limite de valor para as autorizações de compra nem prazo de duração. Vale até ser revogada.\n\nNa prática, é ato de rotina para dar agilidade ao dia a dia da Secretaria. Como envolve pedidos de compra, quem acompanha os gastos da Prefeitura pode observar nas próximas edições do Diário Oficial as compras e contratações que saírem da Secretaria de Administração.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria nº 220/2026 delega ao servidor poderes para assinar e expedir correspondências oficiais, receber e encaminhar correspondências e autorizar solicitações de compras no sistema interno da Secretaria de Administração, sob supervisão do secretário. Sem limite de valor nem prazo informados.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Wenderson dos Santos Costa"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Ato assinado em 10/12/2026 pelo secretário municipal de Administração, com base no Decreto nº 016/2025, que delegou competências ao titular da pasta.",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "José Carlos Costa Guimarães"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "pessoal",
+    "destaque_numero": "",
+    "destaque_rotulo": "",
+    "rede_social": "📝 Servidor passa a autorizar pedidos de compra na Administração\n\n👤 Wenderson dos Santos Costa recebeu poderes do secretário José Carlos Costa Guimarães\n✉️ Ele pode assinar correspondências oficiais e encaminhar as que chegam à pasta\n🛒 Também pode autorizar solicitações de compras no sistema interno da Prefeitura\n📅 Portaria nº 220/2026, assinada em 10 de dezembro\n\nA portaria não informa o cargo do servidor nem limite de valor para as autorizações de compra.",
+    "post": "O secretário de Administração de Canavieiras deu ao servidor Wenderson dos Santos Costa o poder de autorizar pedidos de compra no sistema interno da Prefeitura, além de assinar correspondências da pasta. É a Portaria nº 220/2026, de 10 de dezembro. O texto diz que ele age sob supervisão do secretário, mas não traz limite de valor nem prazo."
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4611-2026_12_164611001491",
    "fonte": "diario",
