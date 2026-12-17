@@ -225,7 +225,8 @@
   "diario-4609-2026_12_114609001491",
   "diario-4610-2026_12_164610001491",
   "diario-4611-2026_12_164611001491",
-  "diario-4612-2026_12_174612001491"
+  "diario-4612-2026_12_174612001491",
+  "diario-4613-2026_12_174613001491"
  ],
  "atos": [
   {
@@ -7673,6 +7674,57 @@
    "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_164610001491",
    "pagina": 11,
    "item": "diario-4610-2026_12_164610001491"
+  },
+  {
+   "numero": "139/2026",
+   "tipo": "contrato",
+   "ordem": null,
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE MATERIAIS DE LIMPEZA E CONDICIONAMENTO DE RESIDUOS SÓLIDOS, ATENDENDO AS DEMANDAS DA SECRETARIA MUNICIPAL DE LIMPEZA PUBLICA. PARTES: PREFEITURA MUNICIPAL DE CANAVIEIRAS – BA E 45.020.689 VANCLEDSON SANTANA DA SILVA, CNPJ: 45.020.689/0001-54 SITUADA À RUA QUATRO – 24, BAIRRO JARDIM PRIMAVERA, ITABUNA - BA, REPRESENTADA POR VANCELDSON SANTANA DA SILVA",
+   "empresa": "45.020.689 VANCLEDSON SANTANA DA SILVA",
+   "cnpj": "45.020.689/0001-54",
+   "valor": 89500.0,
+   "fim": "2026-12-31",
+   "assinatura": null,
+   "modalidade": "Pregão",
+   "publicado": "2026-12-17",
+   "edicao": "4613",
+   "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_174613001491",
+   "pagina": 2,
+   "item": "diario-4613-2026_12_174613001491"
+  },
+  {
+   "numero": "079/2026",
+   "tipo": "contrato",
+   "ordem": null,
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE COLETA, TRANSPORTE, TRATAMENTO E DESTINAÇÃO FINAL DE RESÍDUOS DE SERVIÇOS DE SAÚDE DOS GRUPOS A, B & E, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE CANAVIEIRAS-BA. PARTES: PREFEITURA MUNICIPAL DE CANAVIEIRAS, BAHIA E A EMPRESA TRRR SANEAMENTO E GESTÃO AMBIENTAL LTDA., INSCRITA NO CNPJ Nº 10.486.497/0001-53, SEDIADA NA RUA BELA VISTA, S/N, RANCHO ALEGRE, ZONA RURAL DO JACAREZINHO, FERRADAS, ITABUNA/BA, CEP ",
+   "empresa": "TRRR SANEAMENTO E GESTÃO AMBIENTAL LTDA",
+   "cnpj": "10.486.497/0001-53",
+   "valor": 48000.0,
+   "fim": null,
+   "assinatura": null,
+   "modalidade": "Pregão",
+   "publicado": "2026-12-17",
+   "edicao": "4613",
+   "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_174613001491",
+   "pagina": 4,
+   "item": "diario-4613-2026_12_174613001491"
+  },
+  {
+   "numero": "141/2026",
+   "tipo": "contrato",
+   "ordem": null,
+   "objeto": "REGISTRO DE PREÇOS VISANDO A FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ATENDENDO ASSIM AS DEMANDAS DA SECRETARIA MUNICIPAL DE OBRAS E TRANSPORTES. PARTES: PREFEITURA MUNICIPAL DE CANAVIEIRAS – BA E DIEZEL COMERCIO E DISTRIBUIÇÃO DE MATERIAIS DE CONSTRUÇÃO LTDA, CNPJ: 47.943.094/0001-04 SITUADA À RUA AV JURACY MAGALHÃES, Nº 932, BAIRRO NOSSA SENHORA DE FÁTIMA, ITABUNA – BA, CEP Nº 45.604- 141, REPRESENTADA POR JOSÉ LUIZ SANTANA DE ANDRADE, INSCRITO NO CPF",
+   "empresa": "DIEZEL COMERCIO E DISTRIBUIÇÃO DE MATERIAIS DE CONSTRUÇÃO LTDA",
+   "cnpj": "47.943.094/0001-04",
+   "valor": 399440.0,
+   "fim": null,
+   "assinatura": null,
+   "modalidade": "Pregão",
+   "publicado": "2026-12-17",
+   "edicao": "4613",
+   "pdf": "https://diof.io.org.br/api/diario-oficial/download/2026_12_174613001491",
+   "pagina": 6,
+   "item": "diario-4613-2026_12_174613001491"
   }
  ]
 }

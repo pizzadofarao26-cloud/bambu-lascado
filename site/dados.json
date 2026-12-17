@@ -1,7 +1,65 @@
 {
- "atualizado_em": "2026-12-17T18:02:27+00:00",
+ "atualizado_em": "2026-12-17T21:12:23+00:00",
  "erros": [],
  "itens": [
+  {
+   "id": "diario-4613-2026_12_174613001491",
+   "fonte": "diario",
+   "data": "2026-12-17",
+   "edicao": "4613",
+   "titulo_original": "-ATOS LICITATÓRIOS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_174613001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_174613001491",
+   "destaque": false,
+   "coletado_em": "2026-12-17T21:11:41+00:00",
+   "paginas": 33,
+   "ia": {
+    "titulo": "Quatro contratos somam R$ 1,1 milhão; R$ 590 mil vão para informática",
+    "chamada": "Diário de 17 de dezembro traz compras para escolas, obras, limpeza e saúde. Dois contratos são de agosto, e a ata de obras cita até outra cidade.",
+    "resumo": "A Prefeitura de Canavieiras publicou no Diário Oficial de 17 de dezembro de 2026 quatro pregões eletrônicos (licitação feita pela internet, em que vence o menor preço) e seus contratos. Pelas contas do Olho de Caranguejo com os números publicados, os quatro somam R$ 1.126.940. Todas as empresas vencedoras são de Itabuna.\n\nO maior é o da Educação: R$ 590 mil para a empresa Leonardo Barros Pereira fornecer materiais de informática à Secretaria de Educação, contrato assinado em 1º de dezembro e válido por 12 meses. O documento não traz a lista dos itens comprados. Em seguida vem a ata de registro de preços (tabela de preços que a Prefeitura pode usar conforme precisar, sem obrigação de comprar tudo) com a Diezel Comércio, de R$ 399.440 em material de construção para a Secretaria de Obras: R$ 109 mil em material elétrico, R$ 104 mil em hidráulico, R$ 62.440 em ferramentas e R$ 124 mil em ferragens. A soma dos quatro lotes bate com o total. Há ainda R$ 89.500 para Vancledson Santana da Silva fornecer material de limpeza à Secretaria de Limpeza Pública e R$ 48 mil por 12 meses, cerca de R$ 4 mil por mês, para a TRRR Saneamento recolher e dar destino ao lixo hospitalar da Saúde.\n\nO próprio documento tem pontos que chamam atenção. Os contratos de limpeza e de obras foram assinados em agosto e só agora aparecem no Diário; o de limpeza vence em 31 de dezembro, duas semanas após a publicação. O extrato do lixo hospitalar traz dois números diferentes (079/2026 no título e 161/2026 no texto). A ata de obras cita o \"Pregão nº 014/2025\" num trecho e fala em punições no \"Município de Taperoá\", outra cidade. Na tabela de ferramentas, a cavadeira reta sai a R$ 450 cada, 20 unidades por R$ 9 mil, enquanto a cavadeira articulada custa R$ 35.\n\nEsse dinheiro chega ao dia a dia em computadores nas escolas, reparos em prédios públicos, limpeza das ruas e no destino do lixo dos postos. Vale acompanhar quais itens de informática serão entregues e quanto da ata de obras será de fato comprado.",
+    "pontos": [
+     {
+      "tipo": "contrato",
+      "descricao": "Pregão 024/2026, contrato 182/2026: materiais de informática para a Secretaria de Educação, 12 meses, assinado em 01/12/2026",
+      "valor_reais": 590000,
+      "empresa_ou_pessoa": "Leonardo Barros Pereira"
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Pregão SRP 021/2026, ata 014/2026 e contrato 141/2026: registro de preços de material de construção para Obras e Transportes (elétrico R$ 109 mil, hidráulico R$ 104 mil, ferramentas R$ 62.440, ferragens R$ 124 mil), assinado em 26/08/2026, 12 meses",
+      "valor_reais": 399440,
+      "empresa_ou_pessoa": "Diezel Comércio e Distribuição de Materiais de Construção Ltda"
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Pregão 018/2026, contrato 139/2026: materiais de limpeza e acondicionamento de resíduos para a Secretaria de Limpeza Pública, assinado em 19/08/2026, vigência até 31/12/2026",
+      "valor_reais": 89500,
+      "empresa_ou_pessoa": "Vancledson Santana da Silva"
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Pregão 020/2026: coleta, transporte, tratamento e destino de resíduos de serviços de saúde (grupos A, B e E), 12 meses, assinado em 10/11/2026; extrato traz número 079/2026 no título e 161/2026 no texto",
+      "valor_reais": 48000,
+      "empresa_ou_pessoa": "TRRR Saneamento e Gestão Ambiental Ltda"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Na ata de obras, item 23 (cavadeira reta) custa R$ 450 a unidade, 20 unidades por R$ 9.000, enquanto a cavadeira articulada sai a R$ 35",
+      "valor_reais": 9000,
+      "empresa_ou_pessoa": "Diezel Comércio e Distribuição de Materiais de Construção Ltda"
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "Contratos assinados em agosto só foram publicados em dezembro, um deles a duas semanas do fim. O documento traz números de contrato divergentes, cita outro pregão e o município de Taperoá na ata, e o contrato de R$ 590 mil em informática não detalha os itens.",
+    "tema": "contratos",
+    "destaque_numero": "R$ 1,1 mi",
+    "destaque_rotulo": "em quatro contratos",
+    "rede_social": "💰 Prefeitura publica 4 contratos que somam R$ 1,1 milhão\n\n💻 R$ 590 mil em informática para a Educação\n🧱 R$ 399 mil em material de construção para Obras\n🧹 R$ 89,5 mil em material de limpeza\n🏥 R$ 48 mil por 12 meses para o lixo hospitalar\n\n📅 Dois contratos são de agosto e só saíram no Diário agora. A lista do que será comprado em informática não aparece no documento.",
+    "post": "Canavieiras publicou no Diário de 17/12 quatro contratos que somam cerca de R$ 1,1 milhão, todos com empresas de Itabuna. O maior é de R$ 590 mil em material de informática para a Educação, sem lista de itens no documento. Os contratos de obras e de limpeza foram assinados em agosto e só agora apareceram, e o de limpeza vence no fim do mês 📅"
+   },
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4612-2026_12_174612001491",
    "fonte": "diario",
