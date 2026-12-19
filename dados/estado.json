@@ -170,6 +170,13 @@
  ],
  "execucoes": [
   {
+   "quando": "2026-12-19T20:14:44+00:00",
+   "novos": 0,
+   "erros": [
+    "Emendas federais: 403 Client Error: Forbidden for url: https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_acao_especial?cnpj_beneficiario_plano_acao=eq.13817804000120&order=ano_emenda_parlamentar_plano_acao.desc"
+   ]
+  },
+  {
    "quando": "2026-12-19T17:15:39+00:00",
    "novos": 0,
    "erros": []
@@ -469,11 +476,6 @@
   },
   {
    "quando": "2026-12-07T20:36:27+00:00",
-   "novos": 0,
-   "erros": []
-  },
-  {
-   "quando": "2026-12-07T18:11:06+00:00",
    "novos": 0,
    "erros": []
   }
