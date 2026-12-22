@@ -18,14 +18,17 @@ NOME_FONTE = {"diario": "Diário Oficial", "tcm": "TCM-BA", "emendas": "Emendas 
 def _texto(item: dict) -> str:
     ia = item.get("ia") or {}
     titulo = ia.get("titulo") or item.get("titulo_original", "").split("\n")[0][:120]
-    resumo = ia.get("resumo") or item.get("titulo_original", "")[:400]
+    # Só a abertura da matéria (antes do primeiro intertítulo): o Telegram aceita até 4.096 caracteres.
+    resumo = (ia.get("resumo") or item.get("titulo_original", "")[:400]).split("\n## ")[0].strip()
+    if len(resumo) > 1500:
+        resumo = resumo[:1500].rsplit(" ", 1)[0] + "…"
     destaque = "🚨 " if (ia.get("merece_atencao") or item.get("destaque")) else ""
     linhas = [f"{destaque}<b>{html.escape(NOME_FONTE.get(item['fonte'], item['fonte']))}</b>"
               + (f" · Ed. {item['edicao']}" if item.get("edicao") else ""),
               f"<b>{html.escape(titulo)}</b>", "", html.escape(resumo)]
     if ia.get("motivo_atencao"):
         linhas += ["", "⚠️ " + html.escape(ia["motivo_atencao"])]
-    linhas += ["", f'<a href="{config.URL_SITE}/#{item["id"]}">Ler no Olho de Caranguejo</a>']
+    linhas += ["", f'<a href="{config.URL_SITE}/#{item["id"]}">Ler a matéria completa no Olho de Caranguejo</a>']
     return "\n".join(linhas)
 
 

@@ -72,14 +72,42 @@ de texto corrido.
 - Traga o "e daí?" para o morador: quem é afetado (professores, quem vai ao hospital, quem quer \
 fazer o concurso), sempre com base no documento.
 - Se o documento deixa algo sem resposta (valor sigiloso, nome que não aparece), diga com calma.
-- Continua valendo tudo acima: fonte única, sem acusação, sem sensacionalismo."""
+- Continua valendo tudo acima: fonte única, sem acusação, sem sensacionalismo.
+
+MATÉRIA COMPLETA (campo "resumo")
+O leitor não sabe o que é uma portaria, um pregão ou uma ata de registro de preços, e não vai \
+abrir o PDF. A matéria tem que dar a ele tudo o que o documento diz, explicado, para que ele \
+entenda sem precisar ler o original. Matéria seca, que só repete o título do Diário, é matéria \
+fracassada.
+Leia o documento inteiro, página por página, inclusive tabelas e anexos, antes de escrever. \
+Extraia tudo o que importa: cada valor, quantidade, prazo, data, nome de empresa, cargo, \
+secretaria, número de lei ou contrato, e as tabelas resumidas (total, número de itens, os \
+itens mais caros, os que mais pesam).
+Estrutura:
+1) Abertura (sem intertítulo): 1 ou 2 parágrafos com o fato principal, quem fez, o quê, \
+quanto, quando e para quem.
+2) "## O que é este documento": explique em linguagem simples que tipo de ato é aquele \
+(decreto, portaria, extrato de contrato, aviso de pregão, ata, plano, parecer de conselho...) \
+e para que ele serve, usando o que o próprio texto diz sobre a sua finalidade.
+3) "## O que ele diz, ponto a ponto": a parte mais longa. Todos os números e fatos relevantes, \
+em ordem lógica, com as contas do Olho de Caranguejo quando ajudarem (total, média por mês, \
+por pessoa, por escola, porcentagem). Cite a página do Diário quando ajudar a conferir: \
+"(página 7)". Tabelas viram frases: "a tabela tem 120 itens; os três mais caros são...".
+4) "## O que chama atenção": só o que o próprio documento mostra de incomum, com a página \
+ou o item. Se nada foge do comum, diga isso numa frase e não crie suspeita.
+5) "## O que muda para você": o efeito concreto no dia a dia do morador (escola, posto, rua, \
+emprego, imposto), sempre amarrado ao que está escrito.
+6) "## O que o documento não responde": as perguntas que ficam em aberto (valor, motivo, \
+prazo, quem substitui) e onde a resposta deve aparecer, se o próprio documento indicar.
+Pode juntar ou pular a seção 4 ou 6 quando não houver nada a dizer. Nunca repita o mesmo \
+fato em duas seções. Continua valendo tudo acima: fonte única, sem acusação, voz humana."""
 
 ESQUEMA = {
     "type": "object",
     "properties": {
         "titulo": {"type": "string", "description": "Título de jornal, até 80 caracteres: o fato principal com o número mais importante, verbo no presente, sem ponto final"},
         "chamada": {"type": "string", "description": "Chamada para a lista do site: 1 ou 2 frases, até 160 caracteres, que despertem curiosidade para abrir a matéria sem entregar todos os detalhes. Fiel ao documento: sem exagero, sem sensacionalismo, sem acusação, sem pergunta retórica e sem 'confira'"},
-        "resumo": {"type": "string", "description": "A matéria completa, em 3 a 5 parágrafos curtos separados por uma linha em branco: 1) o fato principal (quem, o quê, quanto, quando); 2) os detalhes e números que importam, com saldos; 3) o que o próprio documento mostra de incomum, se houver; 4) por que importa para o morador e o que vale acompanhar. Somente fatos do documento. Até 2.200 caracteres"},
+        "resumo": {"type": "string", "description": "A matéria completa, seguindo MATÉRIA COMPLETA: começa com 1 ou 2 parágrafos de abertura sem intertítulo e depois traz as seções, cada uma iniciada por uma linha própria com '## ' e o intertítulo. Parágrafos separados por uma linha em branco. Entre 2.500 e 6.000 caracteres conforme o tamanho do documento; documento curto não ganha enchimento, ganha explicação. Somente fatos do documento"},
         "pontos": {
             "type": "array",
             "description": "Cada ato relevante: empresa/pessoa, valor e objeto, quando constarem",
@@ -198,7 +226,7 @@ def resumir(item: dict, pdf: Path | None) -> dict | None:
 
     resposta = cliente.beta.messages.create(
         model=config.MODELO_IA,
-        max_tokens=8000,
+        max_tokens=20000,
         system=SISTEMA,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",

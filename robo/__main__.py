@@ -11,7 +11,7 @@ import json
 import sys
 import traceback
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from . import config, contratos, notificar, processar
 from .fontes import diario, emendas
@@ -50,7 +50,7 @@ def _publicar_site(todos, erros):
     return agora
 
 
-def resumir_pendentes(n: int, fonte: str | None, ids=None) -> int:
+def resumir_pendentes(n: int, fonte: str | None, ids=None, marca: str = "corrigido_em", prontos: set | None = None) -> int:
     """Gera resumos para itens antigos (sem baixar nada de novo, exceto o PDF do Diário se preciso)."""
     if not config.ANTHROPIC_API_KEY:
         print("Falta ANTHROPIC_API_KEY (no arquivo .env ou nas variáveis de ambiente).")
@@ -60,7 +60,7 @@ def resumir_pendentes(n: int, fonte: str | None, ids=None) -> int:
         for i in todos:
             if i["id"] in ids and i.get("ia"):
                 i["ia_anterior_em"] = i.get("coletado_em")
-                i["ia"] = None
+                i["ia_antiga"], i["ia"] = i["ia"], None
     pend = [i for i in todos if not i.get("ia") and (not fonte or i["fonte"] == fonte) and (ids is None or i["id"] in ids)]
     pend.sort(key=lambda i: i.get("data", ""), reverse=True)    # mais novos primeiro
     pend.sort(key=lambda i: not i.get("destaque"))              # destaques na frente
@@ -83,11 +83,17 @@ def resumir_pendentes(n: int, fonte: str | None, ids=None) -> int:
         try:
             item["ia"] = processar.resumir(item, pdf)
             feitos += bool(item["ia"])
-            if item["ia"] and item.pop("ia_anterior_em", None):   # avisa no site que a matéria foi corrigida
-                item["ia"]["corrigido_em"] = datetime.now(timezone.utc).date().isoformat()
+            if item["ia"] and prontos is not None:
+                prontos.add(item["id"])
+            if item["ia"] and item.pop("ia_anterior_em", None):   # avisa no site que a matéria foi corrigida/ampliada
+                item["ia"][marca] = datetime.now(timezone.utc).date().isoformat()
         except Exception as e:
             traceback.print_exc()
             erros.append(f"IA {item['id']}: {e}")
+        antiga = item.pop("ia_antiga", None)
+        if antiga and not item["ia"]:   # a IA falhou: a matéria antiga continua no ar
+            item["ia"] = antiga
+            item.pop("ia_anterior_em", None)
         if temporario and not config.GUARDAR_PDF_DIARIO:
             pdf.unlink(missing_ok=True)
     _gravar(config.ARQ_ITENS, todos)
@@ -113,13 +119,23 @@ def main():
     if args.resumir_pendentes:
         return resumir_pendentes(args.resumir_pendentes, args.fonte)
     if args.refazer:
-        arq = config.PASTA_DADOS / "refazer.json"
-        ids = _ler(arq, [])
-        if not ids:
-            print("Nada para refazer.")
-            return 0
-        r = resumir_pendentes(len(ids), None, ids=set(ids))
-        _gravar(arq, [i for i in ids if not next((x for x in _ler(config.ARQ_ITENS, []) if x["id"] == i and x.get("ia")), None)])
+        # refazer.json: matérias com erro ("corrigida"); ampliar.json: matérias reescritas mais completas ("ampliada").
+        r = 0
+        for nome, marca in (("refazer.json", "corrigido_em"), ("ampliar.json", "ampliado_em")):
+            arq = config.PASTA_DADOS / nome
+            ids = _ler(arq, [])
+            if not ids:
+                print(f"Nada em {nome}.")
+                continue
+            prontos = set()
+            r |= resumir_pendentes(len(ids), None, ids=set(ids), marca=marca, prontos=prontos)
+            _gravar(arq, [i for i in ids if i not in prontos])   # o que falhou fica para a próxima
+        # Diário dos últimos 3 dias que ficou sem matéria (ex.: a IA falhou): tenta de novo.
+        limite = (datetime.now(timezone.utc) - timedelta(days=3)).date().isoformat()
+        sem = {i["id"] for i in _ler(config.ARQ_ITENS, [])
+               if i["fonte"] == "diario" and not i.get("ia") and i.get("data", "") >= limite}
+        if sem:
+            r |= resumir_pendentes(len(sem), "diario", ids=sem)
         return r
 
     estado = _ler(config.ARQ_ESTADO, {"vistos": [], "execucoes": []})

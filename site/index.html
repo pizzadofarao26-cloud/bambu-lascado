@@ -137,6 +137,8 @@ input.campo{flex:1 1 220px}
 .leia-tambem{display:grid;gap:12px}
 .leia-tambem h2{font-size:20px;margin:8px 0 0}
 .plain{margin:0;white-space:pre-line;overflow-wrap:anywhere;max-width:68ch}
+.item h3.intertitulo,.materia .item h3.intertitulo{margin:22px 0 6px;font-size:19px;line-height:1.3;letter-spacing:0;max-width:68ch;color:var(--ink)}
+.plain + .plain{margin-top:10px}
 .atencao{margin:0;background:color-mix(in srgb,var(--warn) 14%,transparent);padding:10px 14px;border-radius:10px}
 .valor{font-family:var(--f-display);font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
 ul.pontos{margin:0;padding-left:20px;display:grid;gap:4px}
@@ -503,11 +505,19 @@ function explicaSituacao(it){
   if (s === "IMPEDIDO") return "<b>Situação “Impedido”:</b> o Transferegov registra um impedimento nesta emenda; o motivo informado pelo sistema aparece acima.";
   return `<b>Situação no Transferegov:</b> ${esc(it.situacao || "não informada")}.`;
 }
+// Matéria com intertítulos: linhas que começam com "## " viram subtítulos.
+function textoMateria(t){
+  return String(t).split(/\n(?=## )/).map(b => {
+    const m = b.match(/^## (.+)\n?([\s\S]*)$/);
+    return m ? `<h3 class="intertitulo">${esc(m[1].trim())}</h3>` + (m[2].trim() ? `<p class="plain">${esc(m[2].trim())}</p>` : "")
+             : (b.trim() ? `<p class="plain">${esc(b.trim())}</p>` : "");
+  }).join("");
+}
 function corpoItem(it){
   const ia = it.ia;
   let h = "";
   if (it.fonte === "emendas") h += `<div class="valor">${brl(it.valor)}</div>`;
-  if (ia?.resumo) h += `<p class="plain">${esc(ia.resumo)}</p>`;
+  if (ia?.resumo) h += textoMateria(ia.resumo);
   if (ia?.pontos?.length) h += `<ul class="pontos">${ia.pontos.map(p => `<li>${esc(p.descricao)}${p.valor_reais ? ` <b class="mono">${brl(p.valor_reais)}</b>` : ""}</li>`).join("")}</ul>`;
   if (ia?.merece_atencao && ia.motivo_atencao) h += `<p class="atencao"><b>Atenção:</b> ${esc(ia.motivo_atencao)}</p>`;
   if (!ia) {
@@ -554,7 +564,7 @@ function filtrados(){
   return ITENS.filter(it => (filtro === "todos" || it.fonte === filtro) && (!so || it.destaque) &&
     (!q || semAcento(JSON.stringify([it.titulo_original, it.ia, it.parlamentar, it.documentos])).includes(q)));
 }
-const correcao = it => it.ia?.corrigido_em ? `<p class="correcao"><b>Matéria corrigida em ${dataBR(it.ia.corrigido_em)}.</b> A primeira versão não tinha lido as páginas do Diário Oficial que vieram como imagem e dizia que algumas informações não constavam. O texto foi refeito com o documento completo.</p>` : "";
+const correcao = it => it.ia?.ampliado_em ? `<p class="correcao"><b>Matéria ampliada em ${dataBR(it.ia.ampliado_em)}</b> com mais explicações sobre o documento.</p>` : it.ia?.corrigido_em ? `<p class="correcao"><b>Matéria corrigida em ${dataBR(it.ia.corrigido_em)}.</b> A primeira versão não tinha lido as páginas do Diário Oficial que vieram como imagem e dizia que algumas informações não constavam. O texto foi refeito com o documento completo.</p>` : "";
 const artigo = it => `<article class="item" id="${esc(it.id)}"><div class="meta">${meta(it)}</div><h3>${esc(titulo(it))}</h3>${correcao(it)}${corpoItem(it)}</article>`;
 const linkItem = it => "#" + encodeURIComponent(it.id);
 function primeiraFrase(t, max = 130){
