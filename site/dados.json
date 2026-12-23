@@ -1,11 +1,13 @@
 {
- "atualizado_em": "2026-12-23T23:29:16+00:00",
+ "atualizado_em": "2026-12-23T23:37:54+00:00",
  "erros": [
-  "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKXUiZuztSN7G2LhDgmz, path: /v1/messages, type: authentication_error)",
-  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiKXUqJiUcbPbCzw2HDFA, path: /v1/messages, type: authentication_error)",
-  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiKXUyFT4QgczffSY1VKa, path: /v1/messages, type: authentication_error)",
-  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiKXV4hs8Awp1h5cny6RD, path: /v1/messages, type: authentication_error)",
-  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiKXV9x8sWk2BRozDYyv4, path: /v1/messages, type: authentication_error)"
+  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY8UCXBeQycXsGwKFjE, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY8c34F5ZuZ426BGv85, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY8k4WFRXfN51PqW2WF, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY8tD9mj3RxWesJht92, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY91wjRZFs9KXYEHEvL, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY9BNmgS5ALZZEkA9Dm, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKY9LPFRRvFky4ffEfDf, path: /v1/messages, type: invalid_request_error)"
  ],
  "itens": [
   {
@@ -20,6 +22,86 @@
    "destaque": true,
    "coletado_em": "2026-12-23T19:16:33+00:00",
    "paginas": 32,
+   "ia": {
+    "titulo": "Plano de compras 2027 parte de R$ 34,5 mi em contratos e R$ 26,7 mi em aditivos",
+    "chamada": "Prefeitura lista o que pretende contratar em 2027. Os números de 2026 que servem de base trazem uma soma que não fecha e muitos contratos vencendo juntos.",
+    "resumo": "A Prefeitura de Canavieiras publicou no Diário Oficial de 23 de dezembro de 2026 o Plano de Contratações Anual de 2027, a lista do que pretende comprar e contratar no próximo ano. A base são os números de 2026: 123 contratos novos, que somaram R$ 34,5 milhões, e 76 aditivos (acréscimos de prazo ou de valor em contratos já existentes) em 54 contratos antigos, que somaram mais R$ 26,7 milhões. Pelas contas do Olho de Caranguejo, são R$ 61,2 milhões em contratos no ano.\n\nA mesma edição traz o plano de trabalho da Controladoria para 2027, a revogação de um pregão, a desistência de um aprovado no processo seletivo e uma licença-prêmio na Saúde.\n\n## O que é este documento\n\nO Plano de Contratações Anual (PCA), assinado pelo prefeito Paulo Cézar Ramos Carvalho, reúne as compras de bens, serviços, obras e tecnologia previstas para 2027. Segundo o texto, serve para planejar com antecedência e ajudar a montar o orçamento. O próprio plano avisa que alguns itens podem não ser contratados e que ele pode ser ajustado durante o ano (página 8).\n\nO PAACI 2027 é o cronograma da Controladoria Geral do Município, o setor da Prefeitura que confere se os gastos seguem as regras. Quem assina é o controlador Edson Silva Santos.\n\n## O que ele diz, ponto a ponto\n\nDos R$ 34,5 milhões de 2026, 47% (R$ 16,2 milhões) foram para obras de convênio, em só 4 contratos. Serviços contínuos, como merenda, remédios, limpeza e frota, somaram R$ 14,4 milhões em 87 contratos. Compras pontuais ficaram em R$ 2,7 milhões, emergências em R$ 890 mil e eventos do calendário em R$ 297 mil (página 12).\n\nPor forma de contratação, a concorrência eletrônica teve R$ 16,2 milhões e o pregão eletrônico R$ 12,9 milhões. A dispensa de licitação, compra feita sem disputa entre empresas, somou R$ 2,9 milhões, mas foi a forma mais usada: 34 contratos, pelo painel da página 11.\n\nNos aditivos, 97,7% do dinheiro (R$ 26,1 milhões) foi para serviços contínuos. O transporte escolar pesa mais: o credenciamento nº 001/2024, com 25 prestadores, recebeu 48 aditivos (página 18).\n\nVários contratos terminam em 31 de dezembro de 2026 e, pelo plano, precisam de nova licitação no 1º trimestre de 2027: transporte escolar rural e urbano, locação de 5 ônibus (SW Construções e Locações Ltda), transporte fluvial de alunos e de merenda e professores, água mineral e consultoria do e-SUS. Os plantonistas do Hospital Régis Pacheco (Ales Rocha Serv. Médicos) também vencem nessa data, com novo credenciamento previsto para o 1º trimestre (páginas 17 a 20).\n\nA lista de 2027 tem 78 linhas, sem valor por item. Entre eles: reforma e ampliação do Hospital Régis Pacheco, com convênio da SESAB até agosto de 2027; pavimentação rural em Era Nova, Hermelândia e Perelândia; reforma do posto de Ouricana; 2 carros de 7 lugares para o TFD, transporte de pacientes para tratamento fora da cidade; merenda de 22 agricultores familiares; peixes da Semana Santa e atração do Festejo de São Boaventura.\n\nA Prefeitura promete reunir em pregões, já no 1º trimestre, as compras que em 2026 \"ocorreram de forma fragmentada\" (página 9).\n\nA Controladoria prevê 4 auditorias: folha de pagamento, remédios na Saúde, transporte escolar e patrimônio e frota, uma por trimestre. Há ainda 25 ações contínuas, entre elas o parecer sobre as contas de 2026, em fevereiro e março (páginas 28 e 29).\n\nEm 22 de dezembro, o prefeito revogou o Pregão Eletrônico nº 026/2026, que contrataria o sistema de publicação dos atos oficiais e do Portal da Transparência. O motivo é refazer a planilha de preços e os documentos técnicos (páginas 30 e 31).\n\nA comissão do processo seletivo nº 001/2026 certifica a desistência de Adriel Castro Ribeiro, 4º colocado para monitor de recreação (página 2). E a agente de combate às endemias Andreia Ribeiro de Matos recebe 90 dias de licença-prêmio a partir de 4 de janeiro de 2027 (página 32).\n\n## O que chama atenção\n\nA tabela por forma de contratação não fecha. As seis linhas somam R$ 35,1 milhões, cerca de R$ 602 mil acima da base de R$ 34,5 milhões, e as porcentagens chegam a 101,75%, pelas contas do Olho de Caranguejo. O painel da página 11 também conta 98 contratos por tipo, e não 123.\n\nOs aditivos de 2026 equivalem a 77% do valor de todos os contratos novos do ano.\n\nA Controladoria afirma que não tem servidores designados para auditorias e que as 4 previstas dependem de a Prefeitura contratar ou ceder profissionais (página 26).\n\nO contrato de publicação de atos oficiais e transparência (IMAP) aparece como encerrado em 31 de outubro de 2026 (página 17), e o pregão para substituí-lo foi revogado.\n\n## O que muda para você\n\nQuem tem filho no transporte escolar, de ônibus ou de barco, deve acompanhar: os contratos terminam em 31 de dezembro e a nova licitação está marcada para o 1º trimestre. O mesmo vale para os plantões do Hospital Régis Pacheco. A Saúde fica sem uma agente de endemias por 90 dias a partir de janeiro.\n\n## O que o documento não responde\n\nO plano não diz como o transporte escolar e os plantões funcionam entre 1º de janeiro e a nova contratação, nem quanto cada item de 2027 deve custar. A revogação não informa o valor do pregão nem como o serviço do Diário e do Portal segue até lá. Também não consta quem será chamado no lugar do desistente, quem cobre a agente de endemias nem como a Controladoria terá equipe para as auditorias.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Plano de Contratações Anual 2027, com base em 123 contratos firmados entre janeiro e novembro de 2026",
+      "valor_reais": 34512605.53,
+      "empresa_ou_pessoa": "Prefeitura de Canavieiras"
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "76 termos aditivos de prazo e valor formalizados em 2026 sobre 54 contratos de 2021 a 2026",
+      "valor_reais": 26706645.11,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "aditivo",
+      "descricao": "Transporte escolar rural e urbano, Credenciamento nº 001/2024: 48 aditivos em 25 contratos, encerrados em 31/12/2026, licitar no 1º trimestre de 2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "25 prestadores credenciados"
+     },
+     {
+      "tipo": "dispensa",
+      "descricao": "Contratos por dispensa de licitação em 2026 (34 instrumentos pelo painel do plano)",
+      "valor_reais": 2919622.87,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Obras ligadas a convênios em 2026 (4 instrumentos, 47,01% do total)",
+      "valor_reais": 16225490.06,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Serviços médicos clínicos/plantonistas do Hospital Régis Pacheco, contrato 261/2022 encerrado em 31/12/2026, novo credenciamento no 1º trimestre",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Ales Rocha Serv. Médicos"
+     },
+     {
+      "tipo": "contrato",
+      "descricao": "Locação de 5 ônibus para transporte escolar, encerrado em 31/12/2026, licitar no 1º trimestre",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "SW Construções e Locações Ltda"
+     },
+     {
+      "tipo": "licitacao",
+      "descricao": "Revogação do Pregão Eletrônico nº 026/2026 (Processo 093/2026): software de publicação de atos oficiais e manutenção do Portal da Transparência",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Paulo Cézar Ramos Carvalho (prefeito)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Plano Anual de Atividades do Controle Interno 2027: 4 auditorias setoriais e 25 ações contínuas",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Edson Silva Santos (controlador geral)"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Desistência do 4º colocado para monitor de recreação no Processo Seletivo Simplificado nº 001/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Adriel Castro Ribeiro"
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Licença-prêmio de 90 dias a partir de 04/01/2027 para agente de combate às endemias da Secretaria de Saúde (Portaria nº 231/2026)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Andreia Ribeiro de Matos"
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "A tabela de contratos por modalidade soma cerca de R$ 602 mil a mais que o total de R$ 34,5 milhões informado, e os aditivos de 2026 chegam a 77% do valor dos contratos novos. A Controladoria afirma não ter servidores designados para fazer auditorias.",
+    "tema": "contratos",
+    "destaque_numero": "R$ 26,7 mi",
+    "destaque_rotulo": "em aditivos em 2026",
+    "rede_social": "📋 Plano de compras 2027 parte de R$ 61 mi em contratos de 2026\n\n💰 R$ 34,5 mi em 123 contratos novos e R$ 26,7 mi em 76 aditivos\n🚌 Transporte escolar teve 48 aditivos; contratos vencem em 31/12 e a nova licitação fica para o 1º trimestre\n🧮 Uma tabela do plano soma R$ 602 mil a mais que o total informado\n🔍 Controladoria diz não ter servidores designados para auditorias\n\nO plano não traz o valor de cada compra prevista para 2027.",
+    "post": "A Prefeitura publicou o plano de compras de 2027. Ele parte dos números de 2026: R$ 34,5 milhões em 123 contratos novos e mais R$ 26,7 milhões em aditivos de contratos antigos. Os contratos do transporte escolar acabam em 31 de dezembro e a nova licitação está prevista para o 1º trimestre 🚌"
+   },
    "tem_transcricao": true
   },
   {
@@ -34,6 +116,74 @@
    "destaque": false,
    "coletado_em": "2026-12-23T17:45:57+00:00",
    "paginas": 26,
+   "ia": {
+    "titulo": "Taxas municipais sobem 6,77% em 2027 e IPTU à vista tem desconto de 20%",
+    "chamada": "Diário traz o calendário de impostos de 2027, férias para 288 servidores da Educação e R$ 203 mil a mais para material de consumo da Câmara.",
+    "resumo": "As taxas cobradas pela Prefeitura de Canavieiras ficam 6,77% mais caras a partir de 1º de janeiro de 2027. O reajuste está no Decreto 132/2026, publicado no Diário Oficial de 23 de dezembro de 2026. Na mesma edição, o Decreto 131/2026 fixa o calendário de impostos do ano: o IPTU vence em 31 de março, e quem pagar tudo de uma vez até essa data tem 20% de desconto.\n\nA edição tem 26 páginas e outros sete atos. A Prefeitura dá férias de 30 dias, a partir de 4 de janeiro, a 288 servidores da Secretaria de Educação. Também abre prazo para professores pedirem o chamado desdobramento em 2027 e publica dois decretos de novembro que remanejam R$ 302,3 mil dentro do orçamento da Câmara de Vereadores.\n\n## O que é este documento\n\nÉ uma edição do Diário Oficial do Município com nove atos. Decreto é uma regra assinada pelo prefeito Paulo Cezar Ramos Carvalho. Portaria é um ato administrativo, aqui assinado pelo secretário de Administração, José Carlos Costa Guimarães, ou pelo prefeito, que trata de servidores e de procedimentos. Decreto financeiro muda o destino do dinheiro do orçamento: tira de uma dotação, que é a reserva de verba para um tipo de gasto, e põe em outra. O total não aumenta.\n\n## O que ele diz, ponto a ponto\n\nCalendário de impostos (páginas 18 a 21). O IPTU deve ser pago até 31 de março de 2027. À vista, até essa data, tem redução de 20%. Quem preferir pode dividir em até 3 parcelas mensais, a primeira em 31 de março e as outras no último dia útil dos meses seguintes, mas aí perde o desconto. O ISS, imposto sobre serviços, vence no dia 10 do mês seguinte ao serviço prestado. Quem paga ISS em valor fixo anual quita tudo até 31 de março. A Taxa de Fiscalização de Funcionamento (TFF) e a taxa de quem explora atividade permanente em ruas e praças (TLP) também vencem em 31 de março, em cota única. A Taxa de Licença de Localização (TLL) é paga no pedido da licença, mesmo que ela seja negada, e volta a ser cobrada se o negócio mudar de ramo, de características ou de endereço. Quem atrasa paga os acréscimos legais e pode ter o débito inscrito em Dívida Ativa. Prazo que cai em dia não útil passa para o próximo dia útil.\n\nReajuste (páginas 22 e 23). O índice de 6,77% é o IGP-DI acumulado de dezembro de 2025 a novembro de 2026, segundo o decreto. Ele vale para o ISS fixo anual, a taxa de publicidade em vias públicas, a taxa de licença para obras e loteamentos, a TLL, a TFF e toda tarifa, preço público ou taxa de serviço da Prefeitura.\n\nFérias e licença (páginas 2 a 12, 16, 17 e 24). A Portaria 226 dá férias coletivas de 30 dias a 288 servidores da Educação, pelas contas do Olho de Caranguejo com a lista publicada: 189 professores, 95 de apoio administrativo e 4 monitores de recreação. A Portaria 228 dá férias a 5 servidores da Administração (2 auxiliares administrativos e 3 guardas civis municipais) e a 229, a 2 da Assistência Social. São 295 servidores em férias a partir de 4 de janeiro. A Portaria 230 concede 90 dias de licença-prêmio a um coletor de lixo da Limpeza Pública, referente ao 3º quinquênio, ou seja, ao terceiro período de cinco anos de serviço.\n\nDesdobramento de professores (páginas 13 a 15). A Portaria 227 define as regras para 2027. Pelo formulário anexo, o pedido é de professor efetivo de 20 horas semanais, e as vagas vêm de afastamentos legais de outros professores. O prazo é curto: de 4 a 8 de fevereiro de 2027, no protocolo do térreo do Paço Municipal ou pelo e-mail rheducacaocanavieiras@gmail.com. Contam pontualidade, assiduidade, entrega de documentos em dia, tempo na escola, planejamento, formação específica e cumprimento da carga horária, com relatório da direção da escola.\n\nOrçamento da Câmara (páginas 25 e 26). O Decreto Financeiro 26, de 3 de novembro, remaneja R$ 133.335: põe R$ 79 mil em obrigações patronais (encargos sobre salários), R$ 20 mil em diárias e R$ 34.335 em material de consumo, tirando R$ 79 mil de vencimentos, R$ 50 mil de serviços de empresas, R$ 3.135 de passagens e R$ 1.200 de consultoria. O Decreto 27, de 26 de novembro, abre crédito suplementar, um reforço de verba, de R$ 169 mil, todo para material de consumo, cortando R$ 126 mil de obrigações patronais, R$ 23 mil de equipamentos e R$ 20 mil de vencimentos.\n\n## O que chama atenção\n\nSomando os dois decretos, o material de consumo da Câmara ganhou R$ 203.335 em menos de um mês, no fim do ano. As obrigações patronais receberam R$ 79 mil no dia 3 e perderam R$ 126 mil no dia 26, saldo negativo de R$ 47 mil. Os vencimentos perderam R$ 99 mil. Os decretos são de novembro, mas só saíram no Diário em 23 de dezembro. O Decreto 26 diz alterar o quadro aprovado por ele mesmo e pula do artigo 1º para o 3º. Nas férias, três servidores aparecem com período aquisitivo 2026/2027 e dois com 2024/2025, sem explicação.\n\n## O que muda para você\n\nQuem tem imóvel deve se programar para 31 de março se quiser os 20% de desconto. Comerciante, prestador de serviço, quem vai construir e quem tem banca ou publicidade na rua paga 6,77% a mais nas taxas. Professores interessados em desdobramento têm só cinco dias em fevereiro para pedir.\n\n## O que o documento não responde\n\nOs decretos não trazem os novos valores das taxas em reais, nem dizem se o valor do IPTU também muda, já que ele não está na lista do reajuste. Os atos da Câmara não explicam por que o material de consumo precisou de mais R$ 203 mil. A Portaria 227 não diz quantas vagas de desdobramento existem.",
+    "pontos": [
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto 132/2026 reajusta em 6,77% (IGP-DI) taxas, ISS fixo anual e preços públicos a partir de 1º/1/2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto 131/2026 fixa calendário fiscal 2027: IPTU até 31/3 com 20% de desconto à vista ou em até 3 parcelas sem desconto; TFF, TLP e ISS fixo até 31/3; ISS mensal até dia 10",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria 226/2026: férias coletivas de 30 dias a partir de 4/1/2027 para 288 servidores da Educação (189 professores, 95 de apoio administrativo, 4 monitores de recreação)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria 227/2026: critérios para desdobramento de professores em 2027, pedidos de 4 a 8/2/2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria 228/2026: férias de 30 dias para 5 servidores da Administração (2 auxiliares administrativos e 3 guardas civis)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria 229/2026: férias de 30 dias para 2 servidores da Assistência Social",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "pessoal",
+      "descricao": "Portaria 230/2026: licença-prêmio de 90 dias a coletor de lixo (3º quinquênio) a partir de 4/1/2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Adailton Souza Santana"
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto Financeiro 26/2026 (3/11): remanejamento no orçamento da Câmara; +79.000 obrigações patronais, +20.000 diárias, +34.335 material de consumo; cortes em vencimentos, serviços de terceiros, passagens e consultoria",
+      "valor_reais": 133335,
+      "empresa_ou_pessoa": "Câmara Municipal de Canavieiras"
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Decreto Financeiro 27/2026 (26/11): crédito suplementar para material de consumo da Câmara, anulando 126.000 de obrigações patronais, 23.000 de equipamentos e 20.000 de vencimentos",
+      "valor_reais": 169000,
+      "empresa_ou_pessoa": "Câmara Municipal de Canavieiras"
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "Em menos de um mês, dois decretos de novembro somaram R$ 203.335 ao material de consumo da Câmara, retirando verba de salários e encargos, e só foram publicados em 23 de dezembro. O próprio texto não explica a necessidade do reforço.",
+    "tema": "dinheiro",
+    "destaque_numero": "6,77%",
+    "destaque_rotulo": "de reajuste nas taxas",
+    "rede_social": "💰 Taxas da Prefeitura sobem 6,77% em 2027\n\n🏠 IPTU vence em 31 de março, com 20% de desconto para quem pagar à vista\n📅 Dá para parcelar em até 3 vezes, mas aí sem desconto\n📚 288 servidores da Educação entram em férias em 4 de janeiro\n🏛️ Material de consumo da Câmara ganhou R$ 203 mil em novembro\n\nAfeta donos de imóvel, comerciantes e quem vai construir. Os novos valores das taxas em reais não foram publicados.",
+    "post": "As taxas da Prefeitura de Canavieiras sobem 6,77% a partir de janeiro de 2027, segundo decreto publicado no Diário de 23 de dezembro. O IPTU vence em 31 de março e tem 20% de desconto para quem pagar de uma vez 🏠 Na mesma edição, dois decretos de novembro reforçaram em R$ 203 mil a verba de material de consumo da Câmara."
+   },
    "tem_transcricao": true
   },
   {
@@ -48,6 +198,62 @@
    "destaque": false,
    "coletado_em": "2026-12-22T21:56:32+00:00",
    "paginas": 21,
+   "ia": {
+    "titulo": "Plano prevê 370 vagas a mais na educação infantil de Canavieiras até 2030",
+    "chamada": "Secretaria de Educação publica metas para creches e pré-escolas de 2027 a 2030. Boa parte do aumento depende de uma unidade que ainda não tem vagas.",
+    "resumo": "A Secretaria Municipal de Educação publicou no Diário Oficial de 22 de dezembro de 2026 (edição 4621) o Plano de Expansão das Matrículas da Educação Infantil, com metas para creches e pré-escolas de 2027 a 2030. Hoje a cidade oferece 1.333 vagas nessa etapa, 1.047 delas na rede municipal. Na tabela de projeção do plano, cinco unidades passam de 600 vagas em 2026 para 970 em 2030. São cerca de 370 vagas a mais, pelas contas do Olho de Caranguejo com os números publicados.\n\nO plano é assinado pelo secretário de Educação, Tiago Souza Santos, por Ely Batista Mueller, da Coordenação Geral, e por Edglese dos Santos Moura, da Coordenação da Educação Infantil. Em 20 páginas, não traz nenhum valor em reais.\n\n## O que é este documento\n\nÉ um plano de trabalho, não uma lei nem um contrato. O próprio texto se define como um \"instrumento de planejamento\" para ampliar aos poucos o acesso a creches e pré-escolas. Ele diz o que a Secretaria pretende fazer, quem fica responsável e como vai medir o resultado. Não cria vaga nem libera dinheiro por si só. O plano diz que se articula com o PPA, a LDO e a LOA, que são as leis de orçamento da cidade, mas não cita valores. Entre as normas citadas está a Lei 14.851/2024, que, segundo o documento, manda o município levantar todo ano quantas crianças de 0 a 3 anos precisam de vaga e divulgar o resultado.\n\n## O que ele diz, ponto a ponto\n\nO retrato de hoje (páginas 5 a 8): a cidade tem 45 unidades escolares, sendo 39 municipais, 1 estadual, 4 particulares e 1 da ONG Giardino de Angeles. Dessas, 38 oferecem educação infantil. O quadro de vagas de 2026 soma 1.047 na rede municipal e 286 na rede privada, total de 1.333. Pela soma da tabela, a rede municipal tem 369 vagas de creche e 678 de pré-escola.\n\nA maior unidade é o Centro Educacional Antônio Carlos Magalhães, com 311 vagas (82 de creche e 229 de pré-escola). Depois vêm a Creche São Boaventura (110), a Creche Vovó Cabocla (107), a Escola Frederico Minervino (73) e a Escola Comunitária São Boaventura (70). Na outra ponta, escolas como Alegria de Saber, Antônio Brás, São Miguel e Professora Liana Belém têm uma vaga cada. Na rede privada, o Centro Educacional John Kennedy tem 95 vagas, o Colégio João Calvino 55, o Colégio El Shadai 54, a Escola Rui Barbosa particular 26 e a Creche Jardim dos Anjos, de ONG, 56.\n\nA procura (páginas 9 e 11): pelo Censo 2022, a cidade tem cerca de 1.729 crianças de 0 a 4 anos. O plano admite que esse número ainda precisa ser separado por idade. A lista de espera aparece assim: \"em média 40 crianças\" de 12 a 24 meses e \"em média 40\" de 24 a 36 meses, cerca de 80 no total. Acima de 3 anos, \"não há registros\". O Censo Escolar mostra 466 matrículas de 0 a 3 anos e 821 de 4 e 5 anos em 2025, somando todas as redes. Em 2024, as creches municipais tinham 309 matrículas e a pré-escola municipal, 768.\n\nComo pedir vaga (página 10): o plano recomenda cadastro na Secretaria de Educação ou nas escolas municipais, com documentos da criança e do responsável. A inscrição deve registrar idade, endereço, escola preferida, se a criança tem deficiência e a data do pedido, que entra numa lista de espera.\n\nAs metas (páginas 12 a 15): refazer o diagnóstico todo ano; criar em 2027 um cadastro único de quem espera vaga; fazer busca ativa permanente, ou seja, ir atrás de crianças fora da escola com ajuda da saúde, da assistência social e do Conselho Tutelar; reduzir em pelo menos 25% a demanda reprimida (crianças que pedem vaga e não conseguem) medida em 2027, até 2030; adaptar todas as unidades consideradas prioritárias; e planejar unidades novas em 2027 e 2028, com obras em 2029 e 2030. O resultado deve ser avaliado duas vezes por ano.\n\nA projeção (páginas 17 e 18): o Antônio Carlos Magalhães cai de 310 para 300 vagas. A Vovó Cabocla fica com 110. Em 2027, a Creche São Boaventura se junta à Escola Comunitária São Boaventura, que passa de 70 para 260 vagas e chega a 320 em 2030. Uma unidade chamada Pró Infância, sem vagas em 2026, aparece com 180 em 2027 e 240 em 2030.\n\n## O que chama atenção\n\nDas cerca de 370 vagas a mais, 240 vêm da Pró Infância. O plano não diz onde ela fica, se já está construída nem quanto custa. E ela já aparece com vagas em 2027, enquanto as obras de unidades novas estão previstas para 2029 e 2030.\n\nAs tabelas não batem entre si: o Antônio Carlos Magalhães tem 311 vagas no quadro de 2026 (página 5) e 310 na projeção (página 18); a Vovó Cabocla tem 107 num e 110 no outro. A redução de vagas no Antônio Carlos Magalhães não é explicada.\n\nA fila de espera é descrita como \"em média 40 crianças\" por faixa, sem número exato. A meta de 25% depende de uma contagem de 2027 que ainda não existe. A projeção também não mostra o que acontece com as outras escolas municipais.\n\n## O que muda para você\n\nPara quem tem filho de até 5 anos, o plano indica onde pedir vaga e promete uma lista de espera única, com data de inscrição registrada. Quem mora perto da São Boaventura deve ver a creche e a escola comunitária virarem uma só unidade em 2027. O plano também diz que o número de profissionais vai acompanhar o aumento de matrículas, sem dizer quantos.\n\n## O que o documento não responde\n\nQuanto vai custar e de onde sai o dinheiro. Onde fica a Pró Infância e quando abre. Quantos professores e auxiliares serão contratados. Por que o Antônio Carlos Magalhães perde vagas. Quais são os \"critérios públicos\" para escolher quem entra primeiro. O próprio plano diz que o levantamento anual deve ser \"amplamente divulgado\" e que a Secretaria fará avaliações semestrais. O primeiro diagnóstico de 2027 e o orçamento da Educação são os próximos papéis a acompanhar.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Publicação do Plano de Expansão das Matrículas da Educação Infantil 2027-2030, assinado pelo secretário de Educação e pelas coordenações Geral e de Educação Infantil",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Tiago Souza Santos (Secretário Municipal de Educação)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Quadro de vagas 2026: 1.333 vagas na educação infantil, 1.047 na rede municipal (369 creche e 678 pré-escola pela soma da tabela) e 286 na rede privada",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Secretaria Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Projeção: unidade Pró Infância, sem vagas em 2026, com 180 vagas em 2027, 200 em 2028, 220 em 2029 e 240 em 2030; local e custo não informados",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Secretaria Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Fusão em 2027 da Creche São Boaventura (110 vagas) com a Escola Comunitária São Boaventura (70 vagas), que passa a 260 vagas em 2027 e 320 em 2030",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Secretaria Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Centro Educacional Antônio Carlos Magalhães cai de 310 para 300 vagas na projeção 2027-2030 (o quadro de 2026 indica 311)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Centro Educacional Antônio Carlos Magalhães"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Meta de reduzir em pelo menos 25% a demanda reprimida medida em 2027 até 2030; lista de espera atual descrita como em média 40 crianças de 12 a 24 meses e 40 de 24 a 36 meses",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Secretaria Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Novas unidades de educação infantil: planejamento em 2027-2028 e execução em 2029-2030, conforme planejamento orçamentário, a cargo da Prefeitura, SEMED e Secretaria de Obras",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Prefeitura Municipal de Canavieiras"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "educacao",
+    "destaque_numero": "370",
+    "destaque_rotulo": "vagas a mais até 2030",
+    "rede_social": "📚 Plano prevê 370 vagas a mais em creche e pré-escola até 2030\n\n🏫 Hoje Canavieiras tem 1.333 vagas na educação infantil, 1.047 na rede municipal\n👶 Cerca de 80 crianças de 1 a 3 anos esperam vaga, segundo o plano\n🆕 Unidade Pró Infância aparece com 180 vagas em 2027 e 240 em 2030\n🔗 Creche e Escola Comunitária São Boaventura viram uma só em 2027, com 260 vagas\n\n💰 O plano não diz quanto custa nem onde fica a unidade nova.",
+    "post": "A Secretaria de Educação publicou o plano para creches e pré-escolas de 2027 a 2030. Pela tabela do próprio plano, cinco unidades passam de 600 para 970 vagas, cerca de 370 a mais. 📚 Boa parte vem de uma unidade chamada Pró Infância, que o documento não diz onde fica nem quanto vai custar."
+   },
    "tem_transcricao": true
   },
   {
