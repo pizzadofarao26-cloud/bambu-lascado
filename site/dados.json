@@ -1,11 +1,26 @@
 {
- "atualizado_em": "2026-12-23T06:31:28+00:00",
+ "atualizado_em": "2026-12-23T17:46:29+00:00",
  "erros": [
-  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiJBsNmMaoRiaKFy7ZXDm, path: /v1/messages, type: authentication_error)",
-  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiJBsWKGV1jBF9s7zPZ2L, path: /v1/messages, type: authentication_error)",
-  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiJBsacjKvBV3JHpXUfvE, path: /v1/messages, type: authentication_error)"
+  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiK5LXTfkx4SK1Y1M2etX, path: /v1/messages, type: authentication_error)",
+  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiK5LjUyU9uCmG2vESUJB, path: /v1/messages, type: authentication_error)",
+  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiK5LsTx8XMqqP2VmRmKh, path: /v1/messages, type: authentication_error)",
+  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiK5M1kmuyY4KfjkFNfXa, path: /v1/messages, type: authentication_error)"
  ],
  "itens": [
+  {
+   "id": "diario-4622-2026_12_234622001491",
+   "fonte": "diario",
+   "data": "2026-12-23",
+   "edicao": "4622",
+   "titulo_original": "-PORTARIA Nº 226/2026\n-PORTARIA Nº 227/2026\n-PORTARIA Nº 228/2026\n-PORTARIA Nº 229/2026\n-DECRETO N° 131/2026 DE 22 DE DEZEMBRO DE 2026.\n-DECRETO N° 132/2026 DE 22 DE DEZEMBRO DE 2026.\n-PORTARIA Nº 230/2026\n-DECRETO FINANCEIRO Nº 0000026/2026, 03 DE NOVEMBRO DE 2026 ABRE CRÉDITO POR QUADRO DE TALHAMENTO DE DESPESAS QDD NO VALOR DE R$ 133.335,00 ( CENTO E TRINTA E TRÊS MIL TREZENTOS E TRINTA E CINCO REAIS ) , PARA FINS QUE SE ESPECIFICA E DA OUTRAS PROVIDÊNCIAS.\n-DECRETO FINANCEIRO Nº 0000027/2026, 26 DE NOVEMBRO DE 2026 ABRE CRÉDITO SUPLEMENTAR NO VALOR TOTAL DE: R$ 169.000,00 (CENTO E SESSENTA E NOVE MIL REAIS), PARA OS FINS QUE SE ESPECIFICA E DA OUTRAS PROVIDÊNCIAS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_234622001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_234622001491",
+   "destaque": false,
+   "coletado_em": "2026-12-23T17:45:57+00:00",
+   "paginas": 26,
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4621-2026_12_224621001491",
    "fonte": "diario",
