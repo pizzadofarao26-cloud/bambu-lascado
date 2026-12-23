@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-23T23:15:16+00:00",
+ "atualizado_em": "2026-12-23T23:29:16+00:00",
  "erros": [
-  "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKWQb8TmX7EuC5zLMoc4, path: /v1/messages, type: authentication_error)",
-  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiKWQj9f8nW5TQN5FauxU, path: /v1/messages, type: authentication_error)",
-  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiKWQtg9TLtYJ7W9qKyiP, path: /v1/messages, type: authentication_error)",
-  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiKWR5fwejW4SUama4n6H, path: /v1/messages, type: authentication_error)",
-  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiKWREJr7CmJHUeCYFxZr, path: /v1/messages, type: authentication_error)"
+  "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKXUiZuztSN7G2LhDgmz, path: /v1/messages, type: authentication_error)",
+  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiKXUqJiUcbPbCzw2HDFA, path: /v1/messages, type: authentication_error)",
+  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiKXUyFT4QgczffSY1VKa, path: /v1/messages, type: authentication_error)",
+  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiKXV4hs8Awp1h5cny6RD, path: /v1/messages, type: authentication_error)",
+  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiKXV9x8sWk2BRozDYyv4, path: /v1/messages, type: authentication_error)"
  ],
  "itens": [
   {
