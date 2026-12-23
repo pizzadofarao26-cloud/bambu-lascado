@@ -130,6 +130,7 @@
   "diario-4620-2026_12_224620001491",
   "diario-4621-2026_12_224621001491",
   "diario-4622-2026_12_234622001491",
+  "diario-4623-2026_12_234623001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -178,6 +179,13 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-23T19:16:37+00:00",
+   "novos": 1,
+   "erros": [
+    "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKCDhvqHiMMRQdHFePch, path: /v1/messages, type: authentication_error)"
+   ]
+  },
   {
    "quando": "2026-12-23T17:46:02+00:00",
    "novos": 1,
@@ -490,11 +498,6 @@
   },
   {
    "quando": "2026-12-14T18:29:52+00:00",
-   "novos": 0,
-   "erros": []
-  },
-  {
-   "quando": "2026-12-14T00:05:17+00:00",
    "novos": 0,
    "erros": []
   }

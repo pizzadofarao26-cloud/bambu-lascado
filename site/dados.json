@@ -1,12 +1,27 @@
 {
- "atualizado_em": "2026-12-23T17:46:29+00:00",
+ "atualizado_em": "2026-12-23T19:16:58+00:00",
  "erros": [
-  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiK5LXTfkx4SK1Y1M2etX, path: /v1/messages, type: authentication_error)",
-  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiK5LjUyU9uCmG2vESUJB, path: /v1/messages, type: authentication_error)",
-  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiK5LsTx8XMqqP2VmRmKh, path: /v1/messages, type: authentication_error)",
-  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiK5M1kmuyY4KfjkFNfXa, path: /v1/messages, type: authentication_error)"
+  "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKCEmviQKw2WvMhsZcDe, path: /v1/messages, type: authentication_error)",
+  "IA diario-4622-2026_12_234622001491: 401 invalid x-api-key (request_id: req_011CiKCEueK2xCy3vrN1PKKm, path: /v1/messages, type: authentication_error)",
+  "IA diario-4621-2026_12_224621001491: 401 invalid x-api-key (request_id: req_011CiKCF4CWemX2T17jx4Y1P, path: /v1/messages, type: authentication_error)",
+  "IA diario-4620-2026_12_224620001491: 401 invalid x-api-key (request_id: req_011CiKCFBfUH8swokGnNNacv, path: /v1/messages, type: authentication_error)",
+  "IA diario-4619-2026_12_224619001491: 401 invalid x-api-key (request_id: req_011CiKCFGdNK1VPMjMTwEKx3, path: /v1/messages, type: authentication_error)"
  ],
  "itens": [
+  {
+   "id": "diario-4623-2026_12_234623001491",
+   "fonte": "diario",
+   "data": "2026-12-23",
+   "edicao": "4623",
+   "titulo_original": "-CERTIDÃO DE DESISTÊNCIA- PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026.\n-PLANO DE CONTRATAÇÃO ANUAL 2027\n-PLANO ANUAL DE ATIVIDADES DO CONTROLE INTERNO PAACI – 2027\n-DECISÃO ADMINISTRATIVA DE REVOGAÇÃO DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº 093/2026 PREGÃO ELETRÔNICO Nº 026/2026.\n-PORTARIA Nº 231/2026 - “CONCEDE LICENÇA-PRÊMIO AOS FUNCIONÁRIOS”.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_234623001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_234623001491",
+   "destaque": true,
+   "coletado_em": "2026-12-23T19:16:33+00:00",
+   "paginas": 32,
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4622-2026_12_234622001491",
    "fonte": "diario",
