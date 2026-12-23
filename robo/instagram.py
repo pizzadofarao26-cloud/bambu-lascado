@@ -445,6 +445,9 @@ def preparar() -> int:
     datas = {i["id"]: i.get("data") or "" for i in itens}
     est["fila"] = [k for k in est["fila"] if datas.get(k, "") >= limite]
     for i in novos:
+        # Diário recente que ainda não tem matéria (ex.: a IA falhou): espera a matéria sair, sem marcar como visto
+        if i["fonte"] == "diario" and not i.get("ia") and (i.get("data") or "") >= limite:
+            continue
         est["vistos"].append(i["id"])
         # Diário sem matéria da IA (só o título do ato) e itens velhos não vão para o feed
         if (i.get("data") or "") < limite or (i["fonte"] == "diario" and not i.get("ia")):
