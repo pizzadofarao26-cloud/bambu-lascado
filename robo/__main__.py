@@ -121,6 +121,12 @@ def main():
     if args.refazer:
         # refazer.json: matérias com erro ("corrigida"); ampliar.json: matérias reescritas mais completas ("ampliada").
         r = 0
+        # Diário dos últimos 3 dias que ficou sem matéria (ex.: a IA falhou): tenta de novo, antes das reescritas.
+        limite = (datetime.now(timezone.utc) - timedelta(days=3)).date().isoformat()
+        sem = {i["id"] for i in _ler(config.ARQ_ITENS, [])
+               if i["fonte"] == "diario" and not i.get("ia") and i.get("data", "") >= limite}
+        if sem:
+            r |= resumir_pendentes(len(sem), "diario", ids=sem)
         for nome, marca in (("refazer.json", "corrigido_em"), ("ampliar.json", "ampliado_em")):
             arq = config.PASTA_DADOS / nome
             ids = _ler(arq, [])
@@ -130,12 +136,6 @@ def main():
             prontos = set()
             r |= resumir_pendentes(len(ids), None, ids=set(ids), marca=marca, prontos=prontos)
             _gravar(arq, [i for i in ids if i not in prontos])   # o que falhou fica para a próxima
-        # Diário dos últimos 3 dias que ficou sem matéria (ex.: a IA falhou): tenta de novo.
-        limite = (datetime.now(timezone.utc) - timedelta(days=3)).date().isoformat()
-        sem = {i["id"] for i in _ler(config.ARQ_ITENS, [])
-               if i["fonte"] == "diario" and not i.get("ia") and i.get("data", "") >= limite}
-        if sem:
-            r |= resumir_pendentes(len(sem), "diario", ids=sem)
         return r
 
     estado = _ler(config.ARQ_ESTADO, {"vistos": [], "execucoes": []})
