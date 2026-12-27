@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-27T18:13:43+00:00",
+ "atualizado_em": "2026-12-27T21:27:01+00:00",
  "erros": [
-  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgeDPL1HPzFa1EwcV7j, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgeMHLgWsHe4WhYRs3i, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgeVqYTX8kdYfbtYWD7, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgefpojacRdaZCeb5gU, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgeouySz2BZ1QVu61UL, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgeynoEK4ttGx6qzGzR, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSgf839QAtCUNepk8899, path: /v1/messages, type: invalid_request_error)"
+  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPBQbQEp3VJB1tUz3w, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPKyYBg7f9B8TaHjER, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPVSZAFDbrvpdS6h1J, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPej9s3pKMk6nYXXud, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPkwxm5R8o4MqCz1mv, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwPvq2rFUgHyQTnoY3f, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiSwQ7APZZbNDF5omfPkS, path: /v1/messages, type: invalid_request_error)"
  ],
  "itens": [
   {
