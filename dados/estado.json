@@ -131,6 +131,11 @@
   "diario-4621-2026_12_224621001491",
   "diario-4622-2026_12_234622001491",
   "diario-4623-2026_12_234623001491",
+  "diario-4624-2026_12_284624001491",
+  "diario-4625-2026_12_284625001491",
+  "diario-4626-2026_12_284626001491",
+  "diario-4627-2026_12_284627001491",
+  "diario-4628-2026_12_284628001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -179,6 +184,17 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-28T22:44:45+00:00",
+   "novos": 5,
+   "erros": [
+    "IA diario-4628-2026_12_284628001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUw8DibVB3w1ZgcdPkQg, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4627-2026_12_284627001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUw8MYt1jsHTmCFZPm8p, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4626-2026_12_284626001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUw8cRqPt7PpnoWwBYUD, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4625-2026_12_284625001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUw8kHrvsyB4KZaRtgyL, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4624-2026_12_284624001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiUw8pLwS9Pim7yLeTvbA, path: /v1/messages, type: invalid_request_error)"
+   ]
+  },
   {
    "quando": "2026-12-28T07:22:18+00:00",
    "novos": 0,
@@ -491,11 +507,6 @@
   },
   {
    "quando": "2026-12-20T22:19:07+00:00",
-   "novos": 0,
-   "erros": []
-  },
-  {
-   "quando": "2026-12-20T21:55:21+00:00",
    "novos": 0,
    "erros": []
   }
