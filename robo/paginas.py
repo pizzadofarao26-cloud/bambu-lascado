@@ -139,7 +139,7 @@ def capa(it, destino):
 
 
 def mapa(itens) -> str:
-    linhas = [f"  <url><loc>{config.URL_SITE}/</loc></url>"]
+    linhas = [f"  <url><loc>{config.URL_SITE}/{p}</loc></url>" for p in ("", "sobre/")]
     for it in itens:
         ia = it.get("ia") or {}
         quando = max(_iso(it.get("data")), _iso(ia.get("corrigido_em")), _iso(ia.get("ampliado_em")))

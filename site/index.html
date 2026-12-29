@@ -372,7 +372,7 @@ footer .wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
   <div><h2>Alertas no celular</h2><p>Entre no canal do Telegram e receba um aviso quando sair contrato, aditivo, licitação ou outra novidade importante.</p><p style="margin-top:14px"><a class="btn-canal" href="https://t.me/olhodecaranguejo" target="_blank" rel="noopener">Entrar no canal</a></p></div>
   <div><h2>Viu algo errado?</h2><p>Obra parada, serviço ruim, gasto estranho? Conte para a gente, com foto, sem precisar dar seu nome. A equipe confere antes de publicar.</p><p style="margin-top:14px"><a class="btn-canal" href="denunciar/">Fazer um relato</a></p></div>
 </div></section>
-<footer><div class="wrap">Olho de Caranguejo é um projeto independente de fiscalização cidadã. Os resumos são feitos por inteligência artificial e podem conter erros. Confira sempre o documento original antes de compartilhar.</div></footer>
+<footer><div class="wrap"><p style="margin:0 0 10px"><a href="/sobre/" style="color:#f5b29a;font-weight:700">Quem somos e correções</a></p>Olho de Caranguejo é um projeto independente de fiscalização cidadã. Os resumos são feitos por inteligência artificial e podem conter erros. Confira sempre o documento original antes de compartilhar.</div></footer>
 <div class="toast" id="toast" role="status" hidden></div>
 <section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-titulo" hidden>
   <header class="chat-topo">
@@ -660,7 +660,7 @@ function fonteMateria(it){
   return `<p class="fonte-materia"><b>Fonte:</b> ${doc}.${verOriginal}
     Este texto explica, em linguagem simples, o que está publicado nesse documento oficial e só nele; as contas indicadas como tais foram feitas com os números publicados.
     Os resumos são feitos com ajuda de inteligência artificial e podem conter erros: em caso de dúvida, vale o documento original.
-    Achou algum erro? <a href="denunciar/">Avise a equipe</a>.</p>`;
+    Achou algum erro ou foi citado? <a href="/denunciar/?correcao=${codigo(it.id)}">Peça correção ou mande sua resposta</a>. <a href="/sobre/">Saiba como trabalhamos</a>.</p>`;
 }
 let voltarY = 0;
 function abrirMateria(it){

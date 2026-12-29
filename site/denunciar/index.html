@@ -108,10 +108,10 @@ footer{color:var(--muted);font-size:14px;padding-block:0 32px}
       <a class="marca" href="/"><img src="../img/simbolo.png" alt="" width="38" height="38">Olho de Caranguejo</a>
       <a class="volta" href="/">Ver o site</a>
     </div>
-    <h1>Viu algo errado? Conte aqui.</h1>
-    <p>Obra parada, posto sem remédio, contrato estranho, dinheiro mal gasto. Seu relato ajuda a cidade inteira a ficar de olho.</p>
+    <h1 id="tit">Viu algo errado? Conte aqui.</h1>
+    <p id="abertura">Obra parada, posto sem remédio, contrato estranho, dinheiro mal gasto. Seu relato ajuda a cidade inteira a ficar de olho.</p>
     <ul class="selos">
-      <li>Não precisa dar seu nome</li>
+      <li id="selo1">Não precisa dar seu nome</li>
       <li>Só a equipe lê</li>
       <li>Nada sai sem checagem</li>
     </ul>
@@ -120,7 +120,7 @@ footer{color:var(--muted);font-size:14px;padding-block:0 32px}
 
 <main class="wrap">
 <form id="form" novalidate>
-  <fieldset>
+  <fieldset id="caixa-tipo">
     <legend>Sobre o que é?</legend>
     <div class="tipos">
       <label class="tipo"><input type="radio" name="tipo" value="denuncia" required><span>Denúncia<small>uso errado de dinheiro ou cargo</small></span></label>
@@ -133,17 +133,17 @@ footer{color:var(--muted);font-size:14px;padding-block:0 32px}
   </fieldset>
 
   <div>
-    <label class="rot" for="assunto">Resumo em poucas palavras</label>
-    <input type="text" id="assunto" name="assunto" maxlength="120" required placeholder="Ex.: Quadra do bairro parada há meses">
+    <label class="rot" for="assunto" id="rot-assunto">Resumo em poucas palavras</label>
+    <input type="text" id="assunto" name="assunto" maxlength="110" required placeholder="Ex.: Quadra do bairro parada há meses">
   </div>
 
   <div>
-    <label class="rot" for="descricao">O que aconteceu?<span class="dica">Conte com calma: o que você viu, desde quando, quem pode confirmar. Não precisa escrever bonito.</span></label>
+    <label class="rot" for="descricao"><span id="rot-desc">O que aconteceu?</span><span id="dica-desc" class="dica">Conte com calma: o que você viu, desde quando, quem pode confirmar. Não precisa escrever bonito.</span></label>
     <textarea id="descricao" name="descricao" maxlength="5000" required></textarea>
     <div class="conta" id="conta">0 / 5000</div>
   </div>
 
-  <div class="duas">
+  <div class="duas" id="caixa-onde">
     <div>
       <label class="rot" for="local">Onde?<span class="dica">rua, prédio, ponto de referência</span></label>
       <input type="text" id="local" name="local" maxlength="200">
@@ -154,20 +154,20 @@ footer{color:var(--muted);font-size:14px;padding-block:0 32px}
     </div>
   </div>
 
-  <div>
+  <div id="caixa-quando">
     <label class="rot" for="quando">Quando você viu?<span class="dica">se não lembrar o dia exato, pode deixar em branco</span></label>
     <input type="date" id="quando" name="quando">
   </div>
 
   <fieldset>
-    <legend>Fotos<span class="dica">até 4. A localização escondida na foto é apagada antes de enviar.</span></legend>
+    <legend>Fotos <span class="dica">até 4. A localização escondida na foto é apagada antes de enviar.</span></legend>
     <div class="fotos" id="fotos">
       <label class="add" id="add"><b>+</b>Adicionar foto<input type="file" id="arquivo" accept="image/*" multiple></label>
     </div>
   </fieldset>
 
   <div>
-    <label class="rot" for="contato">Contato (opcional)<span class="dica">WhatsApp ou e-mail, só se você topar que a gente tire dúvidas. Nunca aparece no site.</span></label>
+    <label class="rot" for="contato">Contato (opcional)<span class="dica" id="dica-contato">WhatsApp ou e-mail, só se você topar que a gente tire dúvidas. Nunca aparece no site.</span></label>
     <input type="text" id="contato" name="contato" maxlength="120" autocomplete="off">
   </div>
 
@@ -209,7 +209,40 @@ const SUPA_CHAVE = "sb_publishable_mqcAQC7bGyIJ8WGT62sX7g_2qRj8Ygt"; // chave p�
 const db = supabase.createClient(SUPA_URL, SUPA_CHAVE, {auth: {persistSession: false}});
 const $ = id => document.getElementById(id);
 const form = $("form"), fotos = [];
-const MAX_FOTOS = 4, RASCUNHO = "oc-rascunho";
+// /denunciar/?correcao=<código da matéria>: o mesmo formulário vira pedido de correção ou resposta
+const CORRECAO = new URLSearchParams(location.search).get("correcao");
+const PEDIDO = CORRECAO !== null, ENVIAR = PEDIDO ? "Enviar pedido" : "Enviar relato";
+const MAX_FOTOS = 4, RASCUNHO = PEDIDO ? "oc-rascunho-correcao" : "oc-rascunho";
+function codigo(id){ // igual ao de site/index.html
+  let h = 5381;
+  for (const ch of String(id)) h = ((h * 33) ^ ch.codePointAt(0)) >>> 0;
+  return h.toString(36).padStart(6, "0").slice(-6);
+}
+let materiaPedida = "";
+function modoPedido(){
+  form.querySelector('[name=tipo][value="outro"]').checked = true;
+  ["caixa-tipo", "caixa-onde", "caixa-quando"].forEach(c => $(c).hidden = true);
+  if (materiaPedida) $("assunto").value = materiaPedida;
+}
+if (PEDIDO) {
+  document.title = "Pedir correção · Olho de Caranguejo";
+  $("tit").textContent = "Achou um erro ou foi citado?";
+  $("abertura").textContent = "Peça uma correção ou mande a sua resposta. A equipe compara a matéria com o documento oficial.";
+  $("selo1").textContent = "Seu contato não aparece no site"; document.querySelectorAll(".selos li:not(#selo1)").forEach(l => l.hidden = true);
+  $("rot-assunto").textContent = "Qual é a matéria?";
+  $("assunto").placeholder = "Título ou número da edição";
+  $("rot-desc").textContent = "O que está errado, ou qual é a sua resposta?";
+  $("dica-desc").textContent = "Se puder, diga a página do documento que mostra o certo. Se for resposta, diga quem você é ou quem representa.";
+  $("dica-contato").textContent = "WhatsApp ou e-mail, se quiser retorno. Nunca aparece no site.";
+  $("feito").querySelector("p").textContent = "Seu pedido chegou à equipe do Olho de Caranguejo. Guarde o número abaixo caso queira falar dele depois.";
+  $("enviar").textContent = ENVIAR; $("outro").textContent = "Enviar outro pedido";
+  if (CORRECAO) fetch("/dados.json").then(r => r.json()).then(d => {
+    const i = d.itens.find(x => codigo(x.id) === CORRECAO); if (!i) return;
+    const nome = i.ia?.titulo || i.titulo_original?.split("\n")[0] || i.id;
+    materiaPedida = ((i.edicao ? `Ed. ${i.edicao}: ` : "") + nome).slice(0, 100);
+    $("assunto").value = materiaPedida; guardar();
+  }).catch(() => {});
+}
 
 // rascunho: se a pessoa fechar sem querer, o texto volta
 const campos = ["assunto", "descricao", "local", "bairro", "quando", "contato"];
@@ -218,6 +251,7 @@ try {
   campos.forEach(c => { if (r[c]) $(c).value = r[c]; });
   if (r.tipo) { const t = form.querySelector(`[name=tipo][value="${r.tipo}"]`); if (t) t.checked = true; }
 } catch {}
+if (PEDIDO) modoPedido();
 function guardar(){
   try {
     const r = {tipo: (form.querySelector("[name=tipo]:checked") || {}).value};
@@ -271,10 +305,10 @@ function mostrarErro(t){ $("erro").textContent = t; $("erro").hidden = !t; }
 form.addEventListener("submit", async e => {
   e.preventDefault(); mostrarErro("");
   const tipo = (form.querySelector("[name=tipo]:checked") || {}).value;
-  const assunto = $("assunto").value.trim(), descricao = $("descricao").value.trim();
+  const digitado = $("assunto").value.trim(), assunto = (PEDIDO && digitado ? "Correção: " : "") + digitado, descricao = $("descricao").value.trim();
   if (!tipo) return mostrarErro("Escolha sobre o que é o relato.");
-  if (assunto.length < 3) return mostrarErro("Escreva um resumo curto do que aconteceu."), $("assunto").focus();
-  if (descricao.length < 10) return mostrarErro("Conte um pouco mais no campo “O que aconteceu?”."), $("descricao").focus();
+  if (digitado.length < 3) return mostrarErro(PEDIDO ? "Diga qual é a matéria." : "Escreva um resumo curto do que aconteceu."), $("assunto").focus();
+  if (descricao.length < 10) return mostrarErro(PEDIDO ? "Explique um pouco mais o que está errado ou a sua resposta." : "Conte um pouco mais no campo “O que aconteceu?”."), $("descricao").focus();
   if (!$("ok").checked) return mostrarErro("Marque a caixinha confirmando que entendeu.");
   if ($("site").value) return; // robô
   if (!navigator.onLine) return mostrarErro("Sem internet agora. Seu texto fica guardado; tente de novo quando a conexão voltar.");
@@ -289,7 +323,7 @@ form.addEventListener("submit", async e => {
       if (error) throw error;
       caminhos.push(caminho);
     }
-    btn.textContent = "Enviando relato…";
+    btn.textContent = PEDIDO ? "Enviando pedido…" : "Enviando relato…";
     const {error} = await db.from("relatos").insert({
       id, tipo, assunto, descricao,
       local: $("local").value.trim() || null, bairro: $("bairro").value.trim() || null,
@@ -302,10 +336,10 @@ form.addEventListener("submit", async e => {
   } catch (er) {
     console.error(er);
     mostrarErro("Não conseguimos enviar agora. Seu texto continua aqui; tente de novo em instantes.");
-  } finally { btn.disabled = false; btn.textContent = "Enviar relato"; }
+  } finally { btn.disabled = false; btn.textContent = ENVIAR; }
 });
 $("outro").onclick = () => {
-  form.reset(); fotos.length = 0; desenharFotos(); conta();
+  form.reset(); if (PEDIDO) modoPedido(); fotos.length = 0; desenharFotos(); conta();
   $("feito").hidden = true; form.hidden = false; scrollTo(0, 0);
 };
 
