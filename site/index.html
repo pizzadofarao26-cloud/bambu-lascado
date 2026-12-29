@@ -225,6 +225,10 @@ footer .wrap{padding-bottom:36px}
 .selo{position:absolute;top:-4px;right:-4px;width:24px;height:24px;border-radius:50%;background:#ffd23f;color:#540612;font:800 15px/24px var(--f-display);font-style:normal;text-align:center;box-shadow:0 0 0 3px var(--vinho);animation:pisca 1.6s steps(1) infinite}
 .fab[aria-expanded="true"] .selo,.fab[aria-expanded="true"] .onda{display:none}
 .fab.pulo{animation:pulo .7s ease-out}
+/* na volta pela tela: solta do botão redondo, fica menor e anda pelas beiradas */
+.fab{transition:scale .3s,background-color .3s,border-color .3s,box-shadow .3s}
+.fab.volta{scale:.86;background-color:transparent;border-color:transparent;box-shadow:none;animation:ginga .28s ease-in-out infinite alternate}
+.fab.volta .onda,.fab.volta .selo{display:none}
 @keyframes boia{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}}
 @keyframes onda{from{transform:scale(1);opacity:.75}to{transform:scale(1.75);opacity:0}}
 @keyframes pisca{0%,100%{opacity:1}50%{opacity:.25}}
@@ -798,9 +802,10 @@ $("form-busca").addEventListener("submit", e => {
 });
 const bicho = document.querySelector(".bicho");
 // caranguejinho que atravessa a tela quando alguém abre um post ou documento
+let naVolta = null; // volta do caranguejo do canto (ver darVolta)
 let andando = false, ladoDir = false, ultimoPasseio = 0;
 function passear(){
-  if (andando || Date.now() - ultimoPasseio < 4000 || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  if (andando || naVolta || Date.now() - ultimoPasseio < 4000 || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
   andando = true;
   const d = document.createElement("div"), s = bicho.cloneNode(true);
   d.className = "andarilho"; d.setAttribute("aria-hidden", "true");
@@ -820,7 +825,7 @@ function passear(){
 const URL_ASSISTENTE = "https://wuzrxxdvlksqjndkayym.supabase.co/functions/v1/assistente";
 const chat = $("chat"), chatMsgs = $("chat-msgs"), chatTxt = $("chat-txt");
 let historicoChat = [], respondendo = false;
-function abrirChat(){ chat.hidden = false; $("isca").hidden = true; setTimeout(() => chatTxt.focus(), 50); }
+function abrirChat(){ pararVolta(); chat.hidden = false; $("isca").hidden = true; setTimeout(() => chatTxt.focus(), 50); }
 function fecharChat(){ chat.hidden = true; $("isca").hidden = false; }
 document.addEventListener("click", e => {
   if (e.target.closest("[data-abrir-chat]")) { if (typeof abrirMenuIsca === "function") abrirMenuIsca(false); abrirChat(); }
@@ -889,16 +894,61 @@ const RECADOS = ["Viu algo errado na cidade? Me conta aqui, sem precisar dar seu
 let nRecado = 0, timerRecado;
 const recadoDesligado = () => { try { return Date.now() < +localStorage.getItem("oc-recado-off"); } catch { return false; } };
 function recado(){
-  if (recadoDesligado() || !menuIsca.hidden || nRecado >= 3 || document.hidden || vista === "materia") return;
+  if (naVolta || recadoDesligado() || !menuIsca.hidden || nRecado >= 3 || document.hidden || vista === "materia") return;
   $("balao-txt").textContent = RECADOS[nRecado++ % RECADOS.length];
   balao.hidden = false; fab.classList.remove("pulo"); void fab.offsetWidth; fab.classList.add("pulo");
   clearTimeout(timerRecado); timerRecado = setTimeout(() => balao.hidden = true, 8000);
 }
-setTimeout(recado, 3500); setInterval(recado, 28000);
-// boas-vindas: ao abrir o site, um caranguejinho atravessa a tela (uma vez por visita)
-try { if (sessionStorage.getItem("oc-oi") !== "1") { sessionStorage.setItem("oc-oi", "1"); setTimeout(passear, 1200); } } catch { setTimeout(passear, 1200); }
+// volta pela tela: sai do canto, anda pelas quatro beiradas com as patas viradas para a borda
+// e dá um giro de 360 graus em cada canto. Tocar nele em qualquer ponto o traz de volta e abre o menu.
+const semMovimento = matchMedia("(prefers-reduced-motion:reduce)");
+const descanso = () => vista === "materia" ? 60000 : 20000; // ms parado entre as voltas: mais tempo para quem está lendo
+const passo = () => Math.max(115, innerWidth / 7); // pixels por segundo
+async function darVolta(){
+  if (naVolta || andando || document.hidden || semMovimento.matches || !menuIsca.hidden || !balao.hidden || !chat.hidden || fab.matches(":focus-visible")) return false;
+  const v = naVolta = {anim: null}, larg = document.documentElement.clientWidth, isca = $("isca").getBoundingClientRect();
+  const x0 = isca.left + fab.offsetLeft, y0 = isca.top + fab.offsetTop, tam = fab.offsetWidth, colado = 7; // compensa o tamanho menor
+  const abas = document.querySelector(".abas").getBoundingClientRect();
+  const dir = colado, baixo = colado, esq = -x0 + (larg - x0 - tam) - colado;
+  const topo = -y0 + (abas.top < 80 ? abas.bottom : 8) - colado + 4; // com as abas presas no alto, passa por baixo delas
+  let x = 0, y = 0, giro = 0;
+  const toca = async (el, quadros, op) => {
+    if (naVolta !== v) throw 0;
+    v.anim = el.animate(quadros, {fill: "forwards", ...op}); await v.anim.finished;
+    if (naVolta !== v) throw 0;
+  };
+  const andar = async (nx, ny) => {
+    const d = Math.hypot(nx - x, ny - y); if (d < 1) return;
+    await toca(fab, {translate: [`${x}px ${y}px`, `${nx}px ${ny}px`]}, {duration: Math.max(200, d / passo() * 1000)}); x = nx; y = ny;
+  };
+  const girar = async () => { await toca(miniBicho, {rotate: [`${giro}deg`, `${giro + 450}deg`]}, {duration: 1100, easing: "ease-in-out"}); giro += 450; };
+  fab.classList.remove("pulo"); fab.classList.add("volta");
+  try {
+    await andar(dir, baixo);
+    for (const [nx, ny] of [[esq, baixo], [esq, topo], [dir, topo], [dir, baixo]]) { await andar(nx, ny); await girar(); }
+    await andar(0, 0); pararVolta(); return true;
+  } catch { return true; } // interrompida por pararVolta()
+}
+function pararVolta(){
+  if (!naVolta) return;
+  const onde = getComputedStyle(fab).translate; naVolta = null;
+  [fab, miniBicho].forEach(el => el.getAnimations().forEach(a => { if (!(a instanceof CSSAnimation || a instanceof CSSTransition)) a.cancel(); }));
+  fab.classList.remove("volta");
+  if (onde !== "none") fab.animate({translate: [onde, "0px 0px"]}, {duration: 350, easing: "ease-out"});
+}
+async function rotinaVolta(){
+  const andou = await darVolta();
+  if (andou) setTimeout(recado, 1500);
+  setTimeout(rotinaVolta, andou ? descanso() : 3000);
+}
+if (semMovimento.matches) { setTimeout(recado, 3500); setInterval(recado, 28000); }
+else setTimeout(rotinaVolta, 1500);
+fab.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") naVolta?.anim?.pause(); });
+fab.addEventListener("pointerleave", () => { if (naVolta?.anim?.playState === "paused") naVolta.anim.play(); });
+let largTela = innerWidth; // girou o celular ou mudou a janela: volta para o canto
+addEventListener("resize", () => { if (innerWidth !== largTela) { largTela = innerWidth; pararVolta(); } });
 function abrirMenuIsca(abrir){
-  menuIsca.hidden = !abrir; fab.setAttribute("aria-expanded", abrir); balao.hidden = true;
+  pararVolta(); menuIsca.hidden = !abrir; fab.setAttribute("aria-expanded", abrir); balao.hidden = true;
   if (abrir) menuIsca.querySelector("a").focus();
 }
 fab.addEventListener("click", () => abrirMenuIsca(menuIsca.hidden));
