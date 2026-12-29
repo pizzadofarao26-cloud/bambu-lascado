@@ -1,15 +1,57 @@
 {
- "atualizado_em": "2026-12-29T07:40:01+00:00",
+ "atualizado_em": "2026-12-29T20:25:30+00:00",
  "erros": [
-  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdwGGrCzfwu5PRTsPEG, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdwQUDWiTWxWTZ3cSZ6, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdwZibAZhu66gwj9CKk, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdwi4sz86EfYNSuSqPX, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdwrF1eq5hKoSai67zG, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdx2MiVBEFn2pY4bPhr, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVdxDKGwM9P7QwuNPJqt, path: /v1/messages, type: invalid_request_error)"
+  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeK4xprmeRHkHxmbvFn, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKAtmQpZP8mXLsF93S, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKLNmukLquJkYNcFiq, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKUbdXxT5j6DRHydz3, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKaSroCxxq8jsHK5GR, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKi6ysY2E3iBsSon46, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKqWULJTMiFHRQRf66, path: /v1/messages, type: invalid_request_error)"
  ],
  "itens": [
+  {
+   "id": "diario-4631-2026_12_294631001491",
+   "fonte": "diario",
+   "data": "2026-12-29",
+   "edicao": "4631",
+   "titulo_original": "-DECRETO Nº 135/2026 DE 29 DE DEZEMBRO DE 2026 - NOMEIA ASSESSOR DE ASSUNTOS ESPECIAIS DO MUNICIPIO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_294631001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_294631001491",
+   "destaque": false,
+   "coletado_em": "2026-12-29T20:24:57+00:00",
+   "paginas": 2,
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4630-2026_12_294630001491",
+   "fonte": "diario",
+   "data": "2026-12-29",
+   "edicao": "4630",
+   "titulo_original": "-PORTARIA Nº 235/2026 “CONCEDE LICENÇA-PRÊMIO AOS FUNCIONÁRIOS”.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_294630001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_294630001491",
+   "destaque": false,
+   "coletado_em": "2026-12-29T20:25:00+00:00",
+   "paginas": 2,
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4629-2026_12_294629001491",
+   "fonte": "diario",
+   "data": "2026-12-29",
+   "edicao": "4629",
+   "titulo_original": "-PREGÃO ELETRÔNICO N° 028/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DIVERSOS, DESTINADOS AO ATENDIMENTO DO PROGRAMA NACIONAL DE ALIMENTAÇÃO ESCOLAR (PNAE), VISANDO O FORNECIMENTO DA ALIMENTAÇÃO ESCOLAR AOS ALUNOS DA REDE PÚBLICA MUNICIPAL DE ENSINO DO MUNICÍPIO DE CANAVIEIRAS/BA, DURANTE O ANO LETIVO DE 2027.\n-PREGÃO ELETRÔNICO N° 029/2026 - AQUISIÇÃO DE MATERIAIS DE HIGIENE, LIMPEZA E PRODUTOS SANITIZANTES, DESTINADOS A ATENDER ÀS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DE CANAVIEIRAS/BA, VISANDO À MANUTENÇÃO DAS CONDIÇÕES ADEQUADAS DE HIGIENE, LIMPEZA, CONSERVAÇÃO E SALUBRIDADE DOS AMBIENTES PÚBLICOS MUNICIPAIS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_294629001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_294629001491",
+   "destaque": true,
+   "coletado_em": "2026-12-29T20:25:01+00:00",
+   "paginas": 3,
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4628-2026_12_284628001491",
    "fonte": "diario",

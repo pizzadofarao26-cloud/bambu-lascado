@@ -136,6 +136,9 @@
   "diario-4626-2026_12_284626001491",
   "diario-4627-2026_12_284627001491",
   "diario-4628-2026_12_284628001491",
+  "diario-4629-2026_12_294629001491",
+  "diario-4630-2026_12_294630001491",
+  "diario-4631-2026_12_294631001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -184,6 +187,15 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-29T20:25:03+00:00",
+   "novos": 3,
+   "erros": [
+    "IA diario-4631-2026_12_294631001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeHde3JCfjaAuyJAKRp, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4630-2026_12_294630001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeHjfSNe9e27poarEc6, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4629-2026_12_294629001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeHrddj3zpSwxwCaaff, path: /v1/messages, type: invalid_request_error)"
+   ]
+  },
   {
    "quando": "2026-12-29T07:39:33+00:00",
    "novos": 0,
@@ -500,13 +512,6 @@
    "quando": "2026-12-22T01:21:45+00:00",
    "novos": 0,
    "erros": []
-  },
-  {
-   "quando": "2026-12-22T00:59:07+00:00",
-   "novos": 0,
-   "erros": [
-    "Emendas federais: 403 Client Error: Forbidden for url: https://api.transferegov.gestao.gov.br/transferenciasespeciais/plano_acao_especial?cnpj_beneficiario_plano_acao=eq.13817804000120&order=ano_emenda_parlamentar_plano_acao.desc"
-   ]
   }
  ]
 }
