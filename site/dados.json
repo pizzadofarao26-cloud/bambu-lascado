@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T20:25:30+00:00",
+ "atualizado_em": "2026-12-29T22:27:23+00:00",
  "erros": [
   "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeK4xprmeRHkHxmbvFn, path: /v1/messages, type: invalid_request_error)",
   "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiWeKAtmQpZP8mXLsF93S, path: /v1/messages, type: invalid_request_error)",
@@ -22,6 +22,26 @@
    "destaque": false,
    "coletado_em": "2026-12-29T20:24:57+00:00",
    "paginas": 2,
+   "ia": {
+    "titulo": "Prefeitura nomeia assessor de Assuntos Especiais com efeito desde 1º de dezembro",
+    "chamada": "Decreto foi assinado e publicado em 29 de dezembro, mas vale para trás. O texto não diz quais são as tarefas do cargo.",
+    "resumo": "O prefeito Paulo Cezar Ramos Carvalho nomeou Abel Maciel Lisboa para o cargo de Assessor de Assuntos Especiais do Município. O Decreto nº 135/2026 foi assinado e publicado em 29 de dezembro de 2026, na edição 4631 do Diário Oficial. Os efeitos, porém, começam antes: em 1º de dezembro.\n\n## O que é este documento\n\nÉ um decreto de nomeação, o ato com que o prefeito coloca alguém num cargo da Prefeitura. Este é curto, com três artigos, e ocupa só a página 2 da edição.\n\n## O que ele diz, ponto a ponto\n\nO primeiro artigo traz o nome, o cargo e o símbolo CC 03. A sigla indica cargo em comissão, aquele que o prefeito preenche por escolha, sem concurso.\n\nO segundo artigo diz que o decreto entra em vigor na data da publicação, \"retroagindo seus efeitos a 01 de dezembro de 2026\". Retroagir é valer para trás. Entre o começo dos efeitos e a publicação passaram 28 dias.\n\nO terceiro apenas cancela o que houver em contrário.\n\n## O que chama atenção\n\nA data. O decreto saiu no fim do mês e alcança o mês desde o primeiro dia, sem explicar o motivo.\n\n## O que muda para você\n\nO decreto não muda nenhum serviço ao morador. Ele informa quem passa a ocupar um cargo de assessoria na Prefeitura.\n\n## O que o documento não responde\n\nQuais são as tarefas do assessor de Assuntos Especiais, em que setor ele trabalha, quanto ganha um cargo CC 03 e por que a nomeação só foi publicada no dia 29. O texto também não diz se o cargo estava vago ou se alguém saiu dele.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Nomeação para o cargo de Assessor de Assuntos Especiais do Município (CC 03), pelo Decreto nº 135/2026, com efeitos retroativos a 1º de dezembro de 2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Abel Maciel Lisboa"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "pessoal",
+    "destaque_numero": "",
+    "destaque_rotulo": "",
+    "rede_social": "📋 Prefeitura nomeia assessor de Assuntos Especiais\n\n📅 O Decreto 135/2026 saiu em 29 de dezembro, mas vale desde o dia 1º.\n🏛️ O cargo é CC 03, em comissão, preenchido por escolha do prefeito.\n\nO texto não informa as tarefas, o setor nem o salário do cargo.",
+    "post": "A Prefeitura de Canavieiras nomeou um assessor de Assuntos Especiais. O decreto foi publicado em 29 de dezembro de 2026, mas os efeitos valem desde o dia 1º. O texto não diz quais são as tarefas do cargo nem quanto ele paga."
+   },
    "tem_transcricao": true
   },
   {
@@ -36,6 +56,26 @@
    "destaque": false,
    "coletado_em": "2026-12-29T20:25:00+00:00",
    "paginas": 2,
+   "ia": {
+    "titulo": "Servidor da Cultura terá 90 dias de licença-prêmio a partir de 4 de janeiro",
+    "chamada": "Portaria da Secretaria de Administração concede o descanso a um assistente administrativo efetivo. A volta fica para abril.",
+    "resumo": "A Secretaria de Administração de Canavieiras concedeu 90 dias de licença-prêmio a Jean Carlos Andrade Sarmento, assistente administrativo da Secretaria de Cultura. O descanso começa em 4 de janeiro de 2027. Pelas contas do Olho de Caranguejo, vai até 3 de abril.\n\nA Portaria nº 235/2026 foi assinada em 29 de dezembro de 2026 pelo secretário de Administração, José Carlos Costa Guimarães, e publicada no mesmo dia, na edição 4630 do Diário Oficial.\n\n## O que é este documento\n\nÉ uma portaria, um ato assinado por um secretário para resolver assuntos internos da Prefeitura. Neste caso, ela libera um servidor para a licença-prêmio, um período de descanso ligado ao tempo de serviço.\n\n## O que ele diz, ponto a ponto\n\nA licença tem como base o artigo 106 da Lei nº 540/98, que é o Estatuto dos Funcionários Públicos Municipais de Canavieiras. A portaria se aplica a funcionários efetivos.\n\nA tabela da página 2 traz uma única pessoa, com nome, matrícula, função e o quinquênio, que é cada período de cinco anos de trabalho. Aqui é o 2º quinquênio.\n\n## O que chama atenção\n\nNada no conteúdo foge do comum. Só a redação não combina com a lista: a portaria fala em \"funcionários\", no plural, depois em \"a funcionária abaixo\", e traz um nome só.\n\n## O que muda para você\n\nA Secretaria de Cultura fica com um assistente administrativo a menos de janeiro ao começo de abril.\n\n## O que o documento não responde\n\nA portaria não informa se alguém vai cobrir o trabalho nesse período.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Licença-prêmio de 90 dias, referente ao 2º quinquênio, para assistente administrativo da Secretaria de Cultura, a partir de 4 de janeiro de 2027 (Portaria nº 235/2026)",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Jean Carlos Andrade Sarmento"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "pessoal",
+    "destaque_numero": "90",
+    "destaque_rotulo": "dias de licença-prêmio",
+    "rede_social": "📋 Servidor da Cultura terá 90 dias de licença-prêmio\n\n📅 O descanso começa em 4 de janeiro de 2027 e vai até o começo de abril.\n👤 A Portaria 235/2026 é para um assistente administrativo efetivo.\n\nO documento não informa se alguém vai cobrir o trabalho no período.",
+    "post": "Um assistente administrativo da Secretaria de Cultura de Canavieiras terá 90 dias de licença-prêmio a partir de 4 de janeiro de 2027. A portaria saiu no Diário Oficial de 29 de dezembro e não informa se alguém vai cobrir o trabalho."
+   },
    "tem_transcricao": true
   },
   {
@@ -50,6 +90,32 @@
    "destaque": true,
    "coletado_em": "2026-12-29T20:25:01+00:00",
    "paginas": 3,
+   "ia": {
+    "titulo": "Pregões da merenda escolar e de limpeza ficam para 11 e 12 de janeiro",
+    "chamada": "Uma compra vai abastecer as escolas em 2027; a outra, as secretarias. Os avisos não dizem quanto a Prefeitura espera gastar.",
+    "resumo": "A Prefeitura de Canavieiras marcou dois pregões para janeiro de 2027. No dia 11, às 9h, a disputa é para comprar os alimentos da merenda das escolas municipais no ano letivo de 2027. No dia 12, também às 9h, é a vez dos materiais de higiene e limpeza das secretarias.\n\nOs dois avisos saíram na edição 4629 do Diário Oficial, de 29 de dezembro de 2026. Nenhum informa valor.\n\n## O que é este documento\n\nSão avisos de pregão eletrônico. Pregão é uma forma de licitação, a disputa pública em que empresas apresentam preços para vender à Prefeitura. Eletrônico quer dizer que acontece pela internet. O aviso só anuncia a data e o lugar. As regras, as quantidades e a lista de produtos ficam no edital.\n\n## O que ele diz, ponto a ponto\n\nMerenda (página 2): é o Pregão Eletrônico nº 028/2026, processo administrativo 108/2026. O objeto é a compra de \"gêneros alimentícios diversos\" para o Programa Nacional de Alimentação Escolar, o PNAE, destinados aos alunos da rede municipal.\n\nLimpeza (página 3): é o Pregão Eletrônico nº 029/2026, processo administrativo 109/2026. A compra inclui materiais de higiene, de limpeza e produtos sanitizantes, usados para desinfetar ambientes. Vai atender \"diversas secretarias municipais\".\n\nAs duas sessões serão no portal Licitanet (www.licitanet.com.br). Os editais podem ser retirados nesse site ou no PNCP, o Portal Nacional de Contratações Públicas. O pregoeiro, que conduz a disputa, é Adalberto Cardoso dos Santos Neto.\n\nEntre a publicação e a primeira sessão são 13 dias, com a virada do ano no meio. Para a segunda, 14.\n\n## O que muda para você\n\nO pregão do dia 11 trata da comida servida aos alunos da rede municipal em 2027. Quem tem empresa e quer vender para a Prefeitura precisa ler o edital antes das datas marcadas.\n\n## O que o documento não responde\n\nQuanto a Prefeitura pretende gastar em cada compra, quais alimentos e produtos estão na lista, as quantidades e por quanto tempo os contratos vão valer. O aviso da limpeza também não diz quais secretarias serão atendidas. Os avisos indicam o edital como o lugar para buscar as informações.",
+    "pontos": [
+     {
+      "tipo": "licitacao",
+      "descricao": "Pregão Eletrônico nº 028/2026 (processo 108/2026): alimentos para a merenda da rede municipal no ano letivo de 2027. Sessão em 11/01/2027, às 9h, no Licitanet",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "licitacao",
+      "descricao": "Pregão Eletrônico nº 029/2026 (processo 109/2026): materiais de higiene, limpeza e produtos sanitizantes para diversas secretarias. Sessão em 12/01/2027, às 9h, no Licitanet",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "contratos",
+    "destaque_numero": "2",
+    "destaque_rotulo": "pregões em janeiro",
+    "rede_social": "🍎 Merenda de 2027: pregão será em 11 de janeiro\n\n📅 Dia 11, às 9h: alimentos para os alunos da rede municipal.\n🧽 Dia 12, às 9h: material de higiene e limpeza para as secretarias.\n💻 As duas disputas são pela internet, no Licitanet.\n\nOs avisos não informam quanto a Prefeitura espera gastar. A lista de produtos fica no edital.",
+    "post": "A Prefeitura de Canavieiras marcou para 11 de janeiro, às 9h, o pregão que vai comprar a merenda das escolas municipais em 2027 🍎. No dia seguinte sai a disputa do material de limpeza das secretarias. Os avisos não dizem quanto será gasto."
+   },
    "tem_transcricao": true
   },
   {
@@ -64,6 +130,26 @@
    "destaque": false,
    "coletado_em": "2026-12-28T22:44:34+00:00",
    "paginas": 2,
+   "ia": {
+    "titulo": "Assessora adjunta da Assistência Social deixa o cargo a pedido",
+    "chamada": "Exoneração foi assinada e publicada em 28 de dezembro. O decreto não informa se haverá substituição.",
+    "resumo": "A assessora adjunta de Serviços Sociais e Atendimento de Canavieiras, Daniele Santos de Souza, deixou o cargo a pedido dela. A exoneração está no Decreto nº 134/2026, assinado pelo prefeito Paulo Cezar Ramos Carvalho e publicado em 28 de dezembro de 2026, na edição 4628 do Diário Oficial.\n\n## O que é este documento\n\nÉ um decreto de exoneração, o ato que desliga alguém de um cargo público. Exoneração não é punição. Neste caso, o próprio texto começa com \"a pedido\", ou seja, a saída partiu de quem ocupava o cargo.\n\n## O que ele diz, ponto a ponto\n\nO cargo fica na Secretaria de Assistência Social e tem o símbolo CC03 (página 2). A sigla indica cargo em comissão, preenchido por escolha do prefeito, sem concurso.\n\nO decreto vale a partir da publicação, em 28 de dezembro. Não há efeito para trás.\n\n## O que chama atenção\n\nNada foge do comum. É um ato de rotina.\n\n## O que muda para você\n\nPelo nome, o cargo é ligado aos serviços sociais e ao atendimento da Assistência Social. O decreto não fala em mudança nos serviços ao morador.\n\n## O que o documento não responde\n\nQuem vai assumir a função e se ela será preenchida. Uma nova nomeação, se houver, deve sair em outra edição do Diário Oficial.",
+    "pontos": [
+     {
+      "tipo": "pessoal",
+      "descricao": "Exoneração, a pedido, do cargo de Assessor Adjunto de Serviços Sociais e Atendimento (CC03), da Secretaria de Assistência Social, pelo Decreto nº 134/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Daniele Santos de Souza"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "pessoal",
+    "destaque_numero": "",
+    "destaque_rotulo": "",
+    "rede_social": "📋 Assessora adjunta da Assistência Social deixa o cargo\n\n📅 A exoneração, a pedido dela, saiu em 28 de dezembro.\n🏛️ O cargo é CC03, em comissão, na Secretaria de Assistência Social.\n\nO decreto não informa quem vai assumir a função.",
+    "post": "A assessora adjunta de Serviços Sociais e Atendimento de Canavieiras pediu para sair do cargo. A exoneração foi publicada em 28 de dezembro de 2026. O decreto não diz quem assume a função."
+   },
    "tem_transcricao": true
   },
   {
@@ -78,6 +164,32 @@
    "destaque": true,
    "coletado_em": "2026-12-28T22:44:37+00:00",
    "paginas": 2,
+   "ia": {
+    "titulo": "Prefeitura autoriza pavimentação de R$ 781,5 mil no Jardim Burundanga",
+    "chamada": "Ordem de serviço libera o começo da obra. O documento não diz quais ruas serão pavimentadas nem o prazo para terminar.",
+    "resumo": "A Prefeitura de Canavieiras autorizou o início da pavimentação no bairro Jardim Burundanga, na zona urbana. O contrato é de R$ 781.528,06 e a empresa é a A S Soluções em Construções Ltda, de Coaraci, na Bahia.\n\nA ordem de serviço foi assinada pelo prefeito Paulo Cezar Ramos Carvalho em 28 de dezembro de 2026 e publicada no mesmo dia, na edição 4627 do Diário Oficial.\n\n## O que é este documento\n\nÉ uma ordem de serviço, o papel que a Prefeitura entrega à empresa já contratada para que ela comece o trabalho. Antes dele vieram a concorrência, que é uma forma de licitação, e a assinatura do contrato.\n\n## O que ele diz, ponto a ponto\n\nO contrato é o de nº 180/2026, firmado em 1º de dezembro. A ordem para começar veio 27 dias depois. A obra atende à Secretaria de Obras e Transportes (página 2).\n\nO texto diz ainda que a pavimentação segue o \"Contrato Repasse nº 963031/2024\". Contrato de repasse é um acordo para transferir dinheiro público destinado a um projeto. O documento não diz quem repassa nem quanto dos R$ 781,5 mil vem desse acordo.\n\n## O que chama atenção\n\nOs números da licitação não batem dentro da mesma página. No alto, aparecem Processo Administrativo nº 050/2026 e Concorrência Eletrônica nº 068/2026. No texto, a concorrência vira a nº 003/2026, e 068/2026 passa a ser o número do processo. O contrato, 180/2026, é igual nos dois trechos.\n\nPode ser troca na hora de digitar, mas o documento não esclarece. Para quem quiser procurar a licitação, isso atrapalha.\n\n## O que muda para você\n\nQuem mora ou passa pelo Jardim Burundanga pode esperar movimento de obra, já que a empresa está autorizada a começar. A ordem não marca o dia em que as máquinas chegam.\n\n## O que o documento não responde\n\nQuais ruas serão pavimentadas, quantos metros, com que material e até quando a obra deve ficar pronta. Também não informa quem vai fiscalizar o serviço nem qual é o número certo da concorrência. O contrato nº 180/2026 é o papel a procurar.",
+    "pontos": [
+     {
+      "tipo": "contrato",
+      "descricao": "Ordem de serviço do Contrato nº 180/2026, de 1º de dezembro de 2026, para pavimentação no bairro Jardim Burundanga, conforme o Contrato de Repasse nº 963031/2024",
+      "valor_reais": 781528.06,
+      "empresa_ou_pessoa": "A S Soluções em Construções Ltda (CNPJ 19.156.914/0001-74)"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Numeração diferente na mesma página: o cabeçalho cita Processo 050/2026 e Concorrência 068/2026; o texto cita Concorrência 003/2026 e Processo 068/2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "O cabeçalho e o texto da ordem de serviço trazem números diferentes para o processo e para a concorrência. O documento também não informa ruas, metragem nem prazo da obra de R$ 781.528,06.",
+    "tema": "obras",
+    "destaque_numero": "R$ 781,5 mil",
+    "destaque_rotulo": "para pavimentar o bairro",
+    "rede_social": "🚧 Jardim Burundanga: obra de R$ 781,5 mil autorizada\n\n💰 Contrato de R$ 781.528,06 com a A S Soluções em Construções.\n📅 Assinado em 1º de dezembro. A ordem para começar saiu no dia 28.\n📄 O número da concorrência aparece de um jeito no alto da página e de outro no texto.\n\nO documento não diz quais ruas serão pavimentadas nem o prazo para terminar.",
+    "post": "A Prefeitura de Canavieiras autorizou o início da pavimentação no Jardim Burundanga, num contrato de R$ 781.528,06 🚧. A ordem de serviço saiu em 28 de dezembro de 2026. Ela não informa quais ruas serão feitas nem quando a obra termina."
+   },
    "tem_transcricao": true
   },
   {
@@ -92,6 +204,44 @@
    "destaque": false,
    "coletado_em": "2026-12-28T22:44:39+00:00",
    "paginas": 52,
+   "ia": {
+    "titulo": "Novas leis da Cultura dão à sociedade civil 9 das 12 cadeiras do conselho",
+    "chamada": "Três leis mudam o conselho, o fundo e a secretaria. A nova composição do conselho deve ser eleita e empossada em até 30 dias.",
+    "resumo": "Canavieiras tem três leis novas para a Cultura. Elas reorganizam o conselho que acompanha a área, atualizam as regras do dinheiro destinado a artistas e grupos e refazem a base legal da secretaria. A mudança mais visível está no conselho: das 12 cadeiras, 9 serão de representantes da sociedade civil e 3 da Prefeitura.\n\nAs leis 1.381, 1.382 e 1.383 foram sancionadas pelo prefeito Paulo Cezar Ramos Carvalho em 23 de dezembro de 2026, depois de aprovadas pela Câmara. Saíram na edição 4626 do Diário Oficial, de 28 de dezembro, e já estão valendo.\n\n## O que é este documento\n\nSão três leis municipais. A 1.381 trata do Conselho Municipal de Política Cultural, o COMPOLC (páginas 2 a 21). A 1.382 trata do Sistema Municipal de Cultura, o conjunto de órgãos, planos e fundos da área (páginas 22 a 46). A 1.383 cuida da Secretaria de Cultura (páginas 47 a 52). Elas revogam, ou seja, cancelam, leis de 1991, 2013 e 1997.\n\n## O que ele diz, ponto a ponto\n\nAs cadeiras do conselho: a Prefeitura indica um nome da Cultura, um da Educação e um do Turismo. Os outros nove são eleitos, um para cada segmento: capoeira, artes visuais, artesanato, audiovisual, música, dança, cultura de matriz africana, literatura e associações culturais (página 7). Cada titular tem um suplente.\n\nA eleição: será durante a Conferência Municipal de Cultura, com voto entre os próprios participantes de cada segmento. Pode se candidatar quem tem 18 anos, mora na cidade ou atua nela, comprova ligação com o segmento e não ocupa cargo comissionado na Prefeitura (página 9). O mandato é de dois anos, com direito a uma recondução. O trabalho não é pago.\n\nAs reuniões: duas por mês, abertas ao público, com pauta divulgada antes. Quem faltar a três seguidas ou cinco alternadas em 12 meses, sem justificativa aceita, pode perder o mandato (páginas 12 e 17).\n\nO dinheiro: o Fundo Municipal de Cultura é apontado como a principal fonte de recursos do sistema. Ele pode receber verba do orçamento da cidade, repasses do Estado e da União, doações e venda de ingressos, entre outras receitas. O apoio pode ir para pessoas e entidades, com ou sem fins lucrativos, de preferência por edital (página 38). O fundo não pode pagar a manutenção administrativa dos governos. O custo da sua própria gestão não pode passar de 5% das receitas (página 39). As despesas são autorizadas em conjunto pelo prefeito e pelo secretário de Cultura, e o conselho fiscaliza.\n\nUma comissão com o mesmo número de membros do poder público e da sociedade civil vai selecionar os projetos (página 41). A lei também manda definir, todo ano, um percentual mínimo para cada segmento ou território (página 45).\n\nA secretaria: continua responsável pela Biblioteca Municipal Afrânio Peixoto. O Museu Basílio Carneiro aparece entre as instituições vinculadas a ela (página 28). O anexo lista 10 vagas em cargos comissionados, do secretário ao auxiliar de gabinete (página 52). A lei diz que os cargos foram mantidos e que criar outros exige lei específica.\n\n## O que chama atenção\n\nAlguns trechos não se encaixam. A Lei 1.381 diz que só a sociedade civil pode presidir o conselho (página 8). Mas, na ausência do presidente, assume o primeiro-secretário (página 14), e essa parte do texto não impede que ele seja representante da Prefeitura. O mesmo artigo da presidência fala em vice, cargo que não aparece na composição da Mesa Diretora.\n\nNa Lei 1.382, o artigo do fundo prevê só apoio \"não reembolsável\", que o beneficiado não devolve. Logo depois, os parágrafos tratam de juros, carência e garantias, como se houvesse empréstimo, e citam um \"inciso II\" que não está no artigo (páginas 38 e 39).\n\n## O que muda para você\n\nQuem faz capoeira, música, dança, artesanato ou outra atividade da lista pode votar e se candidatar a uma vaga no conselho, desde que se credencie e comprove a ligação com o segmento. Quem não se encaixa num segmento específico pode disputar pela cadeira de associações culturais, aberta também a grupos sem CNPJ. As reuniões do conselho são públicas e qualquer morador pode acompanhar.\n\nO prazo é curto: indicação, eleição e posse devem acontecer em até 30 dias da publicação (página 20). Pelas contas do Olho de Caranguejo, isso vai até 27 de janeiro de 2027.\n\n## O que o documento não responde\n\nA data da conferência e da eleição, quanto dinheiro o fundo terá em 2027 e quando sai o primeiro edital. O incentivo fiscal ligado ao IPTU e ao ISS é citado, mas depende de outra lei. O prefeito tem 30 dias para regulamentar a lei da secretaria.",
+    "pontos": [
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Lei nº 1.381/2026: reorganiza o Conselho Municipal de Política Cultural (COMPOLC), com 12 titulares, 9 da sociedade civil e 3 do poder público; revoga a Lei nº 377/1991",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Lei nº 1.382/2026: atualiza o Sistema Municipal de Cultura e reorganiza o Fundo Municipal de Cultura; revoga a Lei nº 999/2013",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "lei_decreto",
+      "descricao": "Lei nº 1.383/2026: reorganiza a Secretaria Municipal de Cultura, com 10 vagas comissionadas mantidas no Anexo I; revoga a Lei nº 486/1997",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Prazo de até 30 dias da publicação para indicação, eleição e posse da nova composição do conselho",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "As leis têm trechos que não se encaixam: a presidência do conselho é só da sociedade civil, mas o substituto pode ser da Prefeitura; e o artigo do fundo fala em juros e garantias, embora preveja apenas apoio não reembolsável.",
+    "tema": "leis",
+    "destaque_numero": "9 de 12",
+    "destaque_rotulo": "cadeiras da sociedade civil",
+    "rede_social": "🎭 Conselho de Cultura terá 9 das 12 vagas para a sociedade civil\n\n🗳️ Capoeira, música, dança, artesanato, literatura e outros segmentos vão eleger seus representantes.\n📅 Eleição e posse devem acontecer em até 30 dias da publicação, feita em 28 de dezembro.\n💰 As leis também mudam as regras do Fundo Municipal de Cultura.\n\nO documento não informa a data da eleição nem quanto o fundo terá em 2027.",
+    "post": "O novo Conselho de Cultura de Canavieiras terá 12 cadeiras, e 9 serão da sociedade civil 🎭. Capoeira, música, dança, artesanato e outros segmentos vão eleger seus representantes. A lei saiu em 28 de dezembro de 2026 e dá até 30 dias para a eleição e a posse, mas não marca a data."
+   },
    "tem_transcricao": true
   },
   {
@@ -106,6 +256,38 @@
    "destaque": false,
    "coletado_em": "2026-12-28T22:44:42+00:00",
    "paginas": 17,
+   "ia": {
+    "titulo": "Entidades da saúde poderão se cadastrar para parcerias com a Prefeitura",
+    "chamada": "Cadastro vale por 24 meses e não garante contrato nem dinheiro. A Prefeitura também republicou, com correções, a portaria da comissão.",
+    "resumo": "A Prefeitura de Canavieiras criou um cadastro para associações e outras entidades da sociedade civil que queiram fazer parcerias na área da saúde. Quem for aprovado fica credenciado por 24 meses. O credenciamento, avisa o próprio texto, não garante parceria nem repasse de dinheiro.\n\nAs regras estão na Portaria nº 232/2026, assinada pelo prefeito Paulo Cezar Ramos Carvalho em 24 de dezembro e publicada na edição 4625 do Diário Oficial, de 28 de dezembro de 2026. Na mesma edição, a Prefeitura corrigiu e republicou a Portaria nº 225, que criou a comissão encarregada de analisar os pedidos.\n\n## O que é este documento\n\nSão duas portarias, atos que organizam o trabalho interno da Prefeitura, e uma errata, que é o aviso de correção. O tema é a parceria com Organizações da Sociedade Civil, as OSCs. O credenciamento funciona como uma conferência prévia: a entidade mostra que existe, está em dia e tem experiência.\n\n## O que ele diz, ponto a ponto\n\nQuem pode pedir: entidades com pelo menos um ano de CNPJ ativo e um ano de experiência em atividade parecida. É preciso apresentar estatuto, certidões em dia, ata de eleição da diretoria e comprovante de endereço. Para quem quer só um acordo de cooperação, a lista é menor (páginas 11 e 12).\n\nQuem não pode: entre outros casos, entidade que deixou de prestar contas de parceria anterior, que teve contas rejeitadas nos últimos cinco anos sem resolver o problema ou que tem na direção dirigente da administração municipal, membro de Poder ou do Ministério Público, ou parentes deles até o segundo grau (página 12).\n\nAs áreas: a lista tem 25 itens. Vai de prevenção de doenças, saúde da mulher, saúde mental e atendimento a pessoas com autismo até apoio em consultas, exames e serviços especializados (páginas 8 a 10). Para atender pacientes diretamente, porém, a portaria exige convênio ou contrato, fora desse tipo de parceria (página 10).\n\nO caminho: a Secretaria de Saúde publica um edital com prazo mínimo de 15 dias para inscrição. A comissão analisa sem dar nota nem comparar entidades. O secretário de Saúde decide. Quem tiver o pedido negado pode recorrer, com prazo de pelo menos cinco dias úteis (páginas 7, 13 e 14).\n\nA escolha: havendo mais de uma credenciada na mesma área, a Prefeitura não pode simplesmente apontar uma. Terá de chamar todas, fazer rodízio documentado ou usar critérios fixados no processo (página 16). A portaria também proíbe usar as parcerias para substituir servidor público (página 10).\n\nA comissão: segue com os mesmos três nomes, Gleicy Oliveira Santos, na presidência, Maria Aparecida Mateus Vieira Gomes de Oliveira e Debora Teles Fontes. O texto agora registra que as duas últimas são servidoras efetivas, o que cumpre a exigência de ter ao menos uma na comissão (página 5).\n\n## O que chama atenção\n\nO credenciamento pode servir de base para a dispensa de chamamento público, ou seja, para fazer a parceria sem abrir disputa entre as entidades. A portaria põe limites: a dispensa não é automática, precisa de justificativa própria e o resumo dessa justificativa tem de ser publicado (páginas 15 e 16).\n\nO recurso passa primeiro pela comissão, que pode rever sua posição. Se ela não mudar, quem dá a palavra final é o secretário de Saúde, o mesmo que decide o pedido (páginas 13 e 14).\n\nA errata diz que a primeira versão da Portaria 225, de 22 de dezembro, tinha \"dados incorretos\", mas não aponta quais. Comparando as duas versões, o Olho de Caranguejo encontrou estas mudanças principais: o texto passou a ser em nome do prefeito, e não mais do secretário de Saúde; a comissão ganhou a tarefa de analisar o credenciamento; e foi incluída a informação sobre as servidoras efetivas.\n\n## O que muda para você\n\nPor enquanto, nada muda no atendimento. Quem participa de uma associação ou entidade que trabalha com saúde já pode ir separando os documentos, mas a inscrição só abre com o edital. A lista das credenciadas deverá ficar disponível para consulta pública (página 14).\n\n## O que o documento não responde\n\nQuando o edital será publicado, quais serviços a Prefeitura pretende passar a entidades e quanto dinheiro haverá para isso. Cada parceria terá de ter objeto, metas e plano de trabalho próprios.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Portaria nº 232/2026: regras do credenciamento prévio de Organizações da Sociedade Civil na saúde, com validade de 24 meses; não garante parceria nem repasse",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Republicação corrigida da Portaria nº 225/2026: Comissão de Seleção de Parcerias, com três membros, passa também a analisar os pedidos de credenciamento",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Errata informa que a versão da Portaria nº 225/2026 publicada em 22 de dezembro tinha dados incorretos, sem dizer quais",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": true,
+    "motivo_atencao": "O credenciamento pode embasar parcerias sem chamamento público, desde que haja justificativa publicada. A errata também não diz quais dados da primeira versão da portaria estavam incorretos.",
+    "tema": "saude",
+    "destaque_numero": "24",
+    "destaque_rotulo": "meses de validade",
+    "rede_social": "🏥 Prefeitura cria cadastro de entidades para parcerias na saúde\n\n📋 Associações com pelo menos 1 ano de CNPJ e de experiência poderão se inscrever.\n📅 O cadastro vale por 24 meses, mas não garante parceria nem dinheiro.\n⚖️ Parceria sem disputa entre entidades só com justificativa publicada.\n\nO edital ainda vai sair. O documento não informa a data nem o valor previsto.",
+    "post": "A Prefeitura de Canavieiras criou um cadastro para entidades que queiram fazer parcerias na saúde 🏥. Vale por 24 meses e não garante contrato nem dinheiro. As regras saíram em 28 de dezembro de 2026. O edital, com o prazo de inscrição, ainda não tem data."
+   },
    "tem_transcricao": true
   },
   {
@@ -120,6 +302,26 @@
    "destaque": false,
    "coletado_em": "2026-12-28T22:44:44+00:00",
    "paginas": 2,
+   "ia": {
+    "titulo": "Agricultor familiar pode se inscrever até 14 de janeiro para vender à merenda",
+    "chamada": "Prefeitura abre chamada para comprar alimentos de produtores rurais para as escolas. O aviso não traz valor nem lista de produtos.",
+    "resumo": "A Prefeitura de Canavieiras abriu inscrição para agricultores familiares e empreendedores rurais que queiram vender alimentos para a merenda escolar. O prazo começou em 28 de dezembro de 2026 e vai até 14 de janeiro de 2027. São 18 dias, contando o primeiro e o último.\n\nO aviso está na edição 4624 do Diário Oficial, de 28 de dezembro.\n\n## O que é este documento\n\nÉ o aviso da Chamada Pública/Credenciamento nº 006/2026. Chamada pública é um convite aberto a quem se encaixa nas regras. Credenciamento é a inscrição de quem quer fornecer. As condições completas estão no edital, que não foi publicado nesta edição.\n\n## O que ele diz, ponto a ponto\n\nA compra é de gêneros alimentícios da agricultura familiar e do empreendedor rural (página 2). Eles vão para o Programa Nacional de Alimentação Escolar, o PNAE, a pedido da Secretaria Municipal de Educação. O número do processo administrativo é 110/2026.\n\nHá dois jeitos de conseguir o edital: no PNCP, o Portal Nacional de Contratações Públicas, ou pelo e-mail licitacaocanavieiras@gmail.com. O agente de contratação, responsável por conduzir o processo, é Adalberto Cardoso dos Santos Neto.\n\n## O que muda para você\n\nQuem planta ou produz alimentos e se encaixa como agricultor familiar ou empreendedor rural tem até 14 de janeiro para se inscrever. O primeiro passo é pegar o edital e ver o que ele pede. Os alimentos comprados nessa chamada vão para a merenda dos alunos.\n\n## O que o documento não responde\n\nQuais alimentos a Prefeitura quer comprar, em que quantidade, por qual preço e quais documentos o produtor precisa levar. O aviso também não diz onde entregar a inscrição.",
+    "pontos": [
+     {
+      "tipo": "licitacao",
+      "descricao": "Chamada Pública/Credenciamento nº 006/2026 (processo 110/2026): alimentos da agricultura familiar e do empreendedor rural para a merenda escolar. Inscrições de 28/12/2026 a 14/01/2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "educacao",
+    "destaque_numero": "14/01",
+    "destaque_rotulo": "último dia para se inscrever",
+    "rede_social": "🌱 Agricultor familiar: inscrição vai até 14 de janeiro\n\n🍌 A Prefeitura vai comprar alimentos de produtores rurais para a merenda escolar.\n📅 O prazo começou em 28 de dezembro.\n📧 O edital está no PNCP ou pelo e-mail licitacaocanavieiras@gmail.com.\n\nO aviso não informa os produtos, as quantidades nem os preços. É preciso ler o edital.",
+    "post": "Agricultores familiares e empreendedores rurais têm até 14 de janeiro de 2027 para se inscrever e vender alimentos para a merenda escolar de Canavieiras 🌱. O edital sai no PNCP ou pelo e-mail licitacaocanavieiras@gmail.com. O aviso não traz a lista de produtos nem os preços."
+   },
    "tem_transcricao": true
   },
   {
@@ -384,6 +586,32 @@
    "destaque": false,
    "coletado_em": "2026-12-22T21:56:36+00:00",
    "paginas": 8,
+   "ia": {
+    "titulo": "Conselho aprova plano de creches com 7 recomendações à Secretaria de Educação",
+    "chamada": "Conselheiros pedem dados mais novos sobre as crianças e o detalhe das vagas de cada escola. Os pedidos não travam o plano.",
+    "resumo": "O Conselho Municipal de Educação de Canavieiras aprovou o plano que prevê aumentar as vagas em creches e pré-escolas de 2027 a 2030. A aprovação veio com sete recomendações. Entre elas, atualizar os dados sobre a população infantil e mostrar quantas vagas cada unidade pode oferecer.\n\nA decisão foi tomada em sessão extraordinária em 21 de dezembro de 2026. O parecer saiu no dia seguinte, na edição 4620 do Diário Oficial.\n\n## O que é este documento\n\nÉ um parecer, a opinião escrita de um conselho sobre um assunto que precisa analisar. O Conselho Municipal de Educação recebeu o plano da Secretaria de Educação em 8 de dezembro, estudou o texto em suas comissões e votou. O Parecer nº 13/2026 não é o plano em si. O Plano de Expansão das Matrículas foi publicado no mesmo dia, na edição 4621.\n\n## O que ele diz, ponto a ponto\n\nPara o conselho, o plano tem \"pertinência, organização e estratégias compatíveis\" com o que propõe (página 4). Depois vêm os sete pedidos (páginas 4 e 5):\n\nO primeiro é usar os dados mais recentes do IBGE e os registros da própria secretaria para saber quantas crianças existem.\n\nO segundo é apresentar os dados de raça e cor só das crianças da educação infantil. Os números do plano, tirados do Censo Escolar de 2025, misturam alunos de todas as etapas.\n\nO terceiro é detalhar o quadro de vagas de 2027 a 2030: quanto cabe em cada unidade, quais ampliações estão previstas e o que muda com a reorganização das escolas.\n\nO quarto é separar as informações por idade, raça ou cor e localização, na cidade ou na zona rural.\n\nO quinto é ligar as metas às leis de orçamento da cidade: o PPA, a LDO e a LOA.\n\nO sexto é atualizar as leis citadas no texto, em especial a Lei Federal nº 15.388/2026, do novo Plano Nacional de Educação.\n\nO sétimo é levar os resultados ao conselho de tempos em tempos.\n\nO voto ainda recomenda regulamentar o cadastro e a lista de espera (página 6). Assina como relatora Rosangela Claudia dos Santos Lisboa Souza. O secretário de Educação, Tiago Souza Santos, homologou o parecer, ou seja, confirmou a decisão, em 22 de dezembro (página 8).\n\n## O que chama atenção\n\nO conselho aprovou o plano e, ao mesmo tempo, pediu mais precisão em pontos centrais, como o número de crianças e a conta das vagas por escola. O parecer explica que as recomendações servem de orientação e não impedem a aprovação (página 6).\n\n## O que muda para você\n\nO parecer não abre vagas. Ele diz que a aprovação não substitui as autorizações e adequações de que cada escola precisa para funcionar. O conselho também defende que a expansão alcance crianças da sede, do campo e das comunidades tradicionais, e que não seja só aumento de números (página 5).\n\n## O que o documento não responde\n\nSe a Secretaria vai acatar as recomendações e em que prazo. O parecer também não informa quanto o plano vai custar.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Parecer CME nº 13/2026: Conselho Municipal de Educação aprova, com sete recomendações, o Plano de Expansão das Matrículas da Educação Infantil 2027-2030",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Conselho Municipal de Educação"
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Homologação do parecer em 22 de dezembro de 2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": "Tiago Souza Santos (Secretário Municipal de Educação)"
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "educacao",
+    "destaque_numero": "7",
+    "destaque_rotulo": "recomendações do conselho",
+    "rede_social": "📚 Plano de creches é aprovado com 7 recomendações\n\n✅ O Conselho Municipal de Educação aprovou o plano de vagas para 2027 a 2030.\n📊 Mas pediu dados mais novos sobre as crianças e a conta de vagas por escola.\n💰 Também recomendou ligar as metas às leis de orçamento.\n\nO parecer não diz se a Secretaria de Educação vai acatar os pedidos nem em que prazo.",
+    "post": "O Conselho Municipal de Educação de Canavieiras aprovou o plano de vagas em creches e pré-escolas para 2027 a 2030 📚. Junto vieram sete recomendações, como atualizar os dados das crianças e detalhar as vagas de cada escola. Elas não impedem o plano de seguir."
+   },
    "tem_transcricao": true
   },
   {
@@ -398,6 +626,26 @@
    "destaque": false,
    "coletado_em": "2026-12-22T21:56:38+00:00",
    "paginas": 4,
+   "ia": {
+    "titulo": "Saúde ganha comissão de 3 membros para escolher entidades parceiras",
+    "chamada": "Grupo vai julgar propostas de entidades sem pagamento extra. A portaria foi republicada com correções seis dias depois.",
+    "resumo": "A Prefeitura de Canavieiras criou uma comissão de três pessoas para analisar propostas de entidades que queiram fazer parceria com a Secretaria de Saúde. A Portaria nº 225/2026 foi assinada pelo prefeito Paulo Cezar Ramos Carvalho e publicada em 22 de dezembro de 2026, na edição 4619 do Diário Oficial.\n\nEsta versão já foi substituída. Em 28 de dezembro, na edição 4625, a Prefeitura informou que havia \"dados incorretos\" e publicou a portaria de novo. O que segue é o que dizia o texto do dia 22.\n\n## O que é este documento\n\nÉ uma portaria, ato usado para organizar o trabalho interno da Prefeitura. Ela trata do chamamento público, a disputa em que entidades apresentam propostas para trabalhar em parceria com o poder público. As parcerias podem ser de três tipos: termo de colaboração, termo de fomento e acordo de cooperação.\n\n## O que ele diz, ponto a ponto\n\nA comissão é formada por Gleicy Oliveira Santos, na presidência, Maria Aparecida Mateus Vieira Gomes de Oliveira e Debora Teles Fontes (página 3). As decisões são tomadas pela maioria. A presidente tem o voto de desempate.\n\nO grupo verifica se a proposta combina com o objetivo do programa e faz um relatório. Nele, precisa dizer se a ideia é viável, se os valores estão de acordo com os preços de mercado e se o cronograma permite fiscalizar o trabalho (página 3).\n\nSe escolher uma proposta que não seja a mais adequada ao valor de referência, a comissão tem de justificar. O resultado final deve sair no Diário Oficial.\n\nOs membros não recebem nada a mais pela função. Eles podem pedir apoio técnico de fora, com autorização.\n\n## O que chama atenção\n\nO texto começa em nome do secretário municipal de Saúde, mas quem assina é o prefeito. Na republicação do dia 28, a portaria passou a ser em nome do prefeito.\n\n## O que muda para você\n\nA portaria não cria serviço nem muda o atendimento nos postos. Ela define quem vai avaliar as entidades se a Secretaria de Saúde abrir um chamamento.\n\n## O que o documento não responde\n\nQuais parcerias estão nos planos, quando sai o primeiro chamamento e quanto dinheiro pode ser envolvido.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Portaria nº 225/2026: cria a Comissão de Seleção de Parcerias da Secretaria de Saúde, com três membros e sem remuneração adicional. Versão republicada com correções em 28 de dezembro, na edição 4625",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "saude",
+    "destaque_numero": "3",
+    "destaque_rotulo": "membros na comissão",
+    "rede_social": "🏥 Saúde ganha comissão para escolher entidades parceiras\n\n👥 São 3 membros, sem pagamento extra.\n📋 O grupo vai checar se as propostas são viáveis e se os preços estão de acordo com o mercado.\n📅 A portaria saiu em 22 de dezembro e foi republicada com correções no dia 28.\n\nO documento não informa quais parcerias estão previstas nem o valor.",
+    "post": "A Prefeitura de Canavieiras criou uma comissão de três pessoas para avaliar entidades que queiram fazer parceria na saúde 🏥. A portaria é de 22 de dezembro de 2026 e foi republicada com correções no dia 28. Ainda não há informação sobre quais parcerias serão feitas."
+   },
    "tem_transcricao": true
   },
   {
