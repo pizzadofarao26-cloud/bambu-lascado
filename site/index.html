@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Olho de Caranguejo</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -12,6 +13,9 @@
 <meta property="og:image" content="https://olhodecaranguejo.com.br/img/compartilhar.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://olhodecaranguejo.com.br/">
+<meta property="og:url" content="https://olhodecaranguejo.com.br/">
+<meta property="og:site_name" content="Olho de Caranguejo">
 <meta property="og:title" content="Olho de Caranguejo">
 <meta property="og:description" content="De olho no dinheiro público de Canavieiras (BA).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -423,13 +427,14 @@ function statusTCM(s){
   const t = (s||"").toLowerCase();
   return t.includes("fora") || t.includes("não") ? "bad" : t.includes("no prazo") ? "ok" : "info";
 }
-// link curto para posts: olhodecaranguejo.com.br/?p=abc123 (o código sai do próprio id, sem servidor)
+// código curto do item (sai do próprio id, sem servidor). Matéria: /m/abc123/ (página criada por robo/paginas.py); contrato: /?p=abc123
 function codigo(id){
   let h = 5381;
   for (const ch of String(id)) h = ((h * 33) ^ ch.codePointAt(0)) >>> 0;
   return h.toString(36).padStart(6, "0").slice(-6);
 }
-const linkCurto = id => `https://olhodecaranguejo.com.br/?p=${codigo(id)}`;
+const caminho = id => `/m/${codigo(id)}/`;
+const linkCurto = id => "https://olhodecaranguejo.com.br" + (ITENS.some(i => i.id === id) ? caminho(id) : `/?p=${codigo(id)}`);
 const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const competenciaPorExtenso = c => /^\d{2}\/\d{4}$/.test(c || "") ? `${MESES[+c.slice(0, 2) - 1]} de ${c.slice(3)}` : (c || "");
 const TAGS = "#Canavieiras #OlhoDeCaranguejo";
@@ -566,7 +571,7 @@ function filtrados(){
 }
 const correcao = it => it.ia?.ampliado_em ? `<p class="correcao"><b>Matéria ampliada em ${dataBR(it.ia.ampliado_em)}</b> com mais explicações sobre o documento.</p>` : it.ia?.corrigido_em ? `<p class="correcao"><b>Matéria corrigida em ${dataBR(it.ia.corrigido_em)}.</b> ${it.ia.correcao_nota ? esc(it.ia.correcao_nota) : "A primeira versão não tinha lido as páginas do Diário Oficial que vieram como imagem e dizia que algumas informações não constavam. O texto foi refeito com o documento completo."}</p>` : "";
 const artigo = it => `<article class="item" id="${esc(it.id)}"><div class="meta">${meta(it)}</div><h3>${esc(titulo(it))}</h3>${correcao(it)}${corpoItem(it)}</article>`;
-const linkItem = it => "#" + encodeURIComponent(it.id);
+const linkItem = it => caminho(it.id);
 function primeiraFrase(t, max = 130){
   t = String(t || "").trim(); if (!t) return "";
   const f = t.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9“"])/)[0];
@@ -592,7 +597,7 @@ function cartaoCurto(it){
 }
 const ICONE = {wa:"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z",fb:"M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4V14h2.7v8z",ig:"M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.8a3.1 3.1 0 1 1 3.1-3.1 3.1 3.1 0 0 1-3.1 3.1zm6-8a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21.9 8.2a5.4 5.4 0 0 0-1.5-3.9 5.4 5.4 0 0 0-3.9-1.5c-1.5-.1-6-.1-7.5 0a5.4 5.4 0 0 0-3.9 1.5A5.4 5.4 0 0 0 3.6 8.2c-.1 1.5-.1 6 0 7.5a5.4 5.4 0 0 0 1.5 3.9 5.4 5.4 0 0 0 3.9 1.5c1.5.1 6 .1 7.5 0a5.4 5.4 0 0 0 3.9-1.5 5.4 5.4 0 0 0 1.5-3.9c.1-1.5.1-6 0-7.5zM19.6 17.4a3.1 3.1 0 0 1-1.7 1.7c-1.2.5-4 .4-5.9.4s-4.7.1-5.9-.4a3.1 3.1 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.4s-.1-4.2.4-5.4a3.1 3.1 0 0 1 1.7-1.7c1.2-.5 4-.4 5.9-.4s4.7-.1 5.9.4a3.1 3.1 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.4s.1 4.2-.4 5.4z",tg:"M21.4 4.2 18.3 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1a1.2 1.2 0 0 1-.9.5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.6 13 2 11.6c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.2 1z",x:"M17.8 3h3.1l-6.8 7.7 8 10.3h-6.3l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z",link:"M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zm-1.8 5.3a4 4 0 0 1-2.8-6.8l2.1-2.1a1 1 0 1 1 1.4 1.4l-2.1 2.1a2 2 0 0 0 2.8 2.8l2.1-2.1a1 1 0 0 1 1.4 1.4l-2.1 2.1a4 4 0 0 1-2.8 1.2zm6.4-6a1 1 0 0 1-.7-1.7l2.1-2.1a2 2 0 0 0-2.8-2.8l-2.1 2.1a1 1 0 1 1-1.4-1.4l2.1-2.1a4 4 0 0 1 5.6 5.6l-2.1 2.1a1 1 0 0 1-.7.3z"};
 const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONE[k]}"/></svg>`;
-// link sem # para Facebook e WhatsApp montarem a prévia; o site converte ?m= em #
+// cada matéria tem página própria: é dela que Facebook e WhatsApp tiram o título e a imagem da prévia
 const linkPublico = it => linkCurto(it.id);
 function barraCompartilhar(it){
   const u = encodeURIComponent(linkPublico(it)), t = encodeURIComponent(`${titulo(it)}\n\n${chamada(it)}\n\nLeia no Olho de Caranguejo: ${linkPublico(it)}`);
@@ -948,10 +953,29 @@ document.querySelector("main").addEventListener("toggle", e => {
     .then(t => { d.querySelector(".txt").textContent = t; d.dataset.ok = 1; })
     .catch(() => { d.querySelector(".txt").textContent = "Não consegui carregar a transcrição. Use o botão Baixar PDF original."; });
 }, true);
-window.addEventListener("hashchange", () => irPara(decodeURIComponent(location.hash.slice(1)) || "publicacoes"));
+// endereços: /m/<código>/ abre a matéria; /#contratos abre uma aba; /#<id> é o link antigo (vira /m/<código>/)
+const codigoNoEndereco = () => !location.hash && location.pathname.match(/^\/m\/([0-9a-z]{6})\/?$/)?.[1];
+function rota(inicio){
+  if (!ITENS.length) return;
+  const cod = codigoNoEndereco();
+  const id = cod ? ITENS.find(i => codigo(i.id) === cod)?.id : decodeURIComponent(location.hash.slice(1));
+  if (!cod && ITENS.some(i => i.id === id)) history.replaceState(null, "", caminho(id));
+  irPara(id || "publicacoes", inicio);
+}
+window.addEventListener("popstate", () => rota());
+// troca de matéria ou de aba sem recarregar a página
+document.addEventListener("click", e => {
+  const a = e.target.closest("a[href]");
+  if (!a || a.target || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !ITENS.length) return;
+  const u = new URL(a.href);
+  if (u.origin !== location.origin || !(u.pathname.startsWith("/m/") || (u.pathname === "/" && u.hash))) return;
+  e.preventDefault();
+  if (a.href !== location.href) history.pushState(null, "", a.href);
+  rota();
+});
 
 const pega = f => fetch(f, {cache: "no-cache"}).then(r => r.ok ? r.json() : Promise.reject());
-mostrar("publicacoes");
+if (codigoNoEndereco()) { mostrar("materia"); topoAbas(); } else mostrar("publicacoes");
 Promise.all([pega("dados.json"), pega("contratos.json").catch(() => null)]).then(([d, c]) => {
   ITENS = d.itens || []; CONTRATOS = c?.contratos || [];
   $("atualizado").textContent = "Atualizado em " + new Date(d.atualizado_em).toLocaleString("pt-BR", {dateStyle:"short", timeStyle:"short", timeZone:"America/Bahia"});
@@ -960,8 +984,8 @@ Promise.all([pega("dados.json"), pega("contratos.json").catch(() => null)]).then
   const pc = new URLSearchParams(location.search).get("p");
   const achado = pc && ([...ITENS, ...CONTRATOS].find(x => codigo(x.id) === pc) || null);
   const m = new URLSearchParams(location.search).get("m") || achado?.id;
-  if (m) { history.replaceState(null, "", location.pathname + "#" + encodeURIComponent(m)); irPara(m, true); }
-  else if (location.hash) irPara(decodeURIComponent(location.hash.slice(1)), true);
+  if (m) history.replaceState(null, "", "/#" + encodeURIComponent(m));
+  if (location.hash || codigoNoEndereco()) rota(true);
 }).catch(() => {
   $("atualizado").textContent = "Os dados não carregaram";
   $("feed").innerHTML = `<div class="vazio">Não foi possível carregar os dados. Recarregue a página em alguns minutos.</div>`;

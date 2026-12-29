@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://olhodecaranguejo.com.br/sitemap.xml

@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 .env
+# geradas a cada publicação por robo/paginas.py
+site/m/
+site/sitemap.xml

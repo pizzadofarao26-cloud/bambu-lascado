@@ -64,7 +64,7 @@ def codigo(id_: str) -> str:
 
 
 def link(it) -> str:
-    return f"olhodecaranguejo.com.br/?p={codigo(it['id'])}"
+    return f"olhodecaranguejo.com.br/m/{codigo(it['id'])}/"
 
 
 def data_br(iso) -> str:

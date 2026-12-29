@@ -72,6 +72,9 @@ jobs:
           git pull --rebase
           git push
 
+      - name: Criar a página de cada matéria e o mapa do site
+        run: python -m robo.paginas
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
