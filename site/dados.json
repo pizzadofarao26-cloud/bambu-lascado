@@ -57,9 +57,9 @@
    "coletado_em": "2026-12-29T20:25:00+00:00",
    "paginas": 2,
    "ia": {
-    "titulo": "Servidor da Cultura terá 90 dias de licença-prêmio a partir de 4 de janeiro",
-    "chamada": "Portaria da Secretaria de Administração concede o descanso a um assistente administrativo efetivo. A volta fica para abril.",
-    "resumo": "A Secretaria de Administração de Canavieiras concedeu 90 dias de licença-prêmio a Jean Carlos Andrade Sarmento, assistente administrativo da Secretaria de Cultura. O descanso começa em 4 de janeiro de 2027. Pelas contas do Olho de Caranguejo, vai até 3 de abril.\n\nA Portaria nº 235/2026 foi assinada em 29 de dezembro de 2026 pelo secretário de Administração, José Carlos Costa Guimarães, e publicada no mesmo dia, na edição 4630 do Diário Oficial.\n\n## O que é este documento\n\nÉ uma portaria, um ato assinado por um secretário para resolver assuntos internos da Prefeitura. Neste caso, ela libera um servidor para a licença-prêmio, um período de descanso ligado ao tempo de serviço.\n\n## O que ele diz, ponto a ponto\n\nA licença tem como base o artigo 106 da Lei nº 540/98, que é o Estatuto dos Funcionários Públicos Municipais de Canavieiras. A portaria se aplica a funcionários efetivos.\n\nA tabela da página 2 traz uma única pessoa, com nome, matrícula, função e o quinquênio, que é cada período de cinco anos de trabalho. Aqui é o 2º quinquênio.\n\n## O que chama atenção\n\nNada no conteúdo foge do comum. Só a redação não combina com a lista: a portaria fala em \"funcionários\", no plural, depois em \"a funcionária abaixo\", e traz um nome só.\n\n## O que muda para você\n\nA Secretaria de Cultura fica com um assistente administrativo a menos de janeiro ao começo de abril.\n\n## O que o documento não responde\n\nA portaria não informa se alguém vai cobrir o trabalho nesse período.",
+    "titulo": "Licença-prêmio de 90 dias na Secretaria de Cultura começa em 4 de janeiro",
+    "chamada": "Portaria da Secretaria de Administração concede o descanso a integrante efetivo da equipe. A volta fica para abril.",
+    "resumo": "A Secretaria de Administração de Canavieiras concedeu 90 dias de licença-prêmio a Jean Carlos Andrade Sarmento, que tem a função de assistente administrativo na Secretaria de Cultura. O descanso começa em 4 de janeiro de 2027. Pelas contas do Olho de Caranguejo, vai até 3 de abril.\n\nA Portaria nº 235/2026 tem a data de 29 de dezembro de 2026, traz o nome do secretário de Administração, José Carlos Costa Guimarães, e foi publicada no mesmo dia, na edição 4630 do Diário Oficial.\n\n## O que é este documento\n\nÉ uma portaria, um ato assinado por um secretário para resolver assuntos internos da Prefeitura. Neste caso, ela libera uma pessoa da equipe para a licença-prêmio, um período de descanso ligado ao tempo de serviço.\n\n## O que ele diz, ponto a ponto\n\nA licença tem como base o artigo 106 da Lei nº 540/98, que é o Estatuto dos Funcionários Públicos Municipais de Canavieiras. A portaria se aplica a funcionários efetivos.\n\nA tabela da página 2 traz uma única pessoa, com nome, matrícula, função e o quinquênio, que é cada período de cinco anos de trabalho. Aqui é o 2º quinquênio.\n\n## O que chama atenção\n\nNada no conteúdo foge do comum. Só a redação não combina com a lista: a portaria fala em \"funcionários\", no plural, depois em \"a funcionária abaixo\", e traz um nome só.\n\n## O que muda para você\n\nA portaria não fala em mudança no atendimento da Secretaria de Cultura.\n\n## O que o documento não responde\n\nA portaria não informa se alguém vai cobrir o trabalho nesse período.",
     "pontos": [
      {
       "tipo": "pessoal",
@@ -73,8 +73,10 @@
     "tema": "pessoal",
     "destaque_numero": "90",
     "destaque_rotulo": "dias de licença-prêmio",
-    "rede_social": "📋 Servidor da Cultura terá 90 dias de licença-prêmio\n\n📅 O descanso começa em 4 de janeiro de 2027 e vai até o começo de abril.\n👤 A Portaria 235/2026 é para um assistente administrativo efetivo.\n\nO documento não informa se alguém vai cobrir o trabalho no período.",
-    "post": "Um assistente administrativo da Secretaria de Cultura de Canavieiras terá 90 dias de licença-prêmio a partir de 4 de janeiro de 2027. A portaria saiu no Diário Oficial de 29 de dezembro e não informa se alguém vai cobrir o trabalho."
+    "rede_social": "📋 Licença-prêmio de 90 dias na Secretaria de Cultura\n\n📅 O descanso começa em 4 de janeiro de 2027 e vai até o começo de abril.\n👤 A Portaria 235/2026 é para a função de assistente administrativo.\n\nO documento não informa se alguém vai cobrir o trabalho no período.",
+    "post": "Uma pessoa da equipe da Secretaria de Cultura de Canavieiras terá 90 dias de licença-prêmio a partir de 4 de janeiro de 2027. A portaria saiu no Diário Oficial de 29 de dezembro e não informa se alguém vai cobrir o trabalho.",
+    "corrigido_em": "2026-12-29",
+    "correcao_nota": "A primeira versão dizia que a Secretaria de Cultura ficaria com um assistente administrativo a menos. A portaria não informa isso. Também ajustamos a forma de citar a pessoa e o secretário, para seguir o que está no documento."
    },
    "tem_transcricao": true
   },
