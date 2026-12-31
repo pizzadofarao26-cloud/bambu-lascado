@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T23:59:27+00:00",
+ "atualizado_em": "2026-12-31T00:15:17+00:00",
  "erros": [
   "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYpSMvf1SfpzLNaNvhy2, path: /v1/messages, type: invalid_request_error)",
   "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYpSU5VUFrbaD35rFavF, path: /v1/messages, type: invalid_request_error)",
@@ -22,6 +22,38 @@
    "destaque": false,
    "coletado_em": "2026-12-30T19:52:11+00:00",
    "paginas": 6,
+   "ia": {
+    "titulo": "Prefeitura cria 3 comissões para conferir caixa, bens e dívida ativa de 2026",
+    "chamada": "A contagem do dinheiro em caixa e nos bancos está marcada para 31 de dezembro. As três comissões têm os mesmos três servidores.",
+    "resumo": "A Prefeitura de Canavieiras criou três comissões para fechar as contas de 2026. Uma confere o dinheiro em caixa e nos bancos, outra faz a lista dos bens do município e a terceira calcula quanto a Prefeitura tem a receber de quem está em dívida com ela.\n\nAs portarias nº 236, 237 e 238/2026 foram assinadas pelo prefeito Paulo Cezar Ramos Carvalho em 30 de dezembro de 2026 e publicadas no mesmo dia, na edição 4632 do Diário Oficial.\n\n## O que é este documento\n\nSão portarias, atos usados para organizar o trabalho interno da Prefeitura. As três citam a Resolução nº 1.060/05 do Tribunal de Contas dos Municípios (TCM), que é o órgão que analisa as contas da Prefeitura.\n\n## Dinheiro em caixa e nos bancos\n\nA Portaria nº 236 marca a conferência para 31 de dezembro de 2026, um dia depois da publicação. A comissão deve verificar os valores existentes e registrar tudo num termo, com três números: quanto há em caixa, quanto há em banco e o total. No Diário, esses campos ainda estão em branco (página 6).\n\n## Bens da Prefeitura\n\nA Portaria nº 237 trata do inventário, que é a lista de tudo o que pertence à Prefeitura: móveis, imóveis e o material guardado no almoxarifado.\n\nPara cada bem, a lista deve trazer o número de registro, a descrição, o estado de conservação, o valor original e o valor atualizado, entre outros dados. O que for encontrado deve ser comparado com a contabilidade. Se houver diferença, a portaria manda tomar medidas para regularizar e explicar o caso em notas na prestação de contas anual (páginas 4 e 5).\n\n## Dívidas a receber\n\nA Portaria nº 238 cuida da dívida ativa, que é o dinheiro que contribuintes devem ao município e que já foi inscrito para cobrança. Ela pode ser tributária, quando vem de impostos e taxas, ou não tributária, quando tem outra origem.\n\nA comissão tem até 15 de fevereiro de 2027 para mostrar o saldo do ano anterior, o que entrou, o que saiu e o saldo final. O resultado vai para a Procuradoria, o Controle Interno e a Contabilidade.\n\nO Departamento de Tributos também terá de fazer um relatório com os valores inscritos no ano, por contribuinte. Ele e o Departamento Jurídico, no que couber a cada um, devem ainda mostrar o que foi feito para fiscalizar, combater a sonegação e recuperar os valores, inclusive multas aplicadas pelo TCM (páginas 2 e 3).\n\n## Quem faz parte\n\nAs três comissões têm as mesmas pessoas, todas da área de Finanças: o tesoureiro Jayme Bandeira Oliveira, o chefe de Contabilidade Joatan Nascimento e a subchefe de Contabilidade Everailza Oliveira Piloto.\n\nO tesoureiro preside a comissão da dívida ativa, e o chefe de Contabilidade preside a do caixa. A portaria do inventário não diz quem preside.\n\n## O que muda para você\n\nAs portarias não mudam nenhum serviço nem criam cobrança nova. Elas organizam números que ajudam a responder quanto a Prefeitura tinha no fim do ano, o que ela possui e quanto ainda tem a receber.\n\n## O que o documento não responde\n\nQuanto há em caixa e nos bancos, qual é o total da dívida ativa e quantos bens a Prefeitura tem. A portaria do inventário não marca prazo para terminar. Nenhuma das três informa se os resultados serão publicados no Diário Oficial.",
+    "pontos": [
+     {
+      "tipo": "outro",
+      "descricao": "Portaria nº 236/2026: comissão para conferir o dinheiro em caixa e nos bancos em 31 de dezembro de 2026",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Portaria nº 237/2026: comissão para fazer o inventário dos bens móveis, imóveis e do almoxarifado, sem prazo indicado",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     },
+     {
+      "tipo": "outro",
+      "descricao": "Portaria nº 238/2026: comissão para apurar a dívida ativa de 2026, com demonstrativo até 15 de fevereiro de 2027",
+      "valor_reais": null,
+      "empresa_ou_pessoa": null
+     }
+    ],
+    "merece_atencao": false,
+    "motivo_atencao": null,
+    "tema": "dinheiro",
+    "destaque_numero": "3",
+    "destaque_rotulo": "comissões",
+    "rede_social": "🔎 Prefeitura vai conferir caixa, bens e dívidas a receber\n\n💵 Caixa e bancos: a contagem está marcada para 31 de dezembro.\n🏢 Bens: uma comissão vai listar móveis, imóveis e o almoxarifado. A portaria não dá prazo.\n📄 Dívida ativa: até 15 de fevereiro de 2027, outra comissão mostra quanto contribuintes devem ao município.\n\n👥 As três comissões têm os mesmos três servidores da área de Finanças.\n\nAs portarias ainda não trazem valores.",
+    "post": "A Prefeitura de Canavieiras criou três comissões para fechar as contas de 2026. Elas vão conferir o dinheiro em caixa e nos bancos, listar os bens do município e calcular a dívida ativa, que é o que contribuintes devem à Prefeitura. A contagem do caixa está marcada para 31 de dezembro. As portarias ainda não trazem valores."
+   },
    "tem_transcricao": true
   },
   {
