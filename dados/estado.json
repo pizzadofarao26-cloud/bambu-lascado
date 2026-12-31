@@ -189,6 +189,11 @@
  ],
  "execucoes": [
   {
+   "quando": "2026-12-31T00:26:37+00:00",
+   "novos": 0,
+   "erros": []
+  },
+  {
    "quando": "2026-12-30T23:59:13+00:00",
    "novos": 0,
    "erros": []
@@ -504,13 +509,6 @@
    "quando": "2026-12-23T21:56:12+00:00",
    "novos": 0,
    "erros": []
-  },
-  {
-   "quando": "2026-12-23T19:16:37+00:00",
-   "novos": 1,
-   "erros": [
-    "IA diario-4623-2026_12_234623001491: 401 invalid x-api-key (request_id: req_011CiKCDhvqHiMMRQdHFePch, path: /v1/messages, type: authentication_error)"
-   ]
   }
  ]
 }
