@@ -1,15 +1,43 @@
 {
- "atualizado_em": "2026-12-31T07:18:32+00:00",
+ "atualizado_em": "2026-12-31T18:10:04+00:00",
  "erros": [
-  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvPjfsuzJtUjBRVWdC, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvWpKemiMCgFU4TKY1, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvdVQZkmrhLzmWjjFn, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvhxY9G26eqSFq9RxP, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvnNhNgRQfy6d2vRzb, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPvvAkkSvzZeJUgBDhs, path: /v1/messages, type: invalid_request_error)",
-  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiZPw4VZm9Y1j2jC5tQRW, path: /v1/messages, type: invalid_request_error)"
+  "IA diario-4618-2026_12_214618001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFc3aHnaRjR7chRjU5f, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4617-2026_12_214617001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFc8XwX7R5rwU8yecU4, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4616-2026_12_214616001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFcECWeF8VCftxMmXJx, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4615-2026_12_214615001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFcLfCY59SpYMMDXRK8, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4614-2026_12_214614001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFcSsWToGjmDsoGjRcy, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4613-2026_12_174613001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFcZj1Z7ctgmUpR6BnG, path: /v1/messages, type: invalid_request_error)",
+  "IA diario-4612-2026_12_174612001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFcftqVVg648jbk1Rcx, path: /v1/messages, type: invalid_request_error)"
  ],
  "itens": [
+  {
+   "id": "diario-4634-2026_12_314634001491",
+   "fonte": "diario",
+   "data": "2026-12-31",
+   "edicao": "4634",
+   "titulo_original": "-DECRETO Nº 137/2026 DE 31 DE DEZEMBRO DE 2026.\n-PORTARIA Nº 243/2026\n-PORTARIA Nº 241/2026\n-PORTARIA Nº 239/2026\n-PORTARIA Nº 242/2026\n-PORTARIA Nº 240/2026",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_314634001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_314634001491",
+   "destaque": false,
+   "coletado_em": "2026-12-31T18:09:42+00:00",
+   "paginas": 7,
+   "tem_transcricao": true
+  },
+  {
+   "id": "diario-4633-2026_12_314633001491",
+   "fonte": "diario",
+   "data": "2026-12-31",
+   "edicao": "4633",
+   "titulo_original": "-DECRETO Nº 136/2026 DE 31 DE DEZEMBRO DE 2026.EXONERA SECRETÁRIO DE ADMINISTRAÇÃO DO MUNICÍPIO DE CANAVIEIRAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "url_pdf_origem": "https://diof.io.org.br/api/diario-oficial/download/2026_12_314633001491",
+   "url_pagina": "https://diario.canavieiras.ba.gov.br/edicoes-anteriores",
+   "arquivo_id": "2026_12_314633001491",
+   "destaque": false,
+   "coletado_em": "2026-12-31T18:09:45+00:00",
+   "paginas": 2,
+   "tem_transcricao": true
+  },
   {
    "id": "diario-4632-2026_12_304632001491",
    "fonte": "diario",

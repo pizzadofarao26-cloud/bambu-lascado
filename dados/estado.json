@@ -140,6 +140,8 @@
   "diario-4630-2026_12_294630001491",
   "diario-4631-2026_12_294631001491",
   "diario-4632-2026_12_304632001491",
+  "diario-4633-2026_12_314633001491",
+  "diario-4634-2026_12_314634001491",
   "emenda-pix-13708",
   "emenda-pix-16154",
   "emenda-pix-76108",
@@ -188,6 +190,14 @@
   "tcm-prefeituramunicipaldecanavieiras-2025-transição-prefeituramunicipaldecanavieiras-27082025"
  ],
  "execucoes": [
+  {
+   "quando": "2026-12-31T18:09:47+00:00",
+   "novos": 2,
+   "erros": [
+    "IA diario-4634-2026_12_314634001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFbJ4eiUh5MXpBaLpEi, path: /v1/messages, type: invalid_request_error)",
+    "IA diario-4633-2026_12_314633001491: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaFbRDWrcB9tWpX9xY3t, path: /v1/messages, type: invalid_request_error)"
+   ]
+  },
   {
    "quando": "2026-12-31T07:18:20+00:00",
    "novos": 0,
@@ -502,11 +512,6 @@
   },
   {
    "quando": "2026-12-23T23:43:01+00:00",
-   "novos": 0,
-   "erros": []
-  },
-  {
-   "quando": "2026-12-23T23:31:41+00:00",
    "novos": 0,
    "erros": []
   }
